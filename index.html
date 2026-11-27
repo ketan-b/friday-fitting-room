@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbfaf7">
+  <meta name="description" content="A shoppable edit of Indian fashion sale finds. Compare fabrics, fit and prices, and keep your own shortlist.">
+  <title>Friday Fitting Room · The Black Friday edit</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="catalog.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#collection">Skip to the clothes</a>
+  <header class="masthead"><div class="wrap mast-inner">
+    <a href="./" class="wordmark" aria-label="Friday Fitting Room home"><span class="monogram" aria-hidden="true">ff</span>Friday Fitting Room</a>
+    <span class="edition">India <i></i> 27 Nov 2026</span>
+  </div></header>
+  <main class="wrap">
+    <section class="intro" aria-labelledby="headline">
+      <div><h1 id="headline">The Black Friday <em>edit.</em></h1>
+      <p>Outing dresses, easy office looks and pieces built for a workout.</p></div>
+    </section>
+    <section id="collection" aria-label="Browse the shortlist">
+      <nav class="views" aria-label="Your shortlist">
+        <button data-view="all" aria-pressed="true">All items <span id="n-all"></span></button>
+        <button data-view="liked" aria-pressed="false">Liked <span id="n-liked"></span></button>
+        <button data-view="disliked" aria-pressed="false">Disliked <span id="n-disliked"></span></button>
+      </nav>
+      <div class="category-line">
+        <div class="categories" aria-label="Occasion" role="group">
+          <button data-category="all" aria-pressed="true">Everything</button>
+          <button data-category="outings" aria-pressed="false">Outing dresses</button>
+          <button data-category="office" aria-pressed="false">Friday office</button>
+          <button data-category="gym" aria-pressed="false">Gym &amp; athleisure</button>
+          <button data-category="court" aria-pressed="false">Badminton</button>
+        </div>
+        <button id="open-filters" aria-controls="filters" aria-expanded="false"><span aria-hidden="true">☷</span> Filters <span id="filter-number"></span></button>
+      </div>
+      <div id="filters" class="filter-box" hidden>
+        <label>Brand<select id="brand"><option value="">All brands</option></select></label>
+        <label>Retailer<select id="retailer"><option value="">All retailers</option></select></label>
+        <label>Price ceiling<select id="price"><option value="">Any price</option><option value="750">₹750</option><option value="1000">₹1,000</option><option value="1500">₹1,500</option><option value="2000">₹2,000</option><option value="3000">₹3,000</option><option value="4000">₹4,000</option></select></label>
+        <label>Discount<select id="discount"><option value="">Any discount</option><option value="30">30% or more</option><option value="40">40% or more</option><option value="50">50% or more</option><option value="60">60% or more</option><option value="70">70% or more</option></select></label>
+        <button id="clear-filters" type="button">Clear filters</button>
+      </div>
+      <div class="results-line"><p id="result-count" aria-live="polite"></p>
+        <label class="sort">Sort <select id="sort"><option value="edit">Editor's picks</option><option value="cheap">Price · low to high</option><option value="dear">Price · high to low</option><option value="saving">Biggest discount</option></select></label>
+      </div>
+      <p id="storage-note" class="storage-note" hidden>Browser storage is unavailable. Your votes will last for this visit.</p>
+      <div id="items" class="products"></div>
+      <div id="empty" hidden><h2 id="empty-title"></h2><p id="empty-copy"></p><button id="empty-action"></button></div>
+    </section>
+    <footer><span>Prices and online sizes checked 27 November 2026. Delivery and final prices depend on the retailer.</span><span>Votes are saved in this browser.</span></footer>
+  </main>
+  <div id="notice" class="notice" hidden><span role="status" id="notice-text"></span><button id="undo">Undo</button></div>
+  <noscript>Enable JavaScript to view the product catalogue and save your votes.</noscript>
+</body>
+</html>
