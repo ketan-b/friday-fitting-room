@@ -851,6 +851,23 @@ const products = [
     "url": "https://www.only.in/products/902302601-strappy-boucle-dress?variant=47635492831446"
   },
   {
+    "id": "zara-02157231",
+    "brand": "Zara",
+    "seller": "Zara",
+    "name": "Navy pinstripe belted midi",
+    "price": 2600,
+    "mrp": 4350,
+    "off": 40,
+    "size": "EU S · retailer size filter",
+    "categories": [
+      "outings",
+      "office"
+    ],
+    "why": "For a casual Friday that leads into dinner, pair this navy pinstripe with loafers or boots.",
+    "detail": "Sleeveless wrap-style V-neck, matching belt and front slit. Listed with EU S selected on Zara’s India sale page.",
+    "url": "https://www.zara.com/in/en/pinstripe-belted-midi-dress-p02157231.html"
+  },
+  {
     "id": "dec-shorts",
     "brand": "Kuikma",
     "seller": "Decathlon",
@@ -1275,6 +1292,22 @@ const products = [
     "url": "https://www.only.in/products/902417701-flared-cotton-denim-dress?variant=47750800048342"
   },
   {
+    "id": "zara-07866888",
+    "brand": "Zara",
+    "seller": "Zara",
+    "name": "Charcoal striped high-neck mini",
+    "price": 1750,
+    "mrp": 2950,
+    "off": 41,
+    "size": "EU S · retailer size filter",
+    "categories": [
+      "outings"
+    ],
+    "why": "A cooler-weather day dress with room for tights and ankle boots.",
+    "detail": "High neckline and long sleeves with flap pockets. Check the short hem for the office. Listed with EU S selected on Zara’s India sale page.",
+    "url": "https://www.zara.com/in/en/striped-high-neck-dress-with-pockets-p07866888.html"
+  },
+  {
     "id": "chem-15860043776160",
     "brand": "Chemistry",
     "seller": "Chemistry",
@@ -1649,6 +1682,23 @@ const products = [
     "url": "https://www.only.in/products/902556601-black-boat-neck-long-dress?variant=48387461251286"
   },
   {
+    "id": "zara-01165795",
+    "brand": "Zara",
+    "seller": "Zara",
+    "name": "Chocolate textured sleeveless dress",
+    "price": 1500,
+    "mrp": 2550,
+    "off": 41,
+    "size": "EU S · retailer size filter",
+    "categories": [
+      "outings",
+      "office"
+    ],
+    "why": "The surface texture adds interest to rich brown. An affordable Zara pick with simple flats.",
+    "detail": "Sleeveless midi with a round neckline. Open the close-ups to see the texture. Listed with EU S selected on Zara’s India sale page.",
+    "url": "https://www.zara.com/in/en/textured-sleeveless-dress-p01165795.html"
+  },
+  {
     "id": "chem-15860043514016",
     "brand": "Chemistry",
     "seller": "Chemistry",
@@ -1974,6 +2024,22 @@ const products = [
     "url": "https://www.only.in/products/902163901-printed-strappy-satin-dress?variant=47635489685718"
   },
   {
+    "id": "zara-04764204",
+    "brand": "Zara",
+    "seller": "Zara",
+    "name": "Black tiered halter mini",
+    "price": 2350,
+    "mrp": 3950,
+    "off": 41,
+    "size": "EU S · retailer size filter",
+    "categories": [
+      "outings"
+    ],
+    "why": "The flounces add movement for an evening out, even with flat sandals.",
+    "detail": "Short halter-neck silhouette with tiers of ruffles. Listed with EU S selected on Zara’s India sale page.",
+    "url": "https://www.zara.com/in/en/ruffled-halter-mini-dress-p04764204.html"
+  },
+  {
     "id": "chem-15810085716128",
     "brand": "Chemistry",
     "seller": "Chemistry",
@@ -2284,6 +2350,22 @@ const products = [
     "url": "https://www.only.in/products/902556301-floral-off-shoulder-midi-dress?variant=48332574458070"
   },
   {
+    "id": "zara-07874444",
+    "brand": "Zara",
+    "seller": "Zara",
+    "name": "Black square-neck seamed mini",
+    "price": 2350,
+    "mrp": 3950,
+    "off": 41,
+    "size": "EU S · retailer size filter",
+    "categories": [
+      "outings"
+    ],
+    "why": "Wide straps and a square neck echo the embroidered sundress in a more structured black style.",
+    "detail": "Vertical seams through the front give this mini its shape. Listed with EU S selected on Zara’s India sale page.",
+    "url": "https://www.zara.com/in/en/voluminous-seamed-mini-dress-p07874444.html"
+  },
+  {
     "id": "chem-15687186940064",
     "brand": "Chemistry",
     "seller": "Chemistry",
@@ -2579,6 +2661,22 @@ const products = [
     "url": "https://www.only.in/products/902302801-polka-dot-off-shoulder-dress?variant=47710661804246"
   },
   {
+    "id": "zara-08741275",
+    "brand": "Zara",
+    "seller": "Zara",
+    "name": "Grey textured long dress",
+    "price": 2950,
+    "mrp": 4950,
+    "off": 40,
+    "size": "EU S · retailer size filter",
+    "categories": [
+      "outings"
+    ],
+    "why": "The geometric texture and frayed accents give this grey dress an evening finish.",
+    "detail": "Long sleeveless style with a round neck and frayed details at the waist and hem. Listed with EU S selected on Zara’s India sale page.",
+    "url": "https://www.zara.com/in/en/textured-long-dress-p08741275.html"
+  },
+  {
     "id": "chem-15317744320672",
     "brand": "Chemistry",
     "seller": "Chemistry",
@@ -2788,6 +2886,22 @@ const products = [
     "why": "A shorter take on the white dress she wears with a tan bag.",
     "detail": "Scoop-neck ribbed bodice, statement buttons and a softly gathered tiered skirt.",
     "url": "https://www.only.in/products/902556201-white-cotton-mini-dress?variant=48332574261462"
+  },
+  {
+    "id": "zara-04772226",
+    "brand": "Zara",
+    "seller": "Zara",
+    "name": "Black volume-sleeve mini",
+    "price": 2600,
+    "mrp": 4350,
+    "off": 40,
+    "size": "EU S · retailer size filter",
+    "categories": [
+      "outings"
+    ],
+    "why": "A simple black option with extra volume through the sleeves and a short hem.",
+    "detail": "Long sleeves, round neckline and buttoned placket. Listed with EU S selected on Zara’s India sale page.",
+    "url": "https://www.zara.com/in/en/voluminous-sleeve-mini-dress-p04772226.html"
   },
   {
     "id": "chem-15215403761824",
@@ -3001,6 +3115,22 @@ const products = [
     "url": "https://www.only.in/products/902296301-linen-blend-midi-shirt-dress?variant=47924776108246"
   },
   {
+    "id": "zara-07825444",
+    "brand": "Zara",
+    "seller": "Zara",
+    "name": "Black shoulder-detail mini",
+    "price": 2350,
+    "mrp": 3950,
+    "off": 41,
+    "size": "EU S · retailer size filter",
+    "categories": [
+      "outings"
+    ],
+    "why": "A tailored little black dress with a more defined shoulder. Pair it with low heels.",
+    "detail": "Short sleeves, round neckline and visible shaping seams through the front. Listed with EU S selected on Zara’s India sale page.",
+    "url": "https://www.zara.com/in/en/mini-dress-with-shoulder-pads-and-seams-p07825444.html"
+  },
+  {
     "id": "chem-15177594798240",
     "brand": "Chemistry",
     "seller": "Chemistry",
@@ -3177,6 +3307,22 @@ const products = [
     "why": "Small embroidery details make dark denim more distinctive for weekends.",
     "detail": "Fitted cotton denim, classic collar, short sleeves and button placket.",
     "url": "https://www.only.in/products/902115601-embroidered-denim-shirt-dress?variant=47170611347670"
+  },
+  {
+    "id": "zara-08611762",
+    "brand": "Zara",
+    "seller": "Zara",
+    "name": "Black boat-neck midi",
+    "price": 2600,
+    "mrp": 4350,
+    "off": 40,
+    "size": "EU S · retailer size filter",
+    "categories": [
+      "outings"
+    ],
+    "why": "A quiet evening option if she likes the long line of her dark slip dress.",
+    "detail": "Sleeveless bodice with a broad neckline and long vertical front seams. Listed with EU S selected on Zara’s India sale page.",
+    "url": "https://www.zara.com/in/en/boat-neck-midi-dress-p08611762.html"
   },
   {
     "id": "chem-15177594765472",
