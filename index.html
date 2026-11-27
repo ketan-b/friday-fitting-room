@@ -7,14 +7,18 @@
   <meta name="description" content="A shoppable edit of Indian fashion sale finds. Compare fabrics, fit and prices, and keep your own shortlist.">
   <title>Friday Fitting Room · The Black Friday edit</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="style.css?v=5">
   <script src="catalog.js?v=4" defer></script>
-  <script src="app.js?v=3" defer></script>
+  <script src="men.js?v=1" defer></script>
+  <script src="app.js?v=5" defer></script>
 </head>
 <body>
   <a class="skip" href="#collection">Skip to the clothes</a>
   <header class="masthead"><div class="wrap mast-inner">
     <a href="./" class="wordmark" aria-label="Friday Fitting Room home"><span class="monogram" aria-hidden="true">ff</span>Friday Fitting Room</a>
+    <nav class="edits" aria-label="Choose a catalogue">
+      <a href="?edit=her" id="her-edit">Her</a><a href="?edit=him" id="him-edit">Him</a>
+    </nav>
     <span class="edition">India <i></i> 27 Nov 2026</span>
   </div></header>
   <main class="wrap">
@@ -27,11 +31,18 @@
         <button data-view="all" aria-pressed="true">All items <span id="n-all"></span></button>
         <button data-view="liked" aria-pressed="false">Liked <span id="n-liked"></span></button>
         <button data-view="disliked" aria-pressed="false">Disliked <span id="n-disliked"></span></button>
+        <button data-view="shared" aria-pressed="false" hidden>Shared list <span id="n-shared"></span></button>
       </nav>
+      <div class="list-tools" id="list-tools" hidden>
+        <div><strong id="list-name"></strong><p id="list-description"></p></div>
+        <div class="list-actions"><button id="share-list" type="button">Share list</button><button id="export-list" type="button">Download CSV</button></div>
+        <div id="copy-fallback" hidden><label for="share-url">Copy this shopping-list link</label><input id="share-url" type="url" readonly></div>
+        <span id="list-status" role="status"></span>
+      </div>
       <div class="category-line">
         <div class="categories" aria-label="Occasion" role="group">
           <button data-category="all" aria-pressed="true">Everything</button>
-          <button data-category="outings" aria-pressed="false">Outing dresses</button>
+          <button data-category="outings" id="outings-label" aria-pressed="false">Outing dresses</button>
           <button data-category="office" aria-pressed="false">Friday office</button>
           <button data-category="gym" aria-pressed="false">Gym &amp; athleisure</button>
           <button data-category="court" aria-pressed="false">Badminton</button>
@@ -39,6 +50,7 @@
         <button id="open-filters" aria-controls="filters" aria-expanded="false"><span aria-hidden="true">☷</span> Filters <span id="filter-number"></span></button>
       </div>
       <div id="filters" class="filter-box" hidden>
+        <label id="size-filter" hidden>Size<select id="size"><option value="">All matching sizes</option><option value="M">M tops</option><option value="L">L tops</option><option value="32">32″ waist</option></select></label>
         <label>Brand<select id="brand"><option value="">All brands</option></select></label>
         <label>Retailer<select id="retailer"><option value="">All retailers</option></select></label>
         <label>Price ceiling<select id="price"><option value="">Any price</option><option value="750">₹750</option><option value="1000">₹1,000</option><option value="1500">₹1,500</option><option value="2000">₹2,000</option><option value="3000">₹3,000</option><option value="4000">₹4,000</option></select></label>
@@ -56,9 +68,9 @@
     </section>
     <details class="research">
       <summary>What was checked</summary>
-      <p>More than 5,000 listings were screened across Indian fashion labels, department stores and sports specialists. The selection favours discounted styles with a retailer photograph, a direct buying link and online availability in S or a comparable size. Some pieces suit more than one occasion.</p>
+      <p id="research-scope">More than 5,000 listings were screened across Indian fashion labels, department stores and sports specialists. The selection favours discounted styles with a retailer photograph, a direct buying link and online availability in S or a comparable size. Some pieces suit more than one occasion.</p>
       <p>Fabric, lining, stretch, pockets and adjustability informed the selection. The notes draw on retailer specifications, photographs and buyer feedback where available. Sale prices apply to the linked colour and size, before optional coupons or shipping.</p>
-      <p>For a 28″ waist, compare the hip and bust measurements too, especially for woven dresses, close-cut shorts and sports bras. Brand charts vary. Each card opens the retailer’s product page for current sizes and checkout terms.</p>
+      <p id="research-fit">For a 28″ waist, compare the hip and bust measurements too, especially for woven dresses, close-cut shorts and sports bras. Brand charts vary. Each card opens the retailer’s product page for current sizes and checkout terms.</p>
     </details>
     <footer><span>Prices and online sizes checked 27 November 2026. Delivery and final prices depend on the retailer.</span><span>Votes are saved in this browser.</span></footer>
   </main>

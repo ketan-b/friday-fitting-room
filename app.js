@@ -1,20 +1,28 @@
 "use strict";
 
-const preferenceKey = "friday-fitting.room.votes.v1";
-const productIds = new Set(products.map(product => product.id));
+const initial = new URLSearchParams(location.search);
+const isHim = initial.get("edit") === "him";
+const edit = isHim ? "him" : "her";
+const editName = isHim ? "Him" : "Her";
+const catalogue = isHim ? mensProducts : products;
+const preferenceKey = isHim ? "friday-fitting.room.him.votes.v1" : "friday-fitting.room.votes.v1";
+const productIds = new Set(catalogue.map(product => product.id));
+const sharedParam = new URLSearchParams(location.hash.slice(1)).get("list");
+const sharedIds = new Set((sharedParam || "").split(",").filter(id => productIds.has(id)));
+const filterKeys = ["brand", "retailer", "size", "price", "discount"];
 const controls = Object.fromEntries(
-  ["items", "filters", "brand", "retailer", "price", "discount", "sort", "empty", "notice"].map(id => [id, document.getElementById(id)])
+  ["items", "filters", ...filterKeys, "sort", "empty", "notice"].map(id => [id, document.getElementById(id)])
 );
 const byId = id => document.getElementById(id);
 const batchSize = 36;
 let visibleLimit = batchSize;
-let view = "all";
+let view = sharedParam !== null ? "shared" : initial.get("view") === "liked" ? "liked" : "all";
 let category = "all";
 let lastAction = null;
 let noticeTimer;
 let persistent = true;
 let votes = loadVotes();
-const searchableText = new Map(products.map(p => [p.id, [p.name, p.brand, p.seller, p.why, p.detail].join(" ").toLowerCase()]));
+const searchableText = new Map(catalogue.map(p => [p.id, [p.name, p.brand, p.seller, p.why, p.detail].join(" ").toLowerCase()]));
 
 function loadVotes() {
   try {
@@ -81,7 +89,8 @@ function voteButton(product, type) {
 function card(product, position) {
   const article = element("article", "product");
   article.dataset.product = product.id;
-  const photo = retailerLink(product.url, "picture");
+  const shopUrl = product.sizeUrls?.[controls.size.value] || product.url;
+  const photo = retailerLink(shopUrl, "picture");
   photo.setAttribute("aria-label", "View " + product.name + " at " + product.seller);
   const img = element("img");
   img.src = "assets/" + product.id + ".webp";
@@ -93,7 +102,7 @@ function card(product, position) {
   brand.append(element("strong", "", product.brand));
   if (product.seller !== product.brand) brand.append(element("span", "", "· " + product.seller));
   const title = element("h2");
-  const titleLink = retailerLink(product.url);
+  const titleLink = retailerLink(shopUrl);
   titleLink.textContent = product.name;
   title.append(titleLink);
   const price = element("p", "price");
@@ -103,7 +112,7 @@ function card(product, position) {
   const details = element("details");
   details.append(element("summary", "", "Fabric & fit"), element("p", "", product.detail));
   const actions = element("div", "actions");
-  const shop = retailerLink(product.url, "shop");
+  const shop = retailerLink(shopUrl, "shop");
   shop.textContent = "Shop item";
   shop.setAttribute("aria-label", "Shop " + product.name + " at " + product.seller);
   actions.append(voteButton(product, "liked"), voteButton(product, "disliked"), shop);
@@ -112,6 +121,7 @@ function card(product, position) {
 }
 
 function inView(product) {
+  if (view === "shared") return sharedIds.has(product.id);
   return view === "all" ? votes[product.id] !== "disliked" : votes[product.id] === view;
 }
 
@@ -120,6 +130,7 @@ function matchesFilters(product) {
     searchTerms.every(term => searchableText.get(product.id).includes(term)) &&
     (!controls.brand.value || product.brand === controls.brand.value) &&
     (!controls.retailer.value || product.seller === controls.retailer.value) &&
+    (!isHim || !controls.size.value || product.sizes.includes(controls.size.value)) &&
     (!controls.price.value || product.price <= Number(controls.price.value)) &&
     (!controls.discount.value || product.off >= Number(controls.discount.value));
 }
@@ -129,13 +140,21 @@ function render() {
   searchTerms = byId("search").value.toLowerCase().trim().split(/\s+/).filter(Boolean);
   const counts = { liked: 0, disliked: 0 };
   Object.values(votes).forEach(vote => counts[vote]++);
-  counts.all = products.length - counts.disliked;
+  counts.all = catalogue.length - counts.disliked;
   Object.keys(labels).forEach(key => { byId("n-" + key).textContent = counts[key]; });
   document.querySelectorAll("[data-view]").forEach(button => button.setAttribute("aria-pressed", String(button.dataset.view === view)));
+  byId("n-shared").textContent = sharedIds.size;
+  const listCount = view === "shared" ? sharedIds.size : counts.liked;
+  byId("list-tools").hidden = !["liked", "shared"].includes(view) || !listCount;
+  byId("list-name").textContent = view === "shared" ? editName + " · Shared shopping list" : editName + " · Liked shopping list";
+  byId("list-description").textContent = "Share or download all " + listCount + (listCount === 1 ? " piece." : " pieces.");
+  byId("copy-fallback").hidden = true;
+  byId("list-status").textContent = "";
+  for (const audience of ["her","him"]) byId(audience + "-edit").href = "?edit=" + audience + (view === "liked" ? "&view=liked" : "");
   document.querySelectorAll("[data-category]").forEach(button => button.setAttribute("aria-pressed", String(button.dataset.category === category)));
-  const activeFilters = ["brand", "retailer", "price", "discount"].filter(id => controls[id].value).length;
+  const activeFilters = filterKeys.filter(id => controls[id].value).length;
   byId("filter-number").textContent = activeFilters ? "(" + activeFilters + ")" : "";
-  const visible = products.filter(product => inView(product) && matchesFilters(product));
+  const visible = catalogue.filter(product => inView(product) && matchesFilters(product));
   const comparisons = {
     cheap: (a,b) => a.price - b.price,
     dear: (a,b) => b.price - a.price,
@@ -153,6 +172,10 @@ function render() {
     byId("empty-title").textContent = filtered ? "No matches here" : view === "liked" ? "Your favourites go here" : view === "disliked" ? "No dislikes yet" : "All pieces are in Disliked";
     byId("empty-copy").textContent = filtered ? "Clear the filters to see more pieces." : view === "liked" ? "Tap Like on any piece to keep it here." : view === "disliked" ? "Pieces you dislike can be restored here." : "Open Disliked to restore a piece.";
     byId("empty-action").textContent = filtered ? "Clear filters" : view === "all" ? "View disliked" : "Browse all items";
+    if (!filtered && view === "shared") {
+      byId("empty-title").textContent = "No current items in this shared list";
+      byId("empty-copy").textContent = "Browse the catalogue or use the retailer links in a downloaded list.";
+    }
   }
 }
 
@@ -160,7 +183,7 @@ function resetFilters() {
   category = "all";
   visibleLimit = batchSize;
   byId("search").value = "";
-  for (const key of ["brand", "retailer", "price", "discount"]) controls[key].value = "";
+  for (const key of filterKeys) controls[key].value = "";
 }
 
 function showNotice(message, action) {
@@ -212,20 +235,20 @@ byId("open-filters").addEventListener("click", event => {
 });
 byId("clear-filters").addEventListener("click", () => { resetFilters(); render(); });
 byId("empty-action").addEventListener("click", () => {
-  const hasFilters = searchTerms.length || category !== "all" || ["brand","retailer","price","discount"].some(id => controls[id].value);
+  const hasFilters = searchTerms.length || category !== "all" || filterKeys.some(id => controls[id].value);
   if (!hasFilters) view = view === "all" ? "disliked" : "all";
   resetFilters();
   render();
 });
 for (const [id, key] of [["brand","brand"], ["retailer","seller"]]) {
-  [...new Set(products.map(p => p[key]))].sort((a,b) => a.localeCompare(b)).forEach(value =>
+  [...new Set(catalogue.map(p => p[key]))].sort((a,b) => a.localeCompare(b)).forEach(value =>
     controls[id].append(new Option(value, value)));
 }
 function restartResults() {
   visibleLimit = batchSize;
   render();
 }
-for (const id of ["brand", "retailer", "price", "discount", "sort"]) controls[id].addEventListener("change", restartResults);
+for (const id of [...filterKeys, "sort"]) controls[id].addEventListener("change", restartResults);
 byId("search").addEventListener("input", restartResults);
 byId("show-more").addEventListener("click", () => {
   const start = visibleLimit;
@@ -233,15 +256,84 @@ byId("show-more").addEventListener("click", () => {
   render();
   controls.items.children[start]?.querySelector("h2 a")?.focus({preventScroll:true});
 });
-const initial = new URLSearchParams(location.search);
 const requestedCategory = initial.get("occasion");
 if ([...document.querySelectorAll("[data-category]")].some(button => button.dataset.category === requestedCategory)) category = requestedCategory;
-for (const key of ["brand", "retailer", "price", "discount", "sort"]) {
+for (const key of [...filterKeys, "sort"]) {
+  if (key === "size" && !isHim) continue;
   if ([...controls[key].options].some(option => option.value === initial.get(key))) controls[key].value = initial.get(key);
 }
 byId("search").value = initial.get("q") || "";
-byId("coverage").textContent = products.length + " sale finds across " + new Set(products.map(p => p.brand)).size + " brands. Outing dresses, Friday office looks and activewear.";
+byId("coverage").textContent = catalogue.length + " sale finds across " + new Set(catalogue.map(p => p.brand)).size + " brands. " +
+  (isHim ? "Outings, smart-casual Fridays and sport in M, L or a 32″ waist." : "Outing dresses, Friday office looks and activewear.");
+byId(edit + "-edit").setAttribute("aria-current", "page");
+document.body.dataset.edit = edit;
+document.querySelector('[data-view="shared"]').hidden = sharedParam === null;
+byId("size-filter").hidden = !isHim;
+if (isHim) {
+  byId("outings-label").textContent = "Outings";
+  byId("search").placeholder = "Search linen, polo, olive…";
+  byId("research-scope").textContent = "More than 6,000 listings were screened across Indian fashion retailers and sports specialists. The men’s edit covers M or L tops and 32″ waists. The size on each card was available at the displayed price when checked.";
+  byId("research-fit").textContent = "For shirts and tees, compare chest and shoulder measurements with a piece you own. For sports bottoms with letter sizes, the fit note gives the retailer’s equivalent for a 32″ waist.";
+}
 window.addEventListener("storage", event => {
   if (event.key === preferenceKey || event.key === null) { votes = loadVotes(); render(); }
+});
+
+function listItems() {
+  return catalogue.filter(p => view === "shared" ? sharedIds.has(p.id) : votes[p.id] === "liked");
+}
+
+byId("share-list").addEventListener("click", async () => {
+  const items = listItems();
+  if (!items.length) return;
+  const url = new URL(location.pathname, location.origin);
+  url.searchParams.set("edit", edit);
+  url.hash = new URLSearchParams({list: items.map(p => p.id).join(",")}).toString();
+  if (typeof navigator.share === "function") {
+    try {
+      await navigator.share({title: "Friday Fitting Room · " + editName, url: url.href});
+      return;
+    } catch (error) {
+      if (error.name === "AbortError") return;
+    }
+  }
+  try {
+    await navigator.clipboard.writeText(url.href);
+    byId("list-status").textContent = "Shopping-list link copied.";
+  } catch {
+    byId("copy-fallback").hidden = false;
+    const input = byId("share-url");
+    input.value = url.href;
+    input.focus();
+    input.select();
+  }
+});
+
+function csvCell(value) {
+  const text = String(value ?? "");
+  const safe = /^[=+@\-\t\r]/.test(text) ? "'" + text : text;
+  return '"' + safe.replaceAll('"', '""') + '"';
+}
+
+byId("export-list").addEventListener("click", () => {
+  const items = listItems();
+  if (!items.length) return;
+  const rows = [["Product", "Brand", "Retailer", "Sale price (INR)", "Original price (INR)", "Discount (%)", "Available size", "Order link", "Prices checked"]];
+  const exportSizes = isHim ? ["M", "L", "32"] : [];
+  rows[0].push(...exportSizes.map(size => "Order link · " + (size === "32" ? "32-inch waist" : size)));
+  for (const p of items) {
+    const links = exportSizes.map(size => p.sizes.includes(size) ? (p.sizeUrls?.[size] || p.url) : "");
+    rows.push([p.name, p.brand, p.seller, p.price, p.mrp, p.off, p.size, p.url, "2026-11-27", ...links]);
+  }
+  const csv = "\uFEFF" + rows.map(row => row.map(csvCell).join(",")).join("\r\n") + "\r\n";
+  const blobUrl = URL.createObjectURL(new Blob([csv], {type:"text/csv;charset=utf-8"}));
+  const link = document.createElement("a");
+  link.href = blobUrl;
+  link.download = "friday-fitting-room-" + edit + "-" + new Date().toISOString().slice(0,10) + ".csv";
+  document.body.append(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(blobUrl), 60000);
+  byId("list-status").textContent = "CSV prepared with " + items.length + (items.length === 1 ? " product link." : " product links.");
 });
 render();
