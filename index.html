@@ -7,9 +7,9 @@
   <meta name="description" content="A shoppable edit of Indian fashion sale finds. Compare fabrics, fit and prices, and keep your own shortlist.">
   <title>Friday Fitting Room · The Black Friday edit</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
-  <script src="catalog.js" defer></script>
-  <script src="app.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=3">
+  <script src="catalog.js?v=3" defer></script>
+  <script src="app.js?v=3" defer></script>
 </head>
 <body>
   <a class="skip" href="#collection">Skip to the clothes</a>
@@ -20,7 +20,7 @@
   <main class="wrap">
     <section class="intro" aria-labelledby="headline">
       <div><h1 id="headline">The Black Friday <em>edit.</em></h1>
-      <p>Outing dresses, easy office looks and pieces built for a workout.</p></div>
+      <p><span id="coverage">Outing dresses, Friday office looks and activewear.</span></p></div>
     </section>
     <section id="collection" aria-label="Browse the shortlist">
       <nav class="views" aria-label="Your shortlist">
@@ -46,12 +46,20 @@
         <button id="clear-filters" type="button">Clear filters</button>
       </div>
       <div class="results-line"><p id="result-count" aria-live="polite"></p>
+        <input id="search" type="search" aria-label="Search the catalogue" placeholder="Search cotton, polo, lilac…">
         <label class="sort">Sort <select id="sort"><option value="edit">Editor's picks</option><option value="cheap">Price · low to high</option><option value="dear">Price · high to low</option><option value="saving">Biggest discount</option></select></label>
       </div>
       <p id="storage-note" class="storage-note" hidden>Browser storage is unavailable. Your votes will last for this visit.</p>
       <div id="items" class="products"></div>
+      <button id="show-more" class="show-more" type="button" hidden>Show more pieces</button>
       <div id="empty" hidden><h2 id="empty-title"></h2><p id="empty-copy"></p><button id="empty-action"></button></div>
     </section>
+    <details class="research">
+      <summary>What was checked</summary>
+      <p>More than 5,000 listings were screened across Indian fashion labels, department stores and sports specialists. The selection favours discounted styles with a retailer photograph, a direct buying link and online availability in S or a comparable size. Some pieces suit more than one occasion.</p>
+      <p>Fabric, lining, stretch, pockets and adjustability informed the selection. The notes draw on retailer specifications, photographs and buyer feedback where available. Sale prices apply to the linked colour and size, before optional coupons or shipping.</p>
+      <p>For a 28″ waist, compare the hip and bust measurements too, especially for woven dresses, close-cut shorts and sports bras. Brand charts vary. Each card opens the retailer’s product page for current sizes and checkout terms.</p>
+    </details>
     <footer><span>Prices and online sizes checked 27 November 2026. Delivery and final prices depend on the retailer.</span><span>Votes are saved in this browser.</span></footer>
   </main>
   <div id="notice" class="notice" hidden><span role="status" id="notice-text"></span><button id="undo">Undo</button></div>

@@ -6,12 +6,15 @@ const controls = Object.fromEntries(
   ["items", "filters", "brand", "retailer", "price", "discount", "sort", "empty", "notice"].map(id => [id, document.getElementById(id)])
 );
 const byId = id => document.getElementById(id);
+const batchSize = 36;
+let visibleLimit = batchSize;
 let view = "all";
 let category = "all";
 let lastAction = null;
 let noticeTimer;
 let persistent = true;
 let votes = loadVotes();
+const searchableText = new Map(products.map(p => [p.id, [p.name, p.brand, p.seller, p.why, p.detail].join(" ").toLowerCase()]));
 
 function loadVotes() {
   try {
@@ -114,13 +117,16 @@ function inView(product) {
 
 function matchesFilters(product) {
   return (category === "all" || product.categories.includes(category)) &&
+    searchTerms.every(term => searchableText.get(product.id).includes(term)) &&
     (!controls.brand.value || product.brand === controls.brand.value) &&
     (!controls.retailer.value || product.seller === controls.retailer.value) &&
     (!controls.price.value || product.price <= Number(controls.price.value)) &&
     (!controls.discount.value || product.off >= Number(controls.discount.value));
 }
 
+let searchTerms = [];
 function render() {
+  searchTerms = byId("search").value.toLowerCase().trim().split(/\s+/).filter(Boolean);
   const counts = { liked: 0, disliked: 0 };
   Object.values(votes).forEach(vote => counts[vote]++);
   counts.all = products.length - counts.disliked;
@@ -136,11 +142,14 @@ function render() {
     saving: (a,b) => b.off - a.off
   };
   if (comparisons[controls.sort.value]) visible.sort(comparisons[controls.sort.value]);
-  controls.items.replaceChildren(...visible.map(card));
+  controls.items.replaceChildren(...visible.slice(0, visibleLimit).map(card));
+  const more = byId("show-more");
+  more.hidden = visible.length <= visibleLimit;
+  if (!more.hidden) more.textContent = "Show " + Math.min(batchSize, visible.length - visibleLimit) + " more · " + (visible.length - visibleLimit) + " remaining";
   byId("result-count").textContent = visible.length + (visible.length === 1 ? " piece" : " pieces");
   controls.empty.hidden = !!visible.length;
   if (!visible.length) {
-    const filtered = Boolean(activeFilters || category !== "all");
+    const filtered = Boolean(activeFilters || category !== "all" || searchTerms.length);
     byId("empty-title").textContent = filtered ? "No matches here" : view === "liked" ? "Your favourites go here" : view === "disliked" ? "No dislikes yet" : "All pieces are in Disliked";
     byId("empty-copy").textContent = filtered ? "Clear the filters to see more pieces." : view === "liked" ? "Tap Like on any piece to keep it here." : view === "disliked" ? "Pieces you dislike can be restored here." : "Open Disliked to restore a piece.";
     byId("empty-action").textContent = filtered ? "Clear filters" : view === "all" ? "View disliked" : "Browse all items";
@@ -149,6 +158,8 @@ function render() {
 
 function resetFilters() {
   category = "all";
+  visibleLimit = batchSize;
+  byId("search").value = "";
   for (const key of ["brand", "retailer", "price", "discount"]) controls[key].value = "";
 }
 
@@ -192,6 +203,7 @@ document.querySelectorAll("[data-view]").forEach(button => button.addEventListen
 }));
 document.querySelectorAll("[data-category]").forEach(button => button.addEventListener("click", () => {
   category = button.dataset.category;
+  visibleLimit = batchSize;
   render();
 }));
 byId("open-filters").addEventListener("click", event => {
@@ -200,7 +212,7 @@ byId("open-filters").addEventListener("click", event => {
 });
 byId("clear-filters").addEventListener("click", () => { resetFilters(); render(); });
 byId("empty-action").addEventListener("click", () => {
-  const hasFilters = category !== "all" || ["brand","retailer","price","discount"].some(id => controls[id].value);
+  const hasFilters = searchTerms.length || category !== "all" || ["brand","retailer","price","discount"].some(id => controls[id].value);
   if (!hasFilters) view = view === "all" ? "disliked" : "all";
   resetFilters();
   render();
@@ -209,7 +221,26 @@ for (const [id, key] of [["brand","brand"], ["retailer","seller"]]) {
   [...new Set(products.map(p => p[key]))].sort((a,b) => a.localeCompare(b)).forEach(value =>
     controls[id].append(new Option(value, value)));
 }
-for (const id of ["brand", "retailer", "price", "discount", "sort"]) controls[id].addEventListener("change", render);
+function restartResults() {
+  visibleLimit = batchSize;
+  render();
+}
+for (const id of ["brand", "retailer", "price", "discount", "sort"]) controls[id].addEventListener("change", restartResults);
+byId("search").addEventListener("input", restartResults);
+byId("show-more").addEventListener("click", () => {
+  const start = visibleLimit;
+  visibleLimit += batchSize;
+  render();
+  controls.items.children[start]?.querySelector("h2 a")?.focus({preventScroll:true});
+});
+const initial = new URLSearchParams(location.search);
+const requestedCategory = initial.get("occasion");
+if ([...document.querySelectorAll("[data-category]")].some(button => button.dataset.category === requestedCategory)) category = requestedCategory;
+for (const key of ["brand", "retailer", "price", "discount", "sort"]) {
+  if ([...controls[key].options].some(option => option.value === initial.get(key))) controls[key].value = initial.get(key);
+}
+byId("search").value = initial.get("q") || "";
+byId("coverage").textContent = products.length + " sale finds across " + new Set(products.map(p => p.brand)).size + " brands. Outing dresses, Friday office looks and activewear.";
 window.addEventListener("storage", event => {
   if (event.key === preferenceKey || event.key === null) { votes = loadVotes(); render(); }
 });
