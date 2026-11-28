@@ -60,6 +60,7 @@ const statusLabels = {
   unverified: "Stock unconfirmed"
 };
 const hasSale = product => product.status === "available";
+const isNewPick = product => product.batch === "cyber-monday-2026";
 const voteIcon = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M7 10H3v11h4zM7 10l5-7c1-1 3 0 2.5 2l-1 5h6c1.3 0 2 1.1 1.7 2.3l-1.5 6.4c-.3 1.4-1.3 2.3-2.8 2.3H11l-4-1"/></svg>';
 
 function element(tag, className, text) {
@@ -113,7 +114,7 @@ function card(product, position) {
   const brand = element("div", "brand");
   brand.append(element("strong", "", product.brand));
   if (product.seller !== product.brand) brand.append(element("span", "", "· " + product.seller));
-  if (product.added) brand.append(element("span", "new-label", "New pick"));
+  if (isNewPick(product)) brand.append(element("span", "new-label", "New pick"));
   const title = element("h2");
   const titleLink = retailerLink(shopUrl);
   titleLink.textContent = product.name;
@@ -143,7 +144,7 @@ function inView(product) {
   if (view === "liked" || view === "disliked") return votes[product.id] === view;
   if (votes[product.id] === "disliked") return false;
   if (view === "updates") return !hasSale(product);
-  return hasSale(product) && (view === "all" || product.added);
+  return hasSale(product) && (view === "all" || isNewPick(product));
 }
 
 function matchesFilters(product) {
@@ -166,7 +167,7 @@ function render() {
     if (vote === "disliked") continue;
     if (hasSale(product)) {
       counts.all++;
-      if (product.added) counts.new++;
+      if (isNewPick(product)) counts.new++;
     } else counts.updates++;
   }
   Object.entries(counts).forEach(([key, count]) => { byId("n-" + key).textContent = count; });

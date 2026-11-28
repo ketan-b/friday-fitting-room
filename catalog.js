@@ -42,8 +42,8 @@ const products = [
     "brand": "H&M",
     "seller": "H&M",
     "name": "Grey fine-knit polo dress",
-    "price": 799.0,
-    "mrp": 2699.0,
+    "price": 799,
+    "mrp": 2699,
     "off": 70,
     "size": "S available",
     "categories": [
@@ -94,6 +94,91 @@ const products = [
     "status": "ended",
     "checked": "2026-11-29",
     "priceChecked": "2026-11-29"
+  },
+  {
+    "name": "Leilani bubble-bodice midi",
+    "brand": "Forever New",
+    "why": "Wear with low heels for an evening out.",
+    "detail": "Midi length with a bubble-shaped bodice.",
+    "categories": [
+      "outings"
+    ],
+    "url": "https://www.forevernew.co.in/products/leilani-bubble-bodice-midi-dress-pink?variant=45724510584915",
+    "id": "cm-forever-8002557575251",
+    "seller": "Forever New",
+    "status": "available",
+    "added": "2026-11-29",
+    "batch": "cyber-monday-2026",
+    "checked": "2026-11-29",
+    "priceChecked": "2026-11-29",
+    "price": 3995.0,
+    "mrp": 7800.0,
+    "size": "S/8 available",
+    "off": 49
+  },
+  {
+    "name": "Avery floral long-sleeve blouse",
+    "brand": "Forever New",
+    "why": "Try with simple dark trousers for Friday.",
+    "detail": "Long-sleeved blouse with a floral print.",
+    "categories": [
+      "office",
+      "outings"
+    ],
+    "url": "https://www.forevernew.co.in/products/avery-long-sleeve-blouse-light-glade-floral?variant=67607639883859",
+    "id": "cm-forever-15396906991699",
+    "seller": "Forever New",
+    "status": "available",
+    "added": "2026-11-29",
+    "batch": "cyber-monday-2026",
+    "checked": "2026-11-29",
+    "priceChecked": "2026-11-29",
+    "price": 3660.0,
+    "mrp": 6100.0,
+    "size": "S/8 available",
+    "off": 40
+  },
+  {
+    "name": "Fleur cape-shoulder maxi",
+    "brand": "Forever New",
+    "why": "A dressier option for a dinner or a wedding guest outfit.",
+    "detail": "Maxi silhouette with a cape sleeve on one side.",
+    "categories": [
+      "outings"
+    ],
+    "url": "https://www.forevernew.co.in/products/fleur-cape-shoulder-maxi-dress-porcelain?variant=45724499476563",
+    "id": "cm-forever-8002555314259",
+    "seller": "Forever New",
+    "status": "available",
+    "added": "2026-11-29",
+    "batch": "cyber-monday-2026",
+    "checked": "2026-11-29",
+    "priceChecked": "2026-11-29",
+    "price": 3760.0,
+    "mrp": 9400.0,
+    "size": "S/8 available",
+    "off": 60
+  },
+  {
+    "name": "Sleeveless cotton denim A-line dress",
+    "brand": "Chemistry",
+    "why": "Pair it with trainers or flats for a daytime outing.",
+    "detail": "100% cotton 5.5oz denim in an A-line cut.",
+    "categories": [
+      "outings"
+    ],
+    "url": "https://chemistryindia.com/products/denim-plain-a-line-dress?variant=53255481557152",
+    "id": "cm-chem-15313946411168",
+    "seller": "Chemistry",
+    "status": "available",
+    "added": "2026-11-29",
+    "batch": "cyber-monday-2026",
+    "checked": "2026-11-29",
+    "priceChecked": "2026-11-29",
+    "price": 1749.0,
+    "mrp": 2499.0,
+    "size": "S available",
+    "off": 30
   },
   {
     "name": "Remi hardware jersey midi",
@@ -410,12 +495,120 @@ const products = [
     "priceChecked": "2026-11-29"
   },
   {
+    "name": "Crushed-viscose striped slit dress",
+    "brand": "Chemistry",
+    "why": "Wear with simple sandals so the stripes stand out.",
+    "detail": "Crushed viscose with side slit and striped finish.",
+    "categories": [
+      "outings"
+    ],
+    "url": "https://chemistryindia.com/products/crushed-viscose-side-slit-striped-dress?variant=52895151161504",
+    "id": "cm-chem-15196582248608",
+    "seller": "Chemistry",
+    "status": "available",
+    "added": "2026-11-29",
+    "batch": "cyber-monday-2026",
+    "checked": "2026-11-29",
+    "priceChecked": "2026-11-29",
+    "price": 1604.0,
+    "mrp": 3699.0,
+    "size": "S available",
+    "off": 57
+  },
+  {
+    "name": "White embroidered cropped shirt",
+    "brand": "ONLY",
+    "why": "Wear with a higher-rise trouser or a straight midi skirt.",
+    "detail": "Cropped shirt with embroidered detail.",
+    "categories": [
+      "office",
+      "outings"
+    ],
+    "url": "https://www.only.in/products/902429501-white-embroidered-cropped-shirt?variant=48287920750806",
+    "id": "cm-only-9360310304982",
+    "seller": "ONLY",
+    "status": "available",
+    "added": "2026-11-29",
+    "batch": "cyber-monday-2026",
+    "checked": "2026-11-29",
+    "priceChecked": "2026-11-29",
+    "price": 1040.0,
+    "mrp": 2599.0,
+    "size": "S available",
+    "off": 60
+  },
+  {
+    "name": "Black textured camp-collar shirt",
+    "brand": "ONLY",
+    "why": "Pair with high-rise jeans or straight work trousers.",
+    "detail": "A relaxed cropped cut with a camp collar.",
+    "categories": [
+      "office",
+      "outings"
+    ],
+    "url": "https://www.only.in/products/902429407-black-textured-cropped-shirt?variant=48287920095446",
+    "id": "cm-only-9360310206678",
+    "seller": "ONLY",
+    "status": "available",
+    "added": "2026-11-29",
+    "batch": "cyber-monday-2026",
+    "checked": "2026-11-29",
+    "priceChecked": "2026-11-29",
+    "price": 920.0,
+    "mrp": 2299.0,
+    "size": "S available",
+    "off": 60
+  },
+  {
+    "name": "Light-blue ruffle denim shirt",
+    "brand": "ONLY",
+    "why": "Try it with black trousers for Friday.",
+    "detail": "Fitted shape with a ruffle detail in light-wash denim.",
+    "categories": [
+      "office",
+      "outings"
+    ],
+    "url": "https://www.only.in/products/902476901-blue-ruffle-detail-denim-shirt?variant=48135712997590",
+    "id": "cm-only-9330560172246",
+    "seller": "ONLY",
+    "status": "available",
+    "added": "2026-11-29",
+    "batch": "cyber-monday-2026",
+    "checked": "2026-11-29",
+    "priceChecked": "2026-11-29",
+    "price": 1200.0,
+    "mrp": 2999.0,
+    "size": "S available",
+    "off": 60
+  },
+  {
+    "name": "Viola floral mini dress",
+    "brand": "KAZO",
+    "why": "A floral mini for lunch with flats or low heels.",
+    "detail": "Floral print and mini length.",
+    "categories": [
+      "outings"
+    ],
+    "url": "https://kazo.com/products/kz01302?variant=46771236634867",
+    "id": "cm-kazo-9053922230515",
+    "seller": "KAZO",
+    "status": "available",
+    "added": "2026-11-29",
+    "batch": "cyber-monday-2026",
+    "checked": "2026-11-29",
+    "priceChecked": "2026-11-29",
+    "price": 1047.0,
+    "mrp": 3490.0,
+    "size": "S available",
+    "off": 70
+  },
+  {
     "id": "hm-grey",
     "brand": "H&M",
     "seller": "H&M",
     "name": "Charcoal draped tiered dress",
-    "price": 669.0,
-    "mrp": 1499.0,
+    "price": 669,
+    "mrp": 1499,
     "off": 55,
     "size": "S and M available",
     "categories": [
@@ -705,6 +898,349 @@ const products = [
     "status": "ended",
     "checked": "2026-11-29",
     "priceChecked": "2026-11-29"
+  },
+  {
+    "name": "Gerua red geometric A-line dress",
+    "brand": "Libas",
+    "why": "Try with a tan sandal and the shoulder bag in your photos.",
+    "detail": "Cotton-blend A-line midi with woven geometric details.",
+    "categories": [
+      "outings"
+    ],
+    "url": "https://www.libas.in/products/red-ethnic-woven-design-cotton-blend-a-line-one-piece-dress-g3083?variant=46389046706326",
+    "id": "cm-libas-8656743465110",
+    "seller": "Libas",
+    "status": "available",
+    "added": "2026-11-29",
+    "batch": "cyber-monday-2026",
+    "checked": "2026-11-29",
+    "priceChecked": "2026-11-29",
+    "price": 519.0,
+    "mrp": 1599.0,
+    "size": "S available",
+    "off": 68
+  },
+  {
+    "name": "Pink floral silk-blend A-line dress",
+    "brand": "Libas",
+    "why": "For a weekend lunch with simple sandals.",
+    "detail": "Flared midi in a floral silk blend.",
+    "categories": [
+      "outings"
+    ],
+    "url": "https://www.libas.in/products/libas-pink-floral-printed-a-line-silk-blend-dress-43687?variant=50523909521558",
+    "id": "cm-libas-10316463898774",
+    "seller": "Libas",
+    "status": "available",
+    "added": "2026-11-29",
+    "batch": "cyber-monday-2026",
+    "checked": "2026-11-29",
+    "priceChecked": "2026-11-29",
+    "price": 1049.0,
+    "mrp": 2499.0,
+    "size": "S available",
+    "off": 58
+  },
+  {
+    "name": "Brown Overlap tee",
+    "brand": "CAVA",
+    "why": "Pair with a court skort or running shorts.",
+    "detail": "Overlap detailing on an athleisure tee.",
+    "categories": [
+      "gym",
+      "court"
+    ],
+    "url": "https://cavaathleisure.com/products/brown-overlap-tee?variant=51776605946172",
+    "id": "cm-cava-9612973408572",
+    "seller": "CAVA",
+    "status": "available",
+    "added": "2026-11-29",
+    "batch": "cyber-monday-2026",
+    "checked": "2026-11-29",
+    "priceChecked": "2026-11-29",
+    "price": 999.0,
+    "mrp": 1699.0,
+    "size": "S available",
+    "off": 41
+  },
+  {
+    "name": "Lilac Swirl tennis skort",
+    "brand": "CAVA",
+    "why": "Try it with a plain white training top.",
+    "detail": "Tennis skort with an outer skirt.",
+    "categories": [
+      "court",
+      "gym"
+    ],
+    "url": "https://cavaathleisure.com/products/lilac-swirl-tennis-skort?variant=50637847888188",
+    "id": "cm-cava-9852997108028",
+    "seller": "CAVA",
+    "status": "available",
+    "added": "2026-11-29",
+    "batch": "cyber-monday-2026",
+    "checked": "2026-11-29",
+    "priceChecked": "2026-11-29",
+    "price": 1399.0,
+    "mrp": 1999.0,
+    "size": "S available",
+    "off": 30
+  },
+  {
+    "name": "Burgundy Aerial contrast leggings",
+    "brand": "CAVA",
+    "why": "Wear with a dark training tee for the gym.",
+    "detail": "Contrast detail in the Aerial leggings range.",
+    "categories": [
+      "gym"
+    ],
+    "url": "https://cavaathleisure.com/products/burgundy-aerial-contrast-leggings?variant=51798471213372",
+    "id": "cm-cava-10065416749372",
+    "seller": "CAVA",
+    "status": "available",
+    "added": "2026-11-29",
+    "batch": "cyber-monday-2026",
+    "checked": "2026-11-29",
+    "priceChecked": "2026-11-29",
+    "price": 1000.0,
+    "mrp": 2499.0,
+    "size": "S available",
+    "off": 60
+  },
+  {
+    "name": "Charcoal asymmetric satin dress",
+    "brand": "H&M",
+    "why": "Wear with low heels or sandals for dinner.",
+    "detail": "Asymmetric satin silhouette.",
+    "categories": [
+      "outings"
+    ],
+    "url": "https://www2.hm.com/en_in/productpage.1353475001.html",
+    "id": "hm-1353475001",
+    "seller": "H&M",
+    "status": "available",
+    "added": "2026-11-29",
+    "batch": "cyber-monday-2026",
+    "checked": "2026-11-29",
+    "priceChecked": "2026-11-29",
+    "price": 1149,
+    "mrp": 2299,
+    "size": "S and M available",
+    "off": 50
+  },
+  {
+    "name": "Dark denim short-sleeve dress",
+    "brand": "H&M",
+    "why": "Try it with flats on a casual Friday.",
+    "detail": "Short-sleeve dress in dark blue denim.",
+    "categories": [
+      "outings",
+      "office"
+    ],
+    "url": "https://www2.hm.com/en_in/productpage.1360359001.html",
+    "id": "hm-1360359001",
+    "seller": "H&M",
+    "status": "available",
+    "added": "2026-11-29",
+    "batch": "cyber-monday-2026",
+    "checked": "2026-11-29",
+    "priceChecked": "2026-11-29",
+    "price": 1499,
+    "mrp": 2999,
+    "size": "S and M available",
+    "off": 50
+  },
+  {
+    "name": "Dusty-green paisley tunic dress",
+    "brand": "H&M",
+    "why": "A relaxed option for lunch with sandals.",
+    "detail": "Balloon sleeves and a paisley print.",
+    "categories": [
+      "outings"
+    ],
+    "url": "https://www2.hm.com/en_in/productpage.1359613001.html",
+    "id": "hm-1359613001",
+    "seller": "H&M",
+    "status": "available",
+    "added": "2026-11-29",
+    "batch": "cyber-monday-2026",
+    "checked": "2026-11-29",
+    "priceChecked": "2026-11-29",
+    "price": 1149,
+    "mrp": 2299,
+    "size": "S and M available",
+    "off": 50
+  },
+  {
+    "name": "Blue floral tie-belt shirt dress",
+    "brand": "H&M",
+    "why": "Wear with flats for Friday or sandals after work.",
+    "detail": "Shirt-dress cut with a tie belt.",
+    "categories": [
+      "office",
+      "outings"
+    ],
+    "url": "https://www2.hm.com/en_in/productpage.1355267002.html",
+    "id": "hm-1355267002",
+    "seller": "H&M",
+    "status": "available",
+    "added": "2026-11-29",
+    "batch": "cyber-monday-2026",
+    "checked": "2026-11-29",
+    "priceChecked": "2026-11-29",
+    "price": 999,
+    "mrp": 1999,
+    "size": "S and M available",
+    "off": 50
+  },
+  {
+    "name": "Black floral button-front midi",
+    "brand": "H&M",
+    "why": "Pair with brown sandals for a weekend outing.",
+    "detail": "Midi-length floral dress with a button front.",
+    "categories": [
+      "outings"
+    ],
+    "url": "https://www2.hm.com/en_in/productpage.1348924003.html",
+    "id": "hm-1348924003",
+    "seller": "H&M",
+    "status": "available",
+    "added": "2026-11-29",
+    "batch": "cyber-monday-2026",
+    "checked": "2026-11-29",
+    "priceChecked": "2026-11-29",
+    "price": 1149,
+    "mrp": 2299,
+    "size": "S and M available",
+    "off": 50
+  },
+  {
+    "name": "Coral tie-belt tunic dress",
+    "brand": "H&M",
+    "why": "Try this with a warm-toned shoulder bag.",
+    "detail": "Tunic shape with an adjustable tie belt.",
+    "categories": [
+      "outings"
+    ],
+    "url": "https://www2.hm.com/en_in/productpage.1360598001.html",
+    "id": "hm-1360598001",
+    "seller": "H&M",
+    "status": "available",
+    "added": "2026-11-29",
+    "batch": "cyber-monday-2026",
+    "checked": "2026-11-29",
+    "priceChecked": "2026-11-29",
+    "price": 1399,
+    "mrp": 2799,
+    "size": "S and M available",
+    "off": 50
+  },
+  {
+    "name": "Cream draped satin dress",
+    "brand": "H&M",
+    "why": "A soft neutral for a dressier evening out.",
+    "detail": "Satin with a draped cut.",
+    "categories": [
+      "outings"
+    ],
+    "url": "https://www2.hm.com/en_in/productpage.1350768004.html",
+    "id": "hm-1350768004",
+    "seller": "H&M",
+    "status": "available",
+    "added": "2026-11-29",
+    "batch": "cyber-monday-2026",
+    "checked": "2026-11-29",
+    "priceChecked": "2026-11-29",
+    "price": 1099,
+    "mrp": 1999,
+    "size": "S and M available",
+    "off": 45
+  },
+  {
+    "name": "Ink-blue button-down midi",
+    "brand": "Twenty Dresses",
+    "why": "Wear with brown flats for Friday or a casual lunch.",
+    "detail": "Midi length with a button front and short frill sleeves.",
+    "categories": [
+      "outings",
+      "office"
+    ],
+    "url": "https://www.nykaafashion.com/twenty-dresses-by-nykaa-fashion-ink-blue-short-frill-sleeves-button-down-midi-dress/p/18173074",
+    "id": "cm-nykaa-18173074",
+    "seller": "Nykaa Fashion",
+    "status": "available",
+    "added": "2026-11-29",
+    "batch": "cyber-monday-2026",
+    "checked": "2026-11-29",
+    "priceChecked": "2026-11-29",
+    "price": 725,
+    "mrp": 3295,
+    "size": "S available",
+    "off": 78
+  },
+  {
+    "name": "Navy Ultimate pocket capris",
+    "brand": "Blissclub",
+    "why": "Pair with a breathable tee for training.",
+    "detail": "High-rise capris with two pockets.",
+    "categories": [
+      "gym"
+    ],
+    "url": "https://blissclub.com/products/high-waisted-sports-capris-with-2-pockets?variant=44017231823104",
+    "id": "cm-bliss-8295414432000",
+    "seller": "Blissclub",
+    "status": "available",
+    "added": "2026-11-29",
+    "batch": "cyber-monday-2026",
+    "checked": "2026-11-29",
+    "priceChecked": "2026-11-29",
+    "price": 999.0,
+    "mrp": 2299.0,
+    "size": "S-elene available",
+    "off": 57
+  },
+  {
+    "name": "Teal Groove-in cotton leggings",
+    "brand": "Blissclub",
+    "why": "A soft option for low-impact sessions or errands.",
+    "detail": "Cotton ankle-length leggings with two pockets.",
+    "categories": [
+      "gym",
+      "outings"
+    ],
+    "url": "https://blissclub.com/products/high-waisted-cotton-ankle-length-leggings-with-2-pockets?variant=43593410085120",
+    "id": "cm-bliss-7961292603648",
+    "seller": "Blissclub",
+    "status": "available",
+    "added": "2026-11-29",
+    "batch": "cyber-monday-2026",
+    "checked": "2026-11-29",
+    "priceChecked": "2026-11-29",
+    "price": 1299.0,
+    "mrp": 1899.0,
+    "size": "S-elene available",
+    "off": 32
+  },
+  {
+    "name": "Madder-brown Ultimate palazzo pants",
+    "brand": "Blissclub",
+    "why": "Pair with a tucked cotton tee for a day out.",
+    "detail": "A wide palazzo leg.",
+    "categories": [
+      "outings",
+      "gym"
+    ],
+    "url": "https://blissclub.com/products/ultimate-palazzo-pants?variant=49093421990144",
+    "id": "cm-bliss-8734959862016",
+    "seller": "Blissclub",
+    "status": "available",
+    "added": "2026-11-29",
+    "batch": "cyber-monday-2026",
+    "checked": "2026-11-29",
+    "priceChecked": "2026-11-29",
+    "price": 1299.0,
+    "mrp": 1999.0,
+    "size": "S-elene · regular length available",
+    "off": 35
   },
   {
     "id": "forever-8020499038291",
@@ -997,7 +1533,7 @@ const products = [
     "priceChecked": "2026-11-29",
     "price": 1429.0,
     "mrp": 2199.0,
-    "size": "S · Petite available",
+    "size": "S available",
     "off": 35
   },
   {
@@ -1018,7 +1554,7 @@ const products = [
     "priceChecked": "2026-11-29",
     "price": 1399.0,
     "mrp": 1999.0,
-    "size": "S · Regular available",
+    "size": "S available",
     "off": 30
   },
   {
@@ -1203,7 +1739,7 @@ const products = [
     "priceChecked": "2026-11-29",
     "price": 1999.0,
     "mrp": 2499.0,
-    "size": "S-elene · regular length available",
+    "size": "S-elene available",
     "off": 20
   },
   {
@@ -1245,7 +1781,7 @@ const products = [
     "priceChecked": "2026-11-29",
     "price": 999.0,
     "mrp": 2199.0,
-    "size": "S-elene · regular length available",
+    "size": "S-elene available",
     "off": 55
   },
   {
@@ -1508,8 +2044,8 @@ const products = [
     "brand": "H&M",
     "seller": "H&M",
     "name": "Lilac smocked mini dress",
-    "price": 1199.0,
-    "mrp": 2299.0,
+    "price": 1199,
+    "mrp": 2299,
     "off": 48,
     "size": "S and M available",
     "categories": [
@@ -2031,10 +2567,10 @@ const products = [
     "brand": "H&M",
     "seller": "H&M",
     "name": "Cream crinkled boat-neck dress",
-    "price": 669.0,
-    "mrp": 1499.0,
+    "price": 669,
+    "mrp": 1499,
     "off": 55,
-    "size": "S available",
+    "size": "S and M available",
     "categories": [
       "outings"
     ],
@@ -2493,8 +3029,8 @@ const products = [
     "brand": "H&M",
     "seller": "H&M",
     "name": "Pink cotton T-shirt dress",
-    "price": 699.0,
-    "mrp": 999.0,
+    "price": 699,
+    "mrp": 999,
     "off": 30,
     "size": "S available",
     "categories": [
@@ -2898,17 +3434,17 @@ const products = [
     "brand": "H&M",
     "seller": "H&M",
     "name": "Dark-brown metal-detail draped dress",
-    "price": 819.0,
-    "mrp": 1499.0,
+    "price": 819,
+    "mrp": 1499,
     "off": 45,
-    "size": "S available",
+    "size": "S sold out",
     "categories": [
       "outings"
     ],
     "why": "A particularly strong evening buy at ₹749. A small metal accent draws the folds together at the waist.",
     "detail": "Sleeveless mock neck, gathered side and a slit. Look at the slit height if she’ll be sitting or walking a lot.",
     "url": "https://www2.hm.com/en_in/productpage.1364264001.html",
-    "status": "available",
+    "status": "out",
     "checked": "2026-11-29",
     "priceChecked": "2026-11-29"
   },
@@ -3283,10 +3819,10 @@ const products = [
     "brand": "H&M",
     "seller": "H&M",
     "name": "Pale-yellow floral frill dress",
-    "price": 749.0,
-    "mrp": 1499.0,
+    "price": 749,
+    "mrp": 1499,
     "off": 50,
-    "size": "S available",
+    "size": "S and M available",
     "categories": [
       "outings"
     ],
@@ -3651,17 +4187,17 @@ const products = [
     "brand": "H&M",
     "seller": "H&M",
     "name": "Black crinkled cowl-neck dress",
-    "price": 749.0,
-    "mrp": 1499.0,
+    "price": 749,
+    "mrp": 1499,
     "off": 50,
-    "size": "S available",
+    "size": "S sold out",
     "categories": [
       "outings"
     ],
     "why": "A ₹749 answer to the dark draped dress in the reference photos. Black sandals and a small bag are enough.",
     "detail": "A cowl neck and textured surface let the fabric drape at the front.",
     "url": "https://www2.hm.com/en_in/productpage.1365480002.html",
-    "status": "available",
+    "status": "out",
     "checked": "2026-11-29",
     "priceChecked": "2026-11-29"
   },
@@ -3939,10 +4475,10 @@ const products = [
     "brand": "H&M",
     "seller": "H&M",
     "name": "Chocolate twist-halter dress",
-    "price": 749.0,
-    "mrp": 1499.0,
+    "price": 749,
+    "mrp": 1499,
     "off": 50,
-    "size": "S available",
+    "size": "S and M available",
     "categories": [
       "outings"
     ],
@@ -4208,10 +4744,10 @@ const products = [
     "brand": "H&M",
     "seller": "H&M",
     "name": "Cream draped T-shirt dress",
-    "price": 749.0,
-    "mrp": 1499.0,
+    "price": 749,
+    "mrp": 1499,
     "off": 50,
-    "size": "S available",
+    "size": "S and M available",
     "categories": [
       "outings"
     ],
@@ -4438,10 +4974,10 @@ const products = [
     "brand": "H&M",
     "seller": "H&M",
     "name": "Grey draped one-shoulder dress",
-    "price": 749.0,
-    "mrp": 1499.0,
+    "price": 749,
+    "mrp": 1499,
     "off": 50,
-    "size": "S available",
+    "size": "S and M available",
     "categories": [
       "outings"
     ],
@@ -4592,10 +5128,10 @@ const products = [
     "brand": "H&M",
     "seller": "H&M",
     "name": "Mustard scarf-collar one-shoulder dress",
-    "price": 949.0,
-    "mrp": 1899.0,
+    "price": 949,
+    "mrp": 1899,
     "off": 50,
-    "size": "S available",
+    "size": "S and M available",
     "categories": [
       "outings"
     ],
@@ -4728,10 +5264,10 @@ const products = [
     "brand": "H&M",
     "seller": "H&M",
     "name": "Navy long-sleeved jersey dress",
-    "price": 799.0,
-    "mrp": 1399.0,
+    "price": 799,
+    "mrp": 1399,
     "off": 43,
-    "size": "S available",
+    "size": "S and M available",
     "categories": [
       "outings"
     ],
@@ -4863,10 +5399,10 @@ const products = [
     "brand": "H&M",
     "seller": "H&M",
     "name": "Black draped jersey midi",
-    "price": 809.0,
-    "mrp": 1799.0,
+    "price": 809,
+    "mrp": 1799,
     "off": 55,
-    "size": "S available",
+    "size": "S and M available",
     "categories": [
       "outings"
     ],
@@ -4997,10 +5533,10 @@ const products = [
     "brand": "H&M",
     "seller": "H&M",
     "name": "Black cape-detail mini",
-    "price": 819.0,
-    "mrp": 1499.0,
+    "price": 819,
+    "mrp": 1499,
     "off": 45,
-    "size": "S available",
+    "size": "S and M available",
     "categories": [
       "outings"
     ],
@@ -5056,8 +5592,8 @@ const products = [
     "brand": "H&M",
     "seller": "H&M",
     "name": "Black flared ponte dress",
-    "price": 899.0,
-    "mrp": 1499.0,
+    "price": 899,
+    "mrp": 1499,
     "off": 40,
     "size": "S available",
     "categories": [
@@ -5114,10 +5650,10 @@ const products = [
     "brand": "H&M",
     "seller": "H&M",
     "name": "White layered dual-fabric dress",
-    "price": 899.0,
-    "mrp": 1499.0,
+    "price": 899,
+    "mrp": 1499,
     "off": 40,
-    "size": "S available",
+    "size": "S and M available",
     "categories": [
       "outings"
     ],
@@ -5190,10 +5726,10 @@ const products = [
     "brand": "H&M",
     "seller": "H&M",
     "name": "Black ruched cap-sleeve dress",
-    "price": 899.0,
-    "mrp": 1499.0,
+    "price": 899,
+    "mrp": 1499,
     "off": 40,
-    "size": "S available",
+    "size": "S and M available",
     "categories": [
       "outings"
     ],
@@ -5266,10 +5802,10 @@ const products = [
     "brand": "H&M",
     "seller": "H&M",
     "name": "Yellow tiered cotton dress",
-    "price": 899.0,
-    "mrp": 1499.0,
+    "price": 899,
+    "mrp": 1499,
     "off": 40,
-    "size": "S available",
+    "size": "S and M available",
     "categories": [
       "outings"
     ],
@@ -5305,8 +5841,8 @@ const products = [
     "brand": "H&M",
     "seller": "H&M",
     "name": "Golden-olive cowl-neck jersey dress",
-    "price": 899.0,
-    "mrp": 1499.0,
+    "price": 899,
+    "mrp": 1499,
     "off": 40,
     "size": "S available",
     "categories": [
@@ -5324,17 +5860,17 @@ const products = [
     "brand": "VERO MODA",
     "seller": "VERO MODA",
     "name": "Chocolate embroidered tie-belt dress",
-    "price": 1599.0,
-    "mrp": 3999.0,
+    "price": 1599,
+    "mrp": 3999,
     "off": 60,
-    "size": "S and M available",
+    "size": "No stock in the selected size",
     "categories": [
       "outings"
     ],
     "why": "The pale embroidery on chocolate gives her white-and-red dress a different palette.",
     "detail": "V-neck, A-line skirt and a tie belt. Adjust the belt for a relaxed waist.",
     "url": "https://www.veromoda.in/products/902016601?variant=50173197975830",
-    "status": "available",
+    "status": "out",
     "checked": "2026-11-29",
     "priceChecked": "2026-11-29"
   },
@@ -5343,8 +5879,8 @@ const products = [
     "brand": "H&M",
     "seller": "H&M",
     "name": "Red tie-detail dress",
-    "price": 899.0,
-    "mrp": 1499.0,
+    "price": 899,
+    "mrp": 1499,
     "off": 40,
     "size": "S available",
     "categories": [
@@ -5362,8 +5898,8 @@ const products = [
     "brand": "H&M",
     "seller": "H&M",
     "name": "Beige checked cap-sleeve shirt dress",
-    "price": 899.0,
-    "mrp": 1499.0,
+    "price": 899,
+    "mrp": 1499,
     "off": 40,
     "size": "S available",
     "categories": [
@@ -5401,10 +5937,10 @@ const products = [
     "brand": "H&M",
     "seller": "H&M",
     "name": "Cream poplin shirt dress",
-    "price": 1139.0,
-    "mrp": 1899.0,
+    "price": 1139,
+    "mrp": 1899,
     "off": 40,
-    "size": "S available",
+    "size": "S and M available",
     "categories": [
       "outings",
       "office"
