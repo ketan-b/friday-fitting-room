@@ -101,3 +101,7 @@ body[data-edit=him]{--wine:#24524b;--rose:#e6f0ed}
 #share-url{display:block;width:100%;padding:.5rem;margin:.3rem 0}
 @media(max-width:540px){.mast-inner{flex-wrap:wrap;gap:.4rem}.mast-inner .edition{display:none}.edits a{min-width:3rem;text-align:center;padding:.34rem .65rem}.views{column-gap:1rem;flex-wrap:wrap}.views button{font-size:.86rem}}
 @media(max-width:640px){.results-line{gap:.35rem}.results-line #search{order:-1;width:100%;margin-top:.4rem}.results-line .sort{margin-inline-start:auto}}
+.views{flex-wrap:wrap;column-gap:clamp(1rem,2.6vw,2.5rem);row-gap:.12rem}
+.stock-badge{background:#50494a}
+.stock-price{font-size:.9rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.brand .new-label{color:var(--wine);font-weight:650;margin-inline-start:auto}
