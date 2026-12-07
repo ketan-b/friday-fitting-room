@@ -55,12 +55,13 @@ const money = value => "₹" + value.toLocaleString("en-IN");
 const statusLabels = {
   available: "Verified on sale",
   out: "Size sold out",
+  fit: "Outside waist range",
   ended: "Discount ended",
   removed: "Product page unavailable",
   unverified: "Stock unconfirmed"
 };
 const hasSale = product => product.status === "available";
-const isNewPick = product => product.batch === "cyber-monday-2026";
+const isNewPick = product => product.batch === "dec-07-2026";
 const voteIcon = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M7 10H3v11h4zM7 10l5-7c1-1 3 0 2.5 2l-1 5h6c1.3 0 2 1.1 1.7 2.3l-1.5 6.4c-.3 1.4-1.3 2.3-2.8 2.3H11l-4-1"/></svg>';
 
 function element(tag, className, text) {
@@ -123,7 +124,7 @@ function card(product, position) {
   if (hasSale(product)) {
     price.append(element("strong", "", money(product.price)), element("del", "", money(product.mrp)));
   } else {
-    const priceText = product.status === "ended" ? "Retailer price " : "Last listed price ";
+    const priceText = ["ended", "fit"].includes(product.status) ? "Retailer price " : "Last listed price ";
     price.append(element("span", "stock-price", priceText + money(product.price)));
   }
   const size = element("p", "size", product.size);
@@ -309,7 +310,7 @@ byId("size-filter").hidden = !isHim;
 if (isHim) {
   byId("outings-label").textContent = "Outings";
   byId("search").placeholder = "Search linen, polo, olive…";
-  byId("research-scope").textContent = "More than 6,000 listings were screened across Indian fashion retailers and sports specialists. The men’s edit covers M or L tops and 32″ waists. The size on each verified sale card was available at the displayed price when checked.";
+  byId("research-scope").textContent = "The December refresh covers M or L tops and 32″ waist bottoms, including Under Armour and New Balance training wear and shirts, tees and polos for work. Numbered shirts show the retailer’s letter-size equivalent where available.";
   byId("research-fit").textContent = "For shirts and tees, compare chest and shoulder measurements with a piece you own. For sports bottoms with letter sizes, the fit note gives the retailer’s equivalent for a 32″ waist.";
 }
 window.addEventListener("hashchange", () => {

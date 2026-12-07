@@ -1,5 +1,315 @@
 const products = [
   {
+    "id": "d7-9946281640252",
+    "brand": "CAVA",
+    "seller": "CAVA",
+    "name": "Ruby Aerial Leggings",
+    "categories": [
+      "gym",
+      "court"
+    ],
+    "price": 874.0,
+    "mrp": 2499.0,
+    "off": 65,
+    "size": "S available",
+    "why": "Ruby adds colour to a gym outfit while still working with a black training tee. The ankle-length cut keeps the hem clear during footwork.",
+    "detail": "Ankle-length leggings in stretch fabric that CAVA describes as lightweight and sweat-wicking.",
+    "url": "https://cavaathleisure.com/products/ruby-aerial-leggings?variant=51481310953788",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
+  },
+  {
+    "id": "d7-9238111158528",
+    "brand": "Blissclub",
+    "seller": "Blissclub",
+    "name": "Ultimate Flare Pants - Lite · Bliss Black",
+    "categories": [
+      "gym",
+      "outings",
+      "office"
+    ],
+    "price": 999.0,
+    "mrp": 1999.0,
+    "off": 50,
+    "size": "S-elene available",
+    "why": "The black flare works with a cropped tee for stretching or a loose shirt after class. The hidden pocket keeps the waist uncluttered.",
+    "detail": "Flared leg, smooth waistband and a discreet pocket.",
+    "url": "https://blissclub.com/products/yoga-flare-pants-with-polyester-fabric-and-hidden-back-pocket?variant=47250257772800",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
+  },
+  {
+    "id": "d7-10046237835556",
+    "brand": "SALT Attire",
+    "seller": "SALT Attire",
+    "name": "Sommer Stripes Belted Shirt Dress - Grey Stripes",
+    "categories": [
+      "outings",
+      "office"
+    ],
+    "price": 1299.0,
+    "mrp": 3650.0,
+    "off": 64,
+    "size": "S available",
+    "why": "The concealed placket keeps the stripes uninterrupted. Tie the belt loosely for lunch or add loafers for the office.",
+    "detail": "Striped cotton with a concealed placket, pleated sleeves and side pockets.",
+    "url": "https://saltattire.com/products/sommer-belted-shirt-dress-grey-stripes?variant=50583095935268",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
+  },
+  {
+    "id": "d7-9240115347748",
+    "brand": "SALT Attire",
+    "seller": "SALT Attire",
+    "name": "Pristine Button Down Shirt · Light Blue",
+    "categories": [
+      "office",
+      "outings"
+    ],
+    "price": 799.0,
+    "mrp": 2450.0,
+    "off": 67,
+    "size": "S available",
+    "why": "The light blue works with the dark trousers in her office photo. Buttoned cuffs make it easy to roll the sleeves for a more casual Friday.",
+    "detail": "Lightweight cotton, a gently curved hem and buttoned cuffs.",
+    "url": "https://saltattire.com/products/pristine-button-down-shirt-light-blue-color?variant=50511700427044",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
+  },
+  {
+    "id": "d7-9063243579708",
+    "brand": "CAVA",
+    "seller": "CAVA",
+    "name": "Ivory Swirl Tennis Skorts",
+    "categories": [
+      "court",
+      "gym"
+    ],
+    "price": 1399.0,
+    "mrp": 1999.0,
+    "off": 30,
+    "size": "S · regular length available",
+    "why": "The inner shorts give coverage on lunges. Wear with a navy or burgundy training tee for badminton.",
+    "detail": "Built-in shorts, pockets and a high waist. Regular S is 14″ long and fits a 26–28″ waist and 36–38″ hips. At a 28″ waist, check the hip measurement too.",
+    "url": "https://cavaathleisure.com/products/ivory-swirl-tennis-skorts?variant=48318500995388",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
+  },
+  {
+    "name": "Ink-blue button-down midi",
+    "brand": "Twenty Dresses",
+    "why": "Wear with brown flats for Friday or a casual lunch.",
+    "detail": "Midi length with a button front and short frill sleeves.",
+    "categories": [
+      "outings",
+      "office"
+    ],
+    "url": "https://www.nykaafashion.com/twenty-dresses-by-nykaa-fashion-ink-blue-short-frill-sleeves-button-down-midi-dress/p/18173074",
+    "id": "cm-nykaa-18173074",
+    "seller": "Nykaa Fashion",
+    "status": "available",
+    "added": "2026-11-29",
+    "batch": "cyber-monday-2026",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "price": 725,
+    "mrp": 3295,
+    "size": "S available",
+    "off": 78
+  },
+  {
+    "id": "d7-my-33188334",
+    "brand": "AND",
+    "seller": "Myntra",
+    "url": "https://www.myntra.com/dresses/and/and-women-floral-printed-shirt-midi-dress/33188334/buy",
+    "price": 1430,
+    "mrp": 3490,
+    "off": 59,
+    "priceChecked": "2026-12-07",
+    "size": "S available",
+    "status": "available",
+    "checked": "2026-12-07",
+    "name": "Coral Floral Printed Shirt Midi Dress",
+    "detail": "100% Viscose Rayon · Three-Quarter Sleeves. Myntra buyers rated it 4.2/5 from 25 ratings. The S chart gives a 28″ body waist. Garment waist 35.0″.",
+    "categories": [
+      "outings",
+      "office"
+    ],
+    "why": "The shirt collar works with loafers for Friday and sandals for weekend lunches.",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
+  },
+  {
+    "id": "d7-8665715081472",
+    "brand": "Blissclub",
+    "seller": "Blissclub",
+    "name": "Werk-It Straight Pants · Happy Herringbone",
+    "categories": [
+      "office",
+      "outings"
+    ],
+    "price": 1699.0,
+    "mrp": 2499.0,
+    "off": 32,
+    "size": "S-elene · regular length available",
+    "why": "The roomier leg works with a tucked polo or her pale button-down for a casual Friday.",
+    "detail": "Four pockets and a high waist with a wide elastic band.",
+    "url": "https://blissclub.com/products/werk-it-straight-pants?variant=45158502564096",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
+  },
+  {
+    "id": "d7-my-36378716",
+    "brand": "Allen Solly Woman",
+    "seller": "Myntra",
+    "url": "https://www.myntra.com/tshirts/allen+solly+woman/allen-solly-woman-solid-polo-collar-cotton-t-shirt/36378716/buy",
+    "price": 604,
+    "mrp": 1099,
+    "off": 45,
+    "priceChecked": "2026-12-07",
+    "size": "S available",
+    "status": "available",
+    "checked": "2026-12-07",
+    "name": "Sea Green Solid Polo Collar Cotton T-shirt",
+    "detail": "96% Cotton and 4% Spandex · Regular Fit · Short Sleeves. Myntra buyers rated it 4.3/5 from 26 ratings.",
+    "categories": [
+      "office",
+      "outings"
+    ],
+    "why": "Wear with dark straight-leg jeans for a casual Friday. The collar also pairs well with tailored chinos.",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
+  },
+  {
+    "id": "d7-15431655948440",
+    "brand": "FableStreet",
+    "seller": "FableStreet",
+    "name": "Pure Cotton Striped Midi Dress - Plum",
+    "categories": [
+      "outings",
+      "office"
+    ],
+    "price": 3495.0,
+    "mrp": 4595.0,
+    "off": 24,
+    "size": "S available",
+    "why": "Pair with her tan sandals for lunch, or loafers and a small shoulder bag for Friday.",
+    "detail": "Opaque pure cotton with a Mandarin collar, short sleeves and two pockets.",
+    "url": "https://www.fablestreet.com/products/pure-cotton-striped-midi-dress-plum-fsdr1934stpl?variant=67730263113880",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
+  },
+  {
+    "id": "d7-8906088022272",
+    "brand": "Blissclub",
+    "seller": "Blissclub",
+    "name": "CloudFlex Apple Hem Tee · Bliss Black",
+    "categories": [
+      "gym",
+      "outings",
+      "office"
+    ],
+    "price": 899.0,
+    "mrp": 1199.0,
+    "off": 25,
+    "size": "S-elene available",
+    "why": "Wear with straight-leg denim on Friday or tuck into dark trousers for a more polished outfit.",
+    "detail": "Relaxed fit, curved hem and boat neckline.",
+    "url": "https://blissclub.com/products/cloudflex-apple-hem-tee?variant=46101173338368",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
+  },
+  {
+    "id": "d7-9626041581860",
+    "brand": "SALT Attire",
+    "seller": "SALT Attire",
+    "name": "Broderie Tee Schiffli Insert T-Shirt · Black",
+    "categories": [
+      "office",
+      "outings"
+    ],
+    "price": 799.0,
+    "mrp": 1650.0,
+    "off": 52,
+    "size": "S available",
+    "why": "Wear with straight-leg denim on Friday or tuck into dark trousers for a more polished outfit.",
+    "detail": "V-neck, regular fit and half-length broderie sleeves.",
+    "url": "https://saltattire.com/products/broderie-tee-schiffli-insert-t-shirt-black?variant=50514263507236",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
+  },
+  {
+    "id": "d7-my-48364873",
+    "brand": "Allen Solly Woman",
+    "seller": "Myntra",
+    "url": "https://www.myntra.com/shirts/allen+solly+woman/allen-solly-woman-women-classic-formal-shirt/48364873/buy",
+    "price": 1199,
+    "mrp": 1599,
+    "off": 25,
+    "priceChecked": "2026-12-07",
+    "size": "S available",
+    "status": "available",
+    "checked": "2026-12-07",
+    "name": "White Classic Formal Shirt",
+    "detail": "55% cotton, 45% polyester · Regular Fit · Long Sleeves.",
+    "categories": [
+      "office",
+      "outings"
+    ],
+    "why": "Wear tucked into navy trousers for the office, or leave the collar open with jeans on Friday.",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
+  },
+  {
+    "id": "d7-my-27735390",
+    "brand": "Van Heusen Woman",
+    "seller": "Myntra",
+    "url": "https://www.myntra.com/shirts/van+heusen+woman/van-heusen-woman-spread-collar-cotton-opaque-formal-shirt/27735390/buy",
+    "price": 1099,
+    "mrp": 2199,
+    "off": 50,
+    "priceChecked": "2026-12-07",
+    "size": "S available",
+    "status": "available",
+    "checked": "2026-12-07",
+    "name": "Black Spread Collar Cotton Opaque Formal Shirt",
+    "detail": "Cotton · Regular Fit · Three-Quarter Sleeves. Myntra buyers rated it 4.4/5 from 80 ratings.",
+    "categories": [
+      "office",
+      "outings"
+    ],
+    "why": "Wear tucked into navy trousers for the office, or leave the collar open with jeans on Friday.",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
+  },
+  {
     "id": "ms-pink",
     "brand": "M&S Collection",
     "seller": "Marks & Spencer",
@@ -15,7 +325,7 @@ const products = [
     "detail": "100% cotton with adjustable shoulder ties and a shirred bodice. UK 10 is charted for a 27½″ waist and 37½″ hips. The shirring adds give. M&S lists 14-day returns on reduced-price pieces.",
     "url": "https://www.marksandspencer.in/pure-cotton-square-neck-shirred-midi-cami-dress/p/P60726888.html",
     "status": "out",
-    "checked": "2026-11-29",
+    "checked": "2026-12-07",
     "priceChecked": "2026-11-27"
   },
   {
@@ -34,8 +344,8 @@ const products = [
     "detail": "Cotton with ruffled shoulder straps, a two-tone finish and a full skirt.",
     "url": "https://www.bunaai.com/products/shades-of-lilac-cotton-dress?variant=51917482951022",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "hm-1245529002",
@@ -50,12 +360,57 @@ const products = [
       "outings",
       "office"
     ],
-    "why": "Her black polo and jeans suggest she’d wear this. At ₹799 it’s a simple Friday outfit with loafers.",
+    "why": "Wear the grey polo knit with loafers for Friday. The collar echoes her black polo and jeans.",
     "detail": "Light-grey marl fine knit with a polo collar. The knit follows the body, so compare hip as well as waist.",
     "url": "https://www2.hm.com/en_in/productpage.1245529002.html",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
+  },
+  {
+    "id": "d7-my-38083254",
+    "brand": "Van Heusen",
+    "seller": "Myntra",
+    "url": "https://www.myntra.com/shirts/van+heusen/van-heusen-women-printed-casual-shirt/38083254/buy",
+    "price": 1126,
+    "mrp": 2299,
+    "off": 51,
+    "priceChecked": "2026-12-07",
+    "size": "S available",
+    "status": "available",
+    "checked": "2026-12-07",
+    "name": "Teal Printed Casual Shirt",
+    "detail": "100% Polyester · Regular Fit · Long Sleeves. Myntra buyers rated it 4.7/5 from 23 ratings.",
+    "categories": [
+      "office",
+      "outings"
+    ],
+    "why": "Wear tucked into navy trousers for the office, or leave the collar open with jeans on Friday.",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
+  },
+  {
+    "id": "d7-my-36674095",
+    "brand": "PUMA",
+    "seller": "Myntra",
+    "url": "https://www.myntra.com/tshirts/puma/puma-unisex-train-all-day-essentials-slim-fit-drycell-polo-sports-t-shirt/36674095/buy",
+    "price": 704,
+    "mrp": 1499,
+    "off": 53,
+    "priceChecked": "2026-12-07",
+    "size": "S available",
+    "status": "available",
+    "checked": "2026-12-07",
+    "name": "Navy Blue TRAIN ALL DAY Essentials Slim Fit dryCELL Polo Sports T-shirt",
+    "detail": "100% Polyester · Slim Fit · Short Sleeves. Myntra buyers rated it 4.5/5 from 1205 ratings.",
+    "categories": [
+      "office",
+      "court",
+      "gym"
+    ],
+    "why": "The collar works with chinos on Friday. Swap to court shorts for a game after work.",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
   },
   {
     "id": "ms-plum",
@@ -73,17 +428,17 @@ const products = [
     "detail": "55% linen and 45% viscose, adjustable straps and a button fastening. The swing cut leaves space through the hips. M&S lists UK 10 at 27½″ waist and 37½″ hips, and UK 12 at 29½″ and 39½″. Reduced-price pieces have a 14-day return window.",
     "url": "https://www.marksandspencer.in/linen-rich-v-neck-strappy-midaxi-swing-dress/p/P60721574.html",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "chem-15860044038304",
     "brand": "Chemistry",
     "seller": "Chemistry",
     "name": "Ice-blue embroidered denim shift",
-    "price": 2099.0,
+    "price": 1699.0,
     "mrp": 2099.0,
-    "off": 0,
+    "off": 19,
     "size": "S available",
     "categories": [
       "outings"
@@ -91,9 +446,9 @@ const products = [
     "why": "The pale denim gives the blue co-ord look a more casual feel. It also has pockets.",
     "detail": "Lightweight 5.5 oz, 100% cotton denim. Two tiers, side pockets and a tie at the back neckline.",
     "url": "https://chemistryindia.com/products/embroidered-5-5oz-denim-tiered-shift-dress?variant=58817468891296",
-    "status": "ended",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "name": "Leilani bubble-bodice midi",
@@ -106,15 +461,59 @@ const products = [
     "url": "https://www.forevernew.co.in/products/leilani-bubble-bodice-midi-dress-pink?variant=45724510584915",
     "id": "cm-forever-8002557575251",
     "seller": "Forever New",
-    "status": "available",
+    "status": "out",
     "added": "2026-11-29",
     "batch": "cyber-monday-2026",
-    "checked": "2026-11-29",
+    "checked": "2026-12-07",
     "priceChecked": "2026-11-29",
     "price": 3995.0,
     "mrp": 7800.0,
-    "size": "S/8 available",
+    "size": "No stock in the selected size",
     "off": 49
+  },
+  {
+    "id": "d7-my-30092644",
+    "brand": "AND",
+    "seller": "Myntra",
+    "url": "https://www.myntra.com/dresses/and/and-solid-shirt-collar-neck-wrap-dress/30092644/buy",
+    "price": 1164,
+    "mrp": 2990,
+    "off": 61,
+    "priceChecked": "2026-12-07",
+    "size": "S available",
+    "status": "available",
+    "checked": "2026-12-07",
+    "name": "Black Solid Shirt Collar Neck Wrap Dress",
+    "detail": "100% Cotton · Short Sleeves. Myntra buyers rated it 4.1/5 from 68 ratings. The S chart gives a 28″ body waist. Garment waist 30.0″.",
+    "categories": [
+      "outings",
+      "office"
+    ],
+    "why": "The shirt collar works with loafers for Friday and sandals for weekend lunches.",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
+  },
+  {
+    "id": "d7-10065416028476",
+    "brand": "CAVA",
+    "seller": "CAVA",
+    "name": "Black Aerial Contrast Leggings",
+    "categories": [
+      "gym",
+      "court"
+    ],
+    "price": 1125.0,
+    "mrp": 2499.0,
+    "off": 55,
+    "size": "S available",
+    "why": "Wear with an ivory or black tee for training. The close cut keeps the hem clear during footwork.",
+    "detail": "Contrasting panels and stretchy, sweat-wicking fabric.",
+    "url": "https://cavaathleisure.com/products/black-aerial-contrast-leggings?variant=51798468755772",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
   },
   {
     "name": "Avery floral long-sleeve blouse",
@@ -131,8 +530,8 @@ const products = [
     "status": "available",
     "added": "2026-11-29",
     "batch": "cyber-monday-2026",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
     "price": 3660.0,
     "mrp": 6100.0,
     "size": "S/8 available",
@@ -152,8 +551,8 @@ const products = [
     "status": "available",
     "added": "2026-11-29",
     "batch": "cyber-monday-2026",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
     "price": 3760.0,
     "mrp": 9400.0,
     "size": "S/8 available",
@@ -173,12 +572,57 @@ const products = [
     "status": "available",
     "added": "2026-11-29",
     "batch": "cyber-monday-2026",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
     "price": 1749.0,
     "mrp": 2499.0,
     "size": "S available",
     "off": 30
+  },
+  {
+    "id": "d7-7911621755136",
+    "brand": "Blissclub",
+    "seller": "Blissclub",
+    "name": "Ultimate Straight Pants · Bliss Black",
+    "categories": [
+      "gym",
+      "outings",
+      "office"
+    ],
+    "price": 1499.0,
+    "mrp": 2499.0,
+    "off": 40,
+    "size": "S-elene available",
+    "why": "The roomier leg works with a tucked polo or her pale button-down for a casual Friday.",
+    "detail": "Straight legs and a clean front.",
+    "url": "https://blissclub.com/products/straight-pants-with-2-zipper-pockets?variant=43139256156416",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
+  },
+  {
+    "id": "d7-15486055514264",
+    "brand": "FableStreet",
+    "seller": "FableStreet",
+    "name": "Satin V-neck Anti-gape Shirt - Navy",
+    "categories": [
+      "office",
+      "outings"
+    ],
+    "price": 1795.0,
+    "mrp": 2495.0,
+    "off": 28,
+    "size": "S available",
+    "why": "Wear with straight-leg denim on Friday or tuck into dark trousers for a more polished outfit.",
+    "detail": "Opaque satin, cuffed sleeves and an anti-gape button at the placket.",
+    "url": "https://www.fablestreet.com/products/satin-v-neck-anti-gape-shirt-navy-fssh338navy?variant=67923159056536",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
   },
   {
     "name": "Remi hardware jersey midi",
@@ -193,8 +637,8 @@ const products = [
     "seller": "Forever New",
     "status": "available",
     "added": "2026-11-29",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
     "price": 3480.0,
     "mrp": 5800.0,
     "size": "S/8 available",
@@ -213,8 +657,8 @@ const products = [
     "seller": "Forever New",
     "status": "available",
     "added": "2026-11-29",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
     "price": 2880.0,
     "mrp": 4800.0,
     "size": "S/8 available",
@@ -233,12 +677,56 @@ const products = [
     "seller": "Forever New",
     "status": "available",
     "added": "2026-11-29",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
     "price": 2280.0,
     "mrp": 3800.0,
     "size": "S/8 available",
     "off": 40
+  },
+  {
+    "id": "d7-10408518320420",
+    "brand": "SALT Attire",
+    "seller": "SALT Attire",
+    "name": "Azella Relax Fit Shirt – Purple",
+    "categories": [
+      "office",
+      "outings"
+    ],
+    "price": 799.0,
+    "mrp": 2599.0,
+    "off": 69,
+    "size": "S available",
+    "why": "Wear with straight-leg denim on Friday or tuck into dark trousers for a more polished outfit.",
+    "detail": "Striped cotton with a back box pleat, buttoned cuffs and a curved hem.",
+    "url": "https://saltattire.com/products/azella-relax-fit-shirt-purple-color?variant=52718422753572",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
+  },
+  {
+    "id": "d7-my-48364871",
+    "brand": "Allen Solly Woman",
+    "seller": "Myntra",
+    "url": "https://www.myntra.com/shirts/allen+solly+woman/allen-solly-woman-women-classic-formal-shirt/48364871/buy",
+    "price": 1199,
+    "mrp": 1599,
+    "off": 25,
+    "priceChecked": "2026-12-07",
+    "size": "S available",
+    "status": "available",
+    "checked": "2026-12-07",
+    "name": "Blue Classic Formal Shirt",
+    "detail": "55% cotton, 45% polyester · Regular Fit · Long Sleeves.",
+    "categories": [
+      "office",
+      "outings"
+    ],
+    "why": "Wear tucked into navy trousers for the office, or leave the collar open with jeans on Friday.",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
   },
   {
     "name": "Millie denim midi shirt dress",
@@ -254,8 +742,8 @@ const products = [
     "seller": "Forever New",
     "status": "available",
     "added": "2026-11-29",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
     "price": 3895.0,
     "mrp": 7800.0,
     "size": "S/8 available",
@@ -277,8 +765,8 @@ const products = [
     "detail": "100% linen, long sleeves, fitted bodice and waist cutout. The skirt is cotton lined. Marked final sale.",
     "url": "https://summeraway.in/products/barths-mini-dress?variant=43384186077362",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "forever-8002552299603",
@@ -288,7 +776,7 @@ const products = [
     "price": 2795.0,
     "mrp": 7000.0,
     "off": 60,
-    "size": "S/8 and M/10 available",
+    "size": "S/8 available",
     "categories": [
       "outings",
       "office"
@@ -297,27 +785,70 @@ const products = [
     "detail": "Lined 100% cotton dress with a tie belt, waist tucks and three-quarter sleeves. Forever New charts S/8 for a 27″ waist and 37″ hips, and M/10 for 29″ and 39″.",
     "url": "https://www.forevernew.co.in/products/sally-cotton-shirt-midi-dress-red?variant=45724479717459",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
+  },
+  {
+    "id": "d7-my-27921588",
+    "brand": "Van Heusen Woman",
+    "seller": "Myntra",
+    "url": "https://www.myntra.com/shirts/van+heusen+woman/van-heusen-woman-spread-collar-cotton-formal-shirt/27921588/buy",
+    "price": 1399,
+    "mrp": 1999,
+    "off": 30,
+    "priceChecked": "2026-12-07",
+    "size": "S available",
+    "status": "available",
+    "checked": "2026-12-07",
+    "name": "White Spread Collar Cotton Formal Shirt",
+    "detail": "98% Cotton and 2% Spandex1 · Regular Fit · Three-Quarter Sleeves. Myntra buyers rated it 4.4/5 from 55 ratings.",
+    "categories": [
+      "office",
+      "outings"
+    ],
+    "why": "Wear tucked into navy trousers for the office, or leave the collar open with jeans on Friday.",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
+  },
+  {
+    "id": "d7-my-40939004",
+    "brand": "AND",
+    "seller": "Myntra",
+    "url": "https://www.myntra.com/dresses/and/and-floral-printed-round-neck-a-line-midi-dress/40939004/buy",
+    "price": 1139,
+    "mrp": 2590,
+    "off": 56,
+    "priceChecked": "2026-12-07",
+    "size": "S available",
+    "status": "available",
+    "checked": "2026-12-07",
+    "name": "Off White Floral Printed Round Neck A-Line Midi Dress",
+    "detail": "Viscose Rayon · Three-Quarter Sleeves. The S chart gives a 28″ body waist. Garment waist 28.0″.",
+    "categories": [
+      "outings"
+    ],
+    "why": "The midi length works with the flat sandals in her photos. Try a cropped jacket for an evening out.",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
   },
   {
     "id": "work-7207455883335",
     "brand": "Rareism",
     "seller": "The House of Rare",
     "name": "Elcee olive short-sleeve shirt",
-    "price": 674.0,
+    "price": 974.0,
     "mrp": 1499.0,
-    "off": 55,
+    "off": 35,
     "size": "S available",
     "categories": [
       "office"
     ],
-    "why": "The olive colour looks good with ecru or tan. A loose tuck gives her jeans a polished finish for under ₹700.",
+    "why": "The olive colour works with ecru or tan. A loose tuck gives her jeans a polished finish.",
     "detail": "100% viscose, regular fit and a button front. Short sleeves and a soft drape through the torso.",
     "url": "https://thehouseofrare.com/products/elcee-womens-shirt-olive?variant=41645690257479",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "cava-skort",
@@ -327,7 +858,7 @@ const products = [
     "price": 1399.0,
     "mrp": 1999.0,
     "off": 30,
-    "size": "S and M available",
+    "size": "S available",
     "categories": [
       "court",
       "gym"
@@ -336,27 +867,72 @@ const products = [
     "detail": "220 GSM nylon–spandex. CAVA lists S at 26–28″ waist and 36–38″ hips, and M at 28–30″ waist and 38–40″ hips. At 28″, use the full hip measurement to decide. S comes in a 14″ regular or 16″ longer skirt. CAVA excludes flash-sale orders from returns and refunds.",
     "url": "https://cavaathleisure.com/products/black-swirl-tennis-skorts?variant=49455313256764",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "sport-10325146730752",
     "brand": "Blissclub",
     "seller": "Blissclub",
     "name": "Beige Work-to-Wine twill trousers",
-    "price": 599.0,
+    "price": 1699.0,
     "mrp": 1899.0,
-    "off": 68,
-    "size": "S-elene available",
+    "off": 11,
+    "size": "S-elene · regular length available",
     "categories": [
       "office"
     ],
-    "why": "A ₹599 office find with extra room through the leg, front pleats and a comfortable waist.",
+    "why": "Front pleats and a wide leg give these twill trousers room through the thigh.",
     "detail": "95% cotton and 5% spandex. Elasticated waist and mock fly. Link selects regular length for up to 5′4″.",
     "url": "https://blissclub.com/products/the-work-to-wine-twill-wide-dart-pants?variant=51050680549632",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
+  },
+  {
+    "id": "d7-9903471067452",
+    "brand": "CAVA",
+    "seller": "CAVA",
+    "name": "Green Aerial Leggings",
+    "categories": [
+      "gym",
+      "court"
+    ],
+    "price": 999.0,
+    "mrp": 2499.0,
+    "off": 60,
+    "size": "S available",
+    "why": "Wear with an ivory or black tee for training. The close cut keeps the hem clear during footwork.",
+    "detail": "CAVA lists sweat-wicking fabric for this colour.",
+    "url": "https://cavaathleisure.com/products/green-aerial-leggings?variant=50966594584892",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
+  },
+  {
+    "id": "d7-8200528888064",
+    "brand": "Blissclub",
+    "seller": "Blissclub",
+    "name": "AM:PM Cotton Straight Pants · Barkha Brown Taupe",
+    "categories": [
+      "gym",
+      "outings",
+      "office"
+    ],
+    "price": 1599.0,
+    "mrp": 2399.0,
+    "off": 33,
+    "size": "S-elene available",
+    "why": "The roomier leg works with a tucked polo or her pale button-down for a casual Friday.",
+    "detail": "Stretch cotton fabric with two zip pockets and a straight leg.",
+    "url": "https://blissclub.com/products/all-day-cotton-straight-pants?variant=48858293338368",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
   },
   {
     "id": "court-belle-skirt",
@@ -366,7 +942,7 @@ const products = [
     "price": 1290.0,
     "mrp": 1999.0,
     "off": 35,
-    "size": "S and M available",
+    "size": "S available",
     "categories": [
       "court",
       "gym"
@@ -375,8 +951,8 @@ const products = [
     "detail": "Lightweight poly-blend fabric. Laid flat, S measures 34 cm at the relaxed waist and 46 cm at the hip. M measures 36 cm and 48 cm. For a 28-inch waist or more thigh room, compare M with a skort she owns.",
     "url": "https://in.hndrd.co/products/belle-skirt?variant=53883796980005",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "court-varsity-t-shirt",
@@ -395,17 +971,17 @@ const products = [
     "detail": "100% polyester, lightweight and cut as a unisex tee. Size S measures 49 cm across the chest and 65 cm shoulder to hem.",
     "url": "https://in.hndrd.co/products/varsity-t-shirt?variant=54578404917541",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "nykaa-blue",
     "brand": "Twenty Dresses",
     "seller": "Nykaa Fashion",
     "name": "Blue floral sweetheart midi",
-    "price": 500,
+    "price": 659,
     "mrp": 3295,
-    "off": 85,
+    "off": 80,
     "size": "S available",
     "categories": [
       "outings"
@@ -414,8 +990,52 @@ const products = [
     "detail": "A tiered skirt, puff sleeves, elastic back waist and a back cut-out. S fits bust 33–34″, waist 27–28″ and hips 36–37″. Nykaa showed 4.1/5 from 18 ratings. Seven-day size exchange only. Its page lists free delivery on orders of ₹999 or more.",
     "url": "https://www.nykaafashion.com/twenty-dresses-by-nykaa-fashion-let-your-dreams-blossom-dress/p/4240341",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
+  },
+  {
+    "id": "d7-15453442474136",
+    "brand": "FableStreet",
+    "seller": "FableStreet",
+    "name": "V-Neck Shirt Dress - Rust",
+    "categories": [
+      "outings",
+      "office"
+    ],
+    "price": 2495.0,
+    "mrp": 3495.0,
+    "off": 29,
+    "size": "S available",
+    "why": "Pair with her tan sandals for lunch, or loafers and a small shoulder bag for Friday.",
+    "detail": "V-neck button-front shirt dress.",
+    "url": "https://www.fablestreet.com/products/v-neck-shirt-dress-rust-fsdr2278rust?variant=67823077523608",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
+  },
+  {
+    "id": "d7-9969693163812",
+    "brand": "SALT Attire",
+    "seller": "SALT Attire",
+    "name": "Rivera Extended Cuff Button Down Shirt · Blue & White",
+    "categories": [
+      "office",
+      "outings"
+    ],
+    "price": 799.0,
+    "mrp": 2650.0,
+    "off": 70,
+    "size": "S available",
+    "why": "Wear with straight-leg denim on Friday or tuck into dark trousers for a more polished outfit.",
+    "detail": "Watercolour floral moss crepe with extended cuffs and pearl button detail.",
+    "url": "https://saltattire.com/products/rivera-extended-cuff-button-down-shirt-blue-white?variant=50511587148068",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
   },
   {
     "id": "vero-10429685727510",
@@ -425,7 +1045,7 @@ const products = [
     "price": 2249.0,
     "mrp": 4499.0,
     "off": 50,
-    "size": "S and M available",
+    "size": "S available",
     "categories": [
       "outings"
     ],
@@ -433,8 +1053,8 @@ const products = [
     "detail": "Organic cotton, narrow shoulder straps and fitted bodice. Scallop trim at the neckline and hem.",
     "url": "https://www.veromoda.in/products/10429685727510?variant=51078211338518",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "sport-6556373778526",
@@ -448,21 +1068,21 @@ const products = [
     "categories": [
       "gym"
     ],
-    "why": "A two-tone indigo print gives this ₹999 pair more character than plain training tights.",
+    "why": "Try the two-tone indigo print with a plain navy training top.",
     "detail": "High rise, ankle length and flat seams. 88% polyester and 12% spandex.",
     "url": "https://www.silvertraq.com/products/indigo-shibori-luxe-leggings?variant=39319069098078",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "ind-label-06052231",
     "brand": "The Label Life",
     "seller": "The Label Life",
     "name": "Blush embroidered cotton shirt dress",
-    "price": 1499.0,
+    "price": 2917.5,
     "mrp": 3890.0,
-    "off": 61,
+    "off": 25,
     "size": "S available",
     "categories": [
       "outings",
@@ -472,18 +1092,62 @@ const products = [
     "detail": "100% cotton with Schiffli embroidery, extended sleeves, a belt and pockets. Listed length 44 inches.",
     "url": "https://thelabellife.com/products/blush-embroidered-shirt-dress?variant=43061344600199",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
+  },
+  {
+    "id": "d7-my-31121293",
+    "brand": "Allen Solly Woman",
+    "seller": "Myntra",
+    "url": "https://www.myntra.com/shirts/allen+solly+woman/allen-solly-woman-spread-collar-solid-cotton-boxy-casual-shirt/31121293/buy",
+    "price": 739,
+    "mrp": 1999,
+    "off": 63,
+    "priceChecked": "2026-12-07",
+    "size": "S available",
+    "status": "available",
+    "checked": "2026-12-07",
+    "name": "White Spread Collar Solid Cotton Boxy Casual Shirt",
+    "detail": "Cotton · Boxy · Short Sleeves. Myntra buyers rated it 4.2/5 from 68 ratings.",
+    "categories": [
+      "office",
+      "outings"
+    ],
+    "why": "Wear tucked into navy trousers for the office, or leave the collar open with jeans on Friday.",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
+  },
+  {
+    "id": "d7-my-19300030",
+    "brand": "Van Heusen Woman",
+    "seller": "Myntra",
+    "url": "https://www.myntra.com/shirts/van+heusen+woman/van-heusen-woman-formal-shirt/19300030/buy",
+    "price": 1119,
+    "mrp": 1599,
+    "off": 30,
+    "priceChecked": "2026-12-07",
+    "size": "S available",
+    "status": "available",
+    "checked": "2026-12-07",
+    "name": "Blue Formal Shirt",
+    "detail": "60% Cotton and 40% Polyester · Regular Fit · Long Sleeves. Myntra buyers rated it 4.5/5 from 467 ratings.",
+    "categories": [
+      "office",
+      "outings"
+    ],
+    "why": "Wear tucked into navy trousers for the office, or leave the collar open with jeans on Friday.",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
   },
   {
     "id": "vero-maroon",
     "brand": "VERO MODA",
     "seller": "VERO MODA",
     "name": "Maroon striped cowl-neck dress",
-    "price": 1749.0,
+    "price": 2449.0,
     "mrp": 3499.0,
-    "off": 50,
-    "size": "S and M available",
+    "off": 30,
+    "size": "S available",
     "categories": [
       "outings"
     ],
@@ -491,8 +1155,8 @@ const products = [
     "detail": "100% polyester with a close cut. The retailer’s photographs and description show a long dress, while its specification table says mini. Check the length if you need a particular hem. S and M were both available at the same price.",
     "url": "https://www.veromoda.in/products/902669803?variant=51483031404822",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "name": "Crushed-viscose striped slit dress",
@@ -508,8 +1172,8 @@ const products = [
     "status": "available",
     "added": "2026-11-29",
     "batch": "cyber-monday-2026",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
     "price": 1604.0,
     "mrp": 3699.0,
     "size": "S available",
@@ -530,12 +1194,56 @@ const products = [
     "status": "available",
     "added": "2026-11-29",
     "batch": "cyber-monday-2026",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
     "price": 1040.0,
     "mrp": 2599.0,
     "size": "S available",
     "off": 60
+  },
+  {
+    "id": "d7-8977002594620",
+    "brand": "CAVA",
+    "seller": "CAVA",
+    "name": "Raven Black Seamless Cinched Leggings",
+    "categories": [
+      "gym"
+    ],
+    "price": 1099.0,
+    "mrp": 1699.0,
+    "off": 35,
+    "size": "S available",
+    "why": "Wear with an ivory or black tee for training. The close cut keeps the hem clear during footwork.",
+    "detail": "A seamless, gathered design in stretch fabric.",
+    "url": "https://cavaathleisure.com/products/raven-black-seamless-cinched-leggings?variant=48084801683772",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
+  },
+  {
+    "id": "d7-8200528986368",
+    "brand": "Blissclub",
+    "seller": "Blissclub",
+    "name": "AM:PM Cotton Wide Legged Pants · Prachi Purple Mulberry",
+    "categories": [
+      "gym",
+      "outings",
+      "office"
+    ],
+    "price": 1699.0,
+    "mrp": 2399.0,
+    "off": 29,
+    "size": "S-elene available",
+    "why": "The roomier leg works with a tucked polo or her pale button-down for a casual Friday.",
+    "detail": "Wide cut and two zip pockets.",
+    "url": "https://blissclub.com/products/all-day-cotton-wide-legged-pants?variant=50475544215808",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
   },
   {
     "name": "Black textured camp-collar shirt",
@@ -552,8 +1260,8 @@ const products = [
     "status": "available",
     "added": "2026-11-29",
     "batch": "cyber-monday-2026",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
     "price": 920.0,
     "mrp": 2299.0,
     "size": "S available",
@@ -574,8 +1282,8 @@ const products = [
     "status": "available",
     "added": "2026-11-29",
     "batch": "cyber-monday-2026",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
     "price": 1200.0,
     "mrp": 2999.0,
     "size": "S available",
@@ -595,59 +1303,103 @@ const products = [
     "status": "available",
     "added": "2026-11-29",
     "batch": "cyber-monday-2026",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
-    "price": 1047.0,
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "price": 1046.0,
     "mrp": 3490.0,
     "size": "S available",
     "off": 70
+  },
+  {
+    "id": "d7-15472479305880",
+    "brand": "FableStreet",
+    "seller": "FableStreet",
+    "name": "Pintuck Detail Shirt - Off-White",
+    "categories": [
+      "office",
+      "outings"
+    ],
+    "price": 1795.0,
+    "mrp": 2295.0,
+    "off": 22,
+    "size": "S available",
+    "why": "Wear with straight-leg denim on Friday or tuck into dark trousers for a more polished outfit.",
+    "detail": "Opaque polyester with pintucks, a shirt collar and a button front.",
+    "url": "https://www.fablestreet.com/products/polyester-solid-shirt-collar-standard-collar-classic-shirt-fawn-white-fssh645fnwh?variant=67880631599256",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
+  },
+  {
+    "id": "d7-10009823183140",
+    "brand": "SALT Attire",
+    "seller": "SALT Attire",
+    "name": "Pinnaca Floral Shirt Dress - Blue",
+    "categories": [
+      "outings",
+      "office"
+    ],
+    "price": 1299.0,
+    "mrp": 4250.0,
+    "off": 69,
+    "size": "S available",
+    "why": "Pair with her tan sandals for lunch, or loafers and a small shoulder bag for Friday.",
+    "detail": "Floral midi with a concealed placket, buckled belt and side pockets.",
+    "url": "https://saltattire.com/products/pinnaca-floral-shirt-dress-blue?variant=50511571583268",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
   },
   {
     "id": "hm-grey",
     "brand": "H&M",
     "seller": "H&M",
     "name": "Charcoal draped tiered dress",
-    "price": 669,
+    "price": 1499,
     "mrp": 1499,
-    "off": 55,
-    "size": "S and M available",
+    "off": 0,
+    "size": "Discount ended",
     "categories": [
       "outings"
     ],
     "why": "A surprisingly dressy find at the low end. Soft charcoal, a high neck and layered flounces give the short dress movement.",
     "detail": "95% viscose and 5% elastane. Gathers shape the torso and an extra draped layer falls over the hips. Choose this if you like a short hem and a closer jersey fit. H&M’s S selector showed available.",
     "url": "https://www2.hm.com/en_in/productpage.1348915001.html",
-    "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "status": "ended",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "mango-red",
     "brand": "MANGO",
     "seller": "Myntra",
     "name": "Red sweetheart midi dress",
-    "price": 2815.0,
+    "price": 1797,
     "mrp": 5990,
-    "off": 53,
-    "size": "S available",
+    "off": 70,
+    "size": "S available · chart waist 26″",
     "categories": [
       "outings"
     ],
     "why": "A red sweetheart neckline, fitted bodice and flared skirt make this a good occasion piece.",
-    "detail": "Woven shell in 82% cotton, 15% polyamide and 3% elastane with a 100% cotton lining. Myntra labels it opaque. Buyers rated it 3.9/5 from 35 ratings, and one wearer found it tight. S is charted for a 33.86″ bust. The listing showed 14-day returns and exchanges.",
+    "detail": "Cotton-blend woven shell and a cotton lining. Myntra gives S a 25.98″ body waist and 33.86″ bust. The fitted bodice leaves little margin for a 28″ waist.",
     "url": "https://www.myntra.com/dresses/mango/mango-fit--flare-midi-dress/42252761/buy",
-    "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "status": "fit",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "uspa",
     "brand": "U.S. Polo Assn.",
     "seller": "U.S. Polo Assn.",
     "name": "Ecru contrast-collar polo",
-    "price": 1350.0,
+    "price": 1367.0,
     "mrp": 1799.0,
-    "off": 25,
+    "off": 24,
     "size": "S available",
     "categories": [
       "office"
@@ -656,8 +1408,52 @@ const products = [
     "detail": "100% cotton knit, regular fit, ribbed collar and cuffs, and a straight hem. Machine washable. Pair it with the jeans and tan or cream accessories already in rotation.",
     "url": "https://uspoloassn.in/products/womenswear-solid-regular-fit-polo-shirt-scuoc4enacz?variant=48610195800234",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
+  },
+  {
+    "id": "d7-my-31617287",
+    "brand": "Allen Solly Woman",
+    "seller": "Myntra",
+    "url": "https://www.myntra.com/shirts/allen+solly+woman/allen-solly-woman-women-opaque-casual-shirt/31617287/buy",
+    "price": 1169,
+    "mrp": 2599,
+    "off": 55,
+    "priceChecked": "2026-12-07",
+    "size": "S available",
+    "status": "available",
+    "checked": "2026-12-07",
+    "name": "Black Opaque Casual Shirt",
+    "detail": "48% Bamboo, 48% Polyester and 4% Spandex · Regular Fit · Long Sleeves. Myntra buyers rated it 3.9/5 from 31 ratings.",
+    "categories": [
+      "office",
+      "outings"
+    ],
+    "why": "Wear tucked into navy trousers for the office, or leave the collar open with jeans on Friday.",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
+  },
+  {
+    "id": "d7-my-31597482",
+    "brand": "Van Heusen Woman",
+    "seller": "Myntra",
+    "url": "https://www.myntra.com/shirts/van+heusen+woman/van-heusen-woman-women-opaque-formal-shirt/31597482/buy",
+    "price": 1126,
+    "mrp": 2299,
+    "off": 51,
+    "priceChecked": "2026-12-07",
+    "size": "S available",
+    "status": "available",
+    "checked": "2026-12-07",
+    "name": "Black Opaque Formal Shirt",
+    "detail": "100% Polyester · Regular Fit · Long Sleeves. Myntra buyers rated it 4.3/5 from 75 ratings.",
+    "categories": [
+      "office",
+      "outings"
+    ],
+    "why": "Wear tucked into navy trousers for the office, or leave the collar open with jeans on Friday.",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
   },
   {
     "id": "bliss-black",
@@ -675,8 +1471,8 @@ const products = [
     "detail": "75% polyester and 25% spandex. Regular inseam is 24″. S-elene covers a 26½–29″ waist and 37–39½″ hips. The brand’s review summary mentions softness and stretch, along with some reports of waistband rolling or a shorter fit.",
     "url": "https://blissclub.com/products/ankle-length-polyester-gym-leggings-with-hidden-back-pocket?variant=44042043162880",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "name": "Ombre denim A-line dress",
@@ -691,8 +1487,8 @@ const products = [
     "seller": "Chemistry",
     "status": "available",
     "added": "2026-11-29",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
     "price": 1749.0,
     "mrp": 2499.0,
     "size": "S available",
@@ -712,12 +1508,57 @@ const products = [
     "seller": "Chemistry",
     "status": "available",
     "added": "2026-11-29",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
     "price": 1450.0,
     "mrp": 2899.0,
     "size": "S available",
     "off": 50
+  },
+  {
+    "id": "d7-9613195903292",
+    "brand": "CAVA",
+    "seller": "CAVA",
+    "name": "Red Nomad Cargo Pants",
+    "categories": [
+      "gym",
+      "outings"
+    ],
+    "price": 875.0,
+    "mrp": 2499.0,
+    "off": 65,
+    "size": "S available",
+    "why": "Pair with a crew-neck tee and low-profile trainers for a relaxed weekend outfit.",
+    "detail": "Cargo pockets and a relaxed silhouette.",
+    "url": "https://cavaathleisure.com/products/red-nomad-cargo-pants?variant=49838200521020",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
+  },
+  {
+    "id": "d7-7931326038272",
+    "brand": "Blissclub",
+    "seller": "Blissclub",
+    "name": "Move All Day Cotton Wide Pants · Wahida White Ivory",
+    "categories": [
+      "gym",
+      "outings",
+      "office"
+    ],
+    "price": 1699.0,
+    "mrp": 2399.0,
+    "off": 29,
+    "size": "S-elene available",
+    "why": "The roomier leg works with a tucked polo or her pale button-down for a casual Friday.",
+    "detail": "72% cotton, flat-knit construction and a wide leg.",
+    "url": "https://blissclub.com/products/mid-rise-cotton-pants-with-2-pockets?variant=48074996777216",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
   },
   {
     "name": "Viscose-blend tiered twill dress",
@@ -732,8 +1573,8 @@ const products = [
     "seller": "Chemistry",
     "status": "available",
     "added": "2026-11-29",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
     "price": 1859.0,
     "mrp": 3099.0,
     "size": "S available",
@@ -751,13 +1592,13 @@ const products = [
     "url": "https://www.only.in/products/902296602-linen-blend-regular-fit-shirt?variant=48332569149654",
     "id": "r29-only-9374927749334",
     "seller": "ONLY",
-    "status": "available",
+    "status": "out",
     "added": "2026-11-29",
-    "checked": "2026-11-29",
+    "checked": "2026-12-07",
     "priceChecked": "2026-11-29",
     "price": 1040.0,
     "mrp": 2599.0,
-    "size": "S available",
+    "size": "No stock in the selected size",
     "off": 60
   },
   {
@@ -774,31 +1615,75 @@ const products = [
     "seller": "ONLY",
     "status": "available",
     "added": "2026-11-29",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
     "price": 920.0,
     "mrp": 2299.0,
     "size": "S available",
     "off": 60
   },
   {
+    "id": "d7-9364222541976",
+    "brand": "FableStreet",
+    "seller": "FableStreet",
+    "name": "Mandarin Collar Shirt - Blue",
+    "categories": [
+      "office",
+      "outings"
+    ],
+    "price": 1895.0,
+    "mrp": 2495.0,
+    "off": 24,
+    "size": "S available",
+    "why": "Wear with straight-leg denim on Friday or tuck into dark trousers for a more polished outfit.",
+    "detail": "Opaque fabric with a Mandarin collar and cuffed long sleeves.",
+    "url": "https://www.fablestreet.com/products/mandarin-collar-shirt-blue-fssh605blue?variant=49778661294232",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
+  },
+  {
+    "id": "d7-10043540308260",
+    "brand": "SALT Attire",
+    "seller": "SALT Attire",
+    "name": "Solene Belted Faux Wrap Dress - Multicolor",
+    "categories": [
+      "outings",
+      "office"
+    ],
+    "price": 1299.0,
+    "mrp": 3850.0,
+    "off": 66,
+    "size": "S available",
+    "why": "Pair with her tan sandals for lunch, or loafers and a small shoulder bag for Friday.",
+    "detail": "Crinkled fabric with flared sleeves, a V-neck and a belted waist.",
+    "url": "https://saltattire.com/products/solene-belted-faux-wrap-dress-multicolor?variant=50603333550372",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
+  },
+  {
     "id": "sangria",
     "brand": "Sangria",
     "seller": "Myntra",
     "name": "Yellow floral smocked midi",
-    "price": 882.0,
+    "price": 638,
     "mrp": 2899,
-    "off": 70,
-    "size": "S available",
+    "off": 78,
+    "size": "S available · chart waist 32″",
     "categories": [
       "outings"
     ],
-    "why": "Buyers rated this floral day dress 4.4 out of 5. The soft yellow and pink print pairs well with a tan bag.",
-    "detail": "100% cotton, a smocked bodice and short puff sleeves. Myntra showed 4.4/5 from 118 ratings, including praise for the soft fabric. S showed two left and a 37″ garment bust. Compare that circumference with a well-fitting dress.",
+    "why": "The soft yellow and pink print pairs well with a tan bag.",
+    "detail": "Cotton with a smocked bodice and short puff sleeves. The size-S chart lists a 32″ body waist and a 34″ garment waist.",
     "url": "https://www.myntra.com/dresses/sangria/sangria-floral-printed-smocked-detail-pure-cotton-fit--flare-midi-dress/35493379/buy",
-    "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "status": "fit",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "only-blue",
@@ -808,7 +1693,7 @@ const products = [
     "price": 1400.0,
     "mrp": 3499.0,
     "off": 60,
-    "size": "S and M available",
+    "size": "S available",
     "categories": [
       "outings",
       "office"
@@ -817,8 +1702,8 @@ const products = [
     "detail": "The specification lists 100% cotton and non-stretch fabric. The defined waist and short flared skirt work with flats. Both sizes were available for the same sale price.",
     "url": "https://www.only.in/products/902296201-light-blue-floral-fit-flare-dress?variant=47878878167254",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "zara-stripe",
@@ -828,7 +1713,7 @@ const products = [
     "price": 4950,
     "mrp": 4950,
     "off": 0,
-    "size": "Size stock varies",
+    "size": "Discount ended",
     "categories": [
       "office",
       "outings"
@@ -837,17 +1722,61 @@ const products = [
     "detail": "Collar, long sleeves and a button-through front. Zara lists a 90% lyocell and 10% polyamide component. The belt adjusts the waist. Its S selector showed few items left, and the offer was marked 26–27 November.",
     "url": "https://www.zara.com/in/en/striped-midi-belted-shirt-dress-p05029215.html",
     "status": "ended",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
+  },
+  {
+    "id": "d7-my-43567898",
+    "brand": "Allen Solly Woman",
+    "seller": "Myntra",
+    "url": "https://www.myntra.com/shirts/allen+solly+woman/allen-solly-woman-women-floral-printed-casual-shirt/43567898/buy",
+    "price": 1034,
+    "mrp": 2299,
+    "off": 55,
+    "priceChecked": "2026-12-07",
+    "size": "S available",
+    "status": "available",
+    "checked": "2026-12-07",
+    "name": "Cream Floral Printed Casual Shirt",
+    "detail": "100% Rayon · Regular Fit · Long Sleeves.",
+    "categories": [
+      "office",
+      "outings"
+    ],
+    "why": "Wear tucked into navy trousers for the office, or leave the collar open with jeans on Friday.",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
+  },
+  {
+    "id": "d7-my-36520772",
+    "brand": "Van Heusen Woman",
+    "seller": "Myntra",
+    "url": "https://www.myntra.com/shirts/van+heusen+woman/van-heusen-woman-solid-spread-collar-casual-shirt/36520772/buy",
+    "price": 1224,
+    "mrp": 2499,
+    "off": 51,
+    "priceChecked": "2026-12-07",
+    "size": "S available",
+    "status": "available",
+    "checked": "2026-12-07",
+    "name": "Maroon Solid Spread Collar Casual Shirt",
+    "detail": "96% Lyocell and 4% Linen · Regular Fit · Long Sleeves. Myntra buyers rated it 4.2/5 from 29 ratings.",
+    "categories": [
+      "office",
+      "outings"
+    ],
+    "why": "Wear tucked into navy trousers for the office, or leave the collar open with jeans on Friday.",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
   },
   {
     "id": "roadster",
     "brand": "Roadster",
     "seller": "Myntra",
     "name": "Raspberry cotton polo",
-    "price": 456.0,
+    "price": 460,
     "mrp": 1499,
-    "off": 70,
+    "off": 69,
     "size": "S available",
     "categories": [
       "office"
@@ -856,16 +1785,16 @@ const products = [
     "detail": "Regular-fit cotton polo. The S page lists a 36″ garment bust, so compare it with a favourite tee laid flat. Myntra showed 4.0/5 from 435 ratings. U.S. Polo Assn. is my choice for a more structured collar.",
     "url": "https://www.myntra.com/tshirts/roadster/the-roadster-lifestyle-co-women-solid-polo-collar-cotton-t-shirt/30351763/buy",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "dec-tee",
     "brand": "Kuikma",
     "seller": "Decathlon",
     "name": "Sensation 530 badminton tee",
-    "price": 499.0,
-    "mrp": 1149.0,
+    "price": 499,
+    "mrp": 1149,
     "off": 57,
     "size": "S available",
     "categories": [
@@ -876,17 +1805,17 @@ const products = [
     "detail": "A badminton-specific short-sleeved top. S was selectable with Add to cart enabled. Pairing it with the 560 shorts brings the two-piece kit to ₹1,098 before delivery.",
     "url": "https://www.decathlon.in/p/8916717/women-badminton-t-shirt-sensation-530",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "chem-15887385985184",
     "brand": "Chemistry",
     "seller": "Chemistry",
     "name": "Navy plaid rayon midi",
-    "price": 2299.0,
+    "price": 1799.0,
     "mrp": 2299.0,
-    "off": 0,
+    "off": 22,
     "size": "S available",
     "categories": [
       "outings",
@@ -895,9 +1824,54 @@ const products = [
     "why": "A daytime take on the dark checked slip dress. Try it with the same tan slides.",
     "detail": "Rayon-blend twill with a V-neck and panels cut on the bias for a fluid drape.",
     "url": "https://chemistryindia.com/products/v-neck-rayon-slub-midi-dress?variant=58960415064224",
-    "status": "ended",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
+  },
+  {
+    "id": "d7-10014389535036",
+    "brand": "CAVA",
+    "seller": "CAVA",
+    "name": "Beige Wide Cargo Joggers",
+    "categories": [
+      "gym",
+      "outings"
+    ],
+    "price": 689.0,
+    "mrp": 2299.0,
+    "off": 70,
+    "size": "S available",
+    "why": "Pair with a crew-neck tee and low-profile trainers for a relaxed weekend outfit.",
+    "detail": "The wide legs leave more room through the thigh.",
+    "url": "https://cavaathleisure.com/products/beige-wide-cargo-joggers?variant=51650114257212",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
+  },
+  {
+    "id": "d7-8135547486464",
+    "brand": "Blissclub",
+    "seller": "Blissclub",
+    "name": "Last Tee - Round Neck · Bliss Black",
+    "categories": [
+      "gym",
+      "outings",
+      "office"
+    ],
+    "price": 799.0,
+    "mrp": 999.0,
+    "off": 20,
+    "size": "S-elene available",
+    "why": "Wear with straight-leg denim on Friday or tuck into dark trousers for a more polished outfit.",
+    "detail": "Cotton crew-neck tee with short sleeves.",
+    "url": "https://blissclub.com/products/round-neck-half-sleeve-cotton-t-shirt?variant=43582524358912",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
   },
   {
     "name": "Gerua red geometric A-line dress",
@@ -913,12 +1887,12 @@ const products = [
     "status": "available",
     "added": "2026-11-29",
     "batch": "cyber-monday-2026",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
-    "price": 519.0,
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "price": 399.0,
     "mrp": 1599.0,
     "size": "S available",
-    "off": 68
+    "off": 75
   },
   {
     "name": "Pink floral silk-blend A-line dress",
@@ -934,12 +1908,12 @@ const products = [
     "status": "available",
     "added": "2026-11-29",
     "batch": "cyber-monday-2026",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
-    "price": 1049.0,
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "price": 1249.0,
     "mrp": 2499.0,
     "size": "S available",
-    "off": 58
+    "off": 50
   },
   {
     "name": "Brown Overlap tee",
@@ -956,12 +1930,56 @@ const products = [
     "status": "available",
     "added": "2026-11-29",
     "batch": "cyber-monday-2026",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
     "price": 999.0,
     "mrp": 1699.0,
     "size": "S available",
     "off": 41
+  },
+  {
+    "id": "d7-15455442993304",
+    "brand": "FableStreet",
+    "seller": "FableStreet",
+    "name": "A-line Midi Dress - Nude Pink",
+    "categories": [
+      "outings",
+      "office"
+    ],
+    "price": 3295.0,
+    "mrp": 4495.0,
+    "off": 27,
+    "size": "S available",
+    "why": "Pair with her tan sandals for lunch, or loafers and a small shoulder bag for Friday.",
+    "detail": "A-line midi with short dolman sleeves and a gold belt.",
+    "url": "https://www.fablestreet.com/products/a-line-midi-dress-nude-pink-fskndr2057pink?variant=67828298547352",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
+  },
+  {
+    "id": "d7-my-36888568",
+    "brand": "Allen Solly Woman",
+    "seller": "Myntra",
+    "url": "https://www.myntra.com/tshirts/allen+solly+woman/allen-solly-woman-solid-polo-collar-cotton-t-shirt/36888568/buy",
+    "price": 604,
+    "mrp": 1099,
+    "off": 45,
+    "priceChecked": "2026-12-07",
+    "size": "S available",
+    "status": "available",
+    "checked": "2026-12-07",
+    "name": "Red Solid Polo Collar Cotton T-shirt",
+    "detail": "96% Cotton And 4% Spandex · Regular Fit · Short Sleeves. Myntra buyers rated it 4.3/5 from 27 ratings.",
+    "categories": [
+      "office",
+      "outings"
+    ],
+    "why": "Wear with dark straight-leg jeans for a casual Friday. The collar also pairs well with tailored chinos.",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
   },
   {
     "name": "Lilac Swirl tennis skort",
@@ -978,8 +1996,8 @@ const products = [
     "status": "available",
     "added": "2026-11-29",
     "batch": "cyber-monday-2026",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
     "price": 1399.0,
     "mrp": 1999.0,
     "size": "S available",
@@ -999,8 +2017,8 @@ const products = [
     "status": "available",
     "added": "2026-11-29",
     "batch": "cyber-monday-2026",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
     "price": 1000.0,
     "mrp": 2499.0,
     "size": "S available",
@@ -1017,15 +2035,59 @@ const products = [
     "url": "https://www2.hm.com/en_in/productpage.1353475001.html",
     "id": "hm-1353475001",
     "seller": "H&M",
-    "status": "available",
+    "status": "ended",
     "added": "2026-11-29",
     "batch": "cyber-monday-2026",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
-    "price": 1149,
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "price": 2299,
     "mrp": 2299,
-    "size": "S and M available",
-    "off": 50
+    "size": "Discount ended",
+    "off": 0
+  },
+  {
+    "id": "d7-10132960117052",
+    "brand": "CAVA",
+    "seller": "CAVA",
+    "name": "Navy Sculpt Capri",
+    "categories": [
+      "gym",
+      "court"
+    ],
+    "price": 999.0,
+    "mrp": 1999.0,
+    "off": 50,
+    "size": "S available",
+    "why": "Wear with an ivory or black tee for training. The close cut keeps the hem clear during footwork.",
+    "detail": "Shorter capri length in stretch, sweat-wicking fabric.",
+    "url": "https://cavaathleisure.com/products/navy-sculpt-capri?variant=52042291020092",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
+  },
+  {
+    "id": "d7-8762823573760",
+    "brand": "Blissclub",
+    "seller": "Blissclub",
+    "name": "Work-To-Wine Twill Straight Pants · Triya Twill Beige",
+    "categories": [
+      "office",
+      "outings"
+    ],
+    "price": 1599.0,
+    "mrp": 2399.0,
+    "off": 33,
+    "size": "S-elene · regular length available",
+    "why": "The roomier leg works with a tucked polo or her pale button-down for a casual Friday.",
+    "detail": "95% cotton twill with a high waist, mock fly, belt loops and a front pocket.",
+    "url": "https://blissclub.com/products/work-to-wine-twill-straight-pants?variant=45635511025920",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
   },
   {
     "name": "Dark denim short-sleeve dress",
@@ -1039,15 +2101,15 @@ const products = [
     "url": "https://www2.hm.com/en_in/productpage.1360359001.html",
     "id": "hm-1360359001",
     "seller": "H&M",
-    "status": "available",
+    "status": "ended",
     "added": "2026-11-29",
     "batch": "cyber-monday-2026",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
-    "price": 1499,
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "price": 2999,
     "mrp": 2999,
-    "size": "S and M available",
-    "off": 50
+    "size": "Discount ended",
+    "off": 0
   },
   {
     "name": "Dusty-green paisley tunic dress",
@@ -1060,15 +2122,15 @@ const products = [
     "url": "https://www2.hm.com/en_in/productpage.1359613001.html",
     "id": "hm-1359613001",
     "seller": "H&M",
-    "status": "available",
+    "status": "ended",
     "added": "2026-11-29",
     "batch": "cyber-monday-2026",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
-    "price": 1149,
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "price": 2299,
     "mrp": 2299,
-    "size": "S and M available",
-    "off": 50
+    "size": "Discount ended",
+    "off": 0
   },
   {
     "name": "Blue floral tie-belt shirt dress",
@@ -1082,15 +2144,59 @@ const products = [
     "url": "https://www2.hm.com/en_in/productpage.1355267002.html",
     "id": "hm-1355267002",
     "seller": "H&M",
-    "status": "available",
+    "status": "ended",
     "added": "2026-11-29",
     "batch": "cyber-monday-2026",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
-    "price": 999,
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "price": 1999,
     "mrp": 1999,
-    "size": "S and M available",
-    "off": 50
+    "size": "Discount ended",
+    "off": 0
+  },
+  {
+    "id": "d7-my-19678662",
+    "brand": "Allen Solly Woman",
+    "seller": "Myntra",
+    "url": "https://www.myntra.com/tshirts/allen+solly+woman/allen-solly-woman-polo-collar-t-shirt/19678662/buy",
+    "price": 659,
+    "mrp": 1099,
+    "off": 40,
+    "priceChecked": "2026-12-07",
+    "size": "S available",
+    "status": "available",
+    "checked": "2026-12-07",
+    "name": "Yellow Polo Collar T-shirt",
+    "detail": "95% Cotton, 5% Elastane · Regular Fit · Short Sleeves. Myntra buyers rated it 4.6/5 from 123 ratings.",
+    "categories": [
+      "office",
+      "outings"
+    ],
+    "why": "Wear with dark straight-leg jeans for a casual Friday. The collar also pairs well with tailored chinos.",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
+  },
+  {
+    "id": "d7-9906346099004",
+    "brand": "CAVA",
+    "seller": "CAVA",
+    "name": "Navy Overlap Tee",
+    "categories": [
+      "gym",
+      "court"
+    ],
+    "price": 999.0,
+    "mrp": 1699.0,
+    "off": 41,
+    "size": "S available",
+    "why": "Wear with navy leggings or a black skort. The simple top works with both.",
+    "detail": "Overlap hem and lightweight, sweat-wicking fabric.",
+    "url": "https://cavaathleisure.com/products/navy-overlap-tee?variant=50977253589308",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
   },
   {
     "name": "Black floral button-front midi",
@@ -1103,15 +2209,15 @@ const products = [
     "url": "https://www2.hm.com/en_in/productpage.1348924003.html",
     "id": "hm-1348924003",
     "seller": "H&M",
-    "status": "available",
+    "status": "ended",
     "added": "2026-11-29",
     "batch": "cyber-monday-2026",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
-    "price": 1149,
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "price": 2299,
     "mrp": 2299,
-    "size": "S and M available",
-    "off": 50
+    "size": "Discount ended",
+    "off": 0
   },
   {
     "name": "Coral tie-belt tunic dress",
@@ -1124,15 +2230,15 @@ const products = [
     "url": "https://www2.hm.com/en_in/productpage.1360598001.html",
     "id": "hm-1360598001",
     "seller": "H&M",
-    "status": "available",
+    "status": "ended",
     "added": "2026-11-29",
     "batch": "cyber-monday-2026",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
-    "price": 1399,
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "price": 2799,
     "mrp": 2799,
-    "size": "S and M available",
-    "off": 50
+    "size": "Discount ended",
+    "off": 0
   },
   {
     "name": "Cream draped satin dress",
@@ -1145,37 +2251,58 @@ const products = [
     "url": "https://www2.hm.com/en_in/productpage.1350768004.html",
     "id": "hm-1350768004",
     "seller": "H&M",
-    "status": "available",
+    "status": "ended",
     "added": "2026-11-29",
     "batch": "cyber-monday-2026",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
-    "price": 1099,
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "price": 1999,
     "mrp": 1999,
-    "size": "S and M available",
-    "off": 45
+    "size": "Discount ended",
+    "off": 0
   },
   {
-    "name": "Ink-blue button-down midi",
-    "brand": "Twenty Dresses",
-    "why": "Wear with brown flats for Friday or a casual lunch.",
-    "detail": "Midi length with a button front and short frill sleeves.",
+    "id": "d7-8826514669824",
+    "brand": "Blissclub",
+    "seller": "Blissclub",
+    "name": "Ultimate Shorties - Lite · Bliss Black",
     "categories": [
-      "outings",
-      "office"
+      "gym"
     ],
-    "url": "https://www.nykaafashion.com/twenty-dresses-by-nykaa-fashion-ink-blue-short-frill-sleeves-button-down-midi-dress/p/18173074",
-    "id": "cm-nykaa-18173074",
-    "seller": "Nykaa Fashion",
+    "price": 799.0,
+    "mrp": 1399.0,
+    "off": 43,
+    "size": "S-elene available",
+    "why": "Pair with a crew-neck tee and low-profile trainers for a relaxed weekend outfit.",
+    "detail": "Flat seams and stretchy CloudSoft fabric.",
+    "url": "https://blissclub.com/products/ultimate-shorties-lite?variant=46063463923968",
     "status": "available",
-    "added": "2026-11-29",
-    "batch": "cyber-monday-2026",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
-    "price": 725,
-    "mrp": 3295,
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
+  },
+  {
+    "id": "d7-my-19678664",
+    "brand": "Allen Solly Woman",
+    "seller": "Myntra",
+    "url": "https://www.myntra.com/tshirts/allen+solly+woman/allen-solly-woman-women-polo-collar-pure-cotton-t-shirt/19678664/buy",
+    "price": 659,
+    "mrp": 1099,
+    "off": 40,
+    "priceChecked": "2026-12-07",
     "size": "S available",
-    "off": 78
+    "status": "available",
+    "checked": "2026-12-07",
+    "name": "Blue Polo Collar Pure Cotton T-shirt",
+    "detail": "Pure cotton · Regular Fit · Short Sleeves. Myntra buyers rated it 4.6/5 from 109 ratings.",
+    "categories": [
+      "office",
+      "outings"
+    ],
+    "why": "Wear with dark straight-leg jeans for a casual Friday. The collar also pairs well with tailored chinos.",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
   },
   {
     "name": "Navy Ultimate pocket capris",
@@ -1191,8 +2318,8 @@ const products = [
     "status": "available",
     "added": "2026-11-29",
     "batch": "cyber-monday-2026",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
     "price": 999.0,
     "mrp": 2299.0,
     "size": "S-elene available",
@@ -1213,8 +2340,8 @@ const products = [
     "status": "available",
     "added": "2026-11-29",
     "batch": "cyber-monday-2026",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
     "price": 1299.0,
     "mrp": 1899.0,
     "size": "S-elene available",
@@ -1235,12 +2362,57 @@ const products = [
     "status": "available",
     "added": "2026-11-29",
     "batch": "cyber-monday-2026",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
     "price": 1299.0,
     "mrp": 1999.0,
     "size": "S-elene · regular length available",
     "off": 35
+  },
+  {
+    "id": "d7-9612956533052",
+    "brand": "CAVA",
+    "seller": "CAVA",
+    "name": "Blush Overlap Tee",
+    "categories": [
+      "gym",
+      "court"
+    ],
+    "price": 999.0,
+    "mrp": 1699.0,
+    "off": 41,
+    "size": "S available",
+    "why": "Wear with navy leggings or a black skort. The simple top works with both.",
+    "detail": "Overlap hem and lightweight, sweat-wicking fabric.",
+    "url": "https://cavaathleisure.com/products/blush-overlap-tee?variant=51699101925692",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
+  },
+  {
+    "id": "d7-8944587768064",
+    "brand": "Blissclub",
+    "seller": "Blissclub",
+    "name": "Cotton Pro Curved Hem Tee · Bliss Black",
+    "categories": [
+      "gym",
+      "outings",
+      "office"
+    ],
+    "price": 999.0,
+    "mrp": 1299.0,
+    "off": 23,
+    "size": "S-elene available",
+    "why": "Wear with straight-leg denim on Friday or tuck into dark trousers for a more polished outfit.",
+    "detail": "Stretch fabric with a curved hem for extra coverage.",
+    "url": "https://blissclub.com/products/cotton-pro-curved-hem-tee?variant=46232863998208",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
   },
   {
     "id": "forever-8020499038291",
@@ -1250,7 +2422,7 @@ const products = [
     "price": 3760.0,
     "mrp": 9400.0,
     "off": 60,
-    "size": "S/8 and M/10 available",
+    "size": "S/8 available",
     "categories": [
       "outings"
     ],
@@ -1258,8 +2430,8 @@ const products = [
     "detail": "Lined stretch woven fabric with a draped back and a close column skirt. Size 10 length is 139 cm. Forever New charts S/8 for a 27″ waist and 37″ hips, and M/10 for 29″ and 39″.",
     "url": "https://www.forevernew.co.in/products/fleur-cape-shoulder-maxi-dress-hot-chocolate?variant=45868962414675",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "kazo-8071053115635",
@@ -1269,25 +2441,25 @@ const products = [
     "price": 897.0,
     "mrp": 2990.0,
     "off": 70,
-    "size": "S and M available",
+    "size": "S available",
     "categories": [
       "outings"
     ],
-    "why": "Soft rose and a matching tie belt make an easy brunch outfit under ₹900.",
+    "why": "Soft rose and a matching tie belt make an easy brunch outfit.",
     "detail": "Polyester with full sleeves and a short hem. The tie lets her choose how much to define the waist.",
     "url": "https://kazo.com/products/125338?variant=43872098779379",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "latin-9241585778931",
     "brand": "Latin Quarters",
     "seller": "Latin Quarters",
     "name": "Beige sweetheart dress with jacket",
-    "price": 6499.0,
+    "price": 3250.0,
     "mrp": 6499.0,
-    "off": 0,
+    "off": 50,
     "size": "S available",
     "categories": [
       "outings"
@@ -1295,9 +2467,53 @@ const products = [
     "why": "The matching short jacket makes this an occasion outfit in one purchase.",
     "detail": "Woven polyester blend in a fit-and-flare cut above the knee. Sweetheart neck, narrow straps and a three-quarter sleeve jacket.",
     "url": "https://www.latin-quarters.com/products/latin-quarters-womens-beige-stappy-with-3-4th-sleeves-jacket-sweetheart-neck-self-design-party-above-knee-dress?variant=47831803134195",
-    "status": "ended",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
+  },
+  {
+    "id": "d7-10393435668796",
+    "brand": "CAVA",
+    "seller": "CAVA",
+    "name": "Ivory Contrast Techpique Sleeveless Polo",
+    "categories": [
+      "court",
+      "gym"
+    ],
+    "price": 1279.0,
+    "mrp": 1599.0,
+    "off": 20,
+    "size": "S available",
+    "why": "The collared neckline and sleeveless cut make a neat pairing with a court skort.",
+    "detail": "Sleeveless piqué polo in stretchy, sweat-wicking fabric.",
+    "url": "https://cavaathleisure.com/products/ivory-contrast-techpique-sleeveless-polo?variant=53086821450044",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
+  },
+  {
+    "id": "d7-8944777855232",
+    "brand": "Blissclub",
+    "seller": "Blissclub",
+    "name": "Cotton Pro High Neck Top · Bliss Black",
+    "categories": [
+      "office",
+      "outings"
+    ],
+    "price": 999.0,
+    "mrp": 1299.0,
+    "off": 23,
+    "size": "S-elene available",
+    "why": "Wear with straight-leg denim on Friday or tuck into dark trousers for a more polished outfit.",
+    "detail": "High neckline and a stretchy knit for layering.",
+    "url": "https://blissclub.com/products/cotton-pro-high-neck-top?variant=47384581374208",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
   },
   {
     "id": "ind-bunaai-54365294",
@@ -1315,8 +2531,8 @@ const products = [
     "detail": "Cotton mul with a frilled neckline and a tiered maxi skirt.",
     "url": "https://www.bunaai.com/products/rococco-cotton-dress?variant=51919910437230",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "ind-chikan-28303083",
@@ -1335,17 +2551,17 @@ const products = [
     "detail": "Cotton, collared A-line shape, three-quarter sleeves and a listed length of 46 inches. Gentle hand wash.",
     "url": "https://www.houseofchikankari.in/products/chikankari-solid-womens-long-dress-wine-hc7825wdrs10082?variant=48011202920683",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "ind-label-17402503",
     "brand": "The Label Life",
     "seller": "The Label Life",
     "name": "Belted cotton denim midi",
-    "price": 2274.0,
+    "price": 3032.0,
     "mrp": 3790.0,
-    "off": 40,
+    "off": 20,
     "size": "S available",
     "categories": [
       "outings",
@@ -1355,17 +2571,60 @@ const products = [
     "detail": "100% cotton denim, side pockets and a concealed rear zip. Listed length 42 inches.",
     "url": "https://thelabellife.com/products/denim-buckled-midi-dress?variant=44424659665031",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
+  },
+  {
+    "id": "d7-10128487612732",
+    "brand": "CAVA",
+    "seller": "CAVA",
+    "name": "Burgundy Sculpt Core Top",
+    "categories": [
+      "gym"
+    ],
+    "price": 799.0,
+    "mrp": 999.0,
+    "off": 20,
+    "size": "S available",
+    "why": "Wear with navy leggings or a black skort. The simple top works with both.",
+    "detail": "Fitted training top in lightweight, sweat-wicking fabric.",
+    "url": "https://cavaathleisure.com/products/burgundy-sculpt-core-top?variant=52021457125692",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
+  },
+  {
+    "id": "d7-9123362799872",
+    "brand": "Blissclub",
+    "seller": "Blissclub",
+    "name": "AirMelt Crop Tee · Arya AirMelt Mauve",
+    "categories": [
+      "gym",
+      "outings"
+    ],
+    "price": 799.0,
+    "mrp": 999.0,
+    "off": 20,
+    "size": "S-elene available",
+    "why": "Wear with navy leggings or a black skort. The simple top works with both.",
+    "detail": "Cropped crew neck in brushed, four-way stretch fabric.",
+    "url": "https://blissclub.com/products/airmelt-crop-tee?variant=46807946985728",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
   },
   {
     "id": "ind-libas-42600342",
     "brand": "Gerua",
     "seller": "Libas",
     "name": "Purple printed sleeveless midi",
-    "price": 359.0,
+    "price": 339.0,
     "mrp": 1599.0,
-    "off": 78,
+    "off": 79,
     "size": "S available",
     "categories": [
       "outings"
@@ -1374,17 +2633,17 @@ const products = [
     "detail": "Cotton-blend A-line midi with a sleeveless bodice and an ikat-style print.",
     "url": "https://www.libas.in/products/purple-printed-cotton-a-line-sleeveless-one-piece-dress-g3006?variant=46262604628118",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "ind-libas-50024598",
     "brand": "Libas",
     "seller": "Libas",
     "name": "Red printed cotton maxi",
-    "price": 959.0,
+    "price": 759.0,
     "mrp": 2749.0,
-    "off": 65,
+    "off": 72,
     "size": "S available",
     "categories": [
       "outings"
@@ -1393,27 +2652,69 @@ const products = [
     "detail": "Short sleeves, V-neck and a full cotton skirt.",
     "url": "https://www.libas.in/products/red-printed-cotton-fit-and-flare-one-piece-dress-29867ir?variant=45777340792982",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "ind-summer-07551666",
     "brand": "Summer Away",
     "seller": "Summer Away",
     "name": "Skye Deep Tides georgette midi",
-    "price": 3795.0,
+    "price": 7590.0,
     "mrp": 7590.0,
-    "off": 50,
-    "size": "S available",
+    "off": 0,
+    "size": "Discount ended",
     "categories": [
       "outings"
     ],
     "why": "A fluid printed midi for evenings if she likes the movement of her cowl-neck slip.",
     "detail": "Grey printed viscose double georgette. The brand describes the midi as slim fitting.",
     "url": "https://summeraway.in/products/skye-dress-deep-tides?variant=46073761988786",
+    "status": "ended",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
+  },
+  {
+    "id": "d7-9907982598460",
+    "brand": "CAVA",
+    "seller": "CAVA",
+    "name": "Ruby Ultra Support Sports Bra",
+    "categories": [
+      "gym"
+    ],
+    "price": 1399.0,
+    "mrp": 1899.0,
+    "off": 26,
+    "size": "S available",
+    "why": "Wear under a loose training tee. The cut gives the shoulders room to move.",
+    "detail": "CAVA lists sweat-wicking fabric. Compare the bra’s bust and underbust measurements before ordering.",
+    "url": "https://cavaathleisure.com/products/ruby-all-square-sports-bra?variant=50984928739644",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
+  },
+  {
+    "id": "d7-9203172376832",
+    "brand": "Blissclub",
+    "seller": "Blissclub",
+    "name": "BareButter Tank · Barkha Brown Taupe",
+    "categories": [
+      "gym"
+    ],
+    "price": 1399.0,
+    "mrp": 1799.0,
+    "off": 22,
+    "size": "S-elene available",
+    "why": "Wear with navy leggings or a black skort. The simple top works with both.",
+    "detail": "A close-fitting tank for layering.",
+    "url": "https://blissclub.com/products/barebutter-tank?variant=47111965868288",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
   },
   {
     "name": "Maven belted flared midi",
@@ -1428,9 +2729,9 @@ const products = [
     "seller": "KAZO",
     "status": "available",
     "added": "2026-11-29",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
-    "price": 1230.0,
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "price": 1229.0,
     "mrp": 3690.0,
     "size": "S available",
     "off": 67
@@ -1448,8 +2749,8 @@ const products = [
     "seller": "KAZO",
     "status": "available",
     "added": "2026-11-29",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
     "price": 1107.0,
     "mrp": 3690.0,
     "size": "S available",
@@ -1468,12 +2769,54 @@ const products = [
     "seller": "Libas",
     "status": "available",
     "added": "2026-11-29",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
-    "price": 1199.0,
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "price": 1049.0,
     "mrp": 3499.0,
     "size": "S available",
-    "off": 66
+    "off": 70
+  },
+  {
+    "id": "d7-9907979911484",
+    "brand": "CAVA",
+    "seller": "CAVA",
+    "name": "Lilac Ultra Support Sports Bra",
+    "categories": [
+      "gym"
+    ],
+    "price": 1399.0,
+    "mrp": 1899.0,
+    "off": 26,
+    "size": "S available",
+    "why": "Wear under a loose training tee. The cut gives the shoulders room to move.",
+    "detail": "CAVA lists sweat-wicking fabric. Check bust and underbust against the size guide.",
+    "url": "https://cavaathleisure.com/products/lilac-all-square-sports-bra?variant=50984923857212",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
+  },
+  {
+    "id": "d7-9397168800000",
+    "brand": "Blissclub",
+    "seller": "Blissclub",
+    "name": "Blissentials V-neck Racerback Built-in Bra Top · Pamela Pink Lotus",
+    "categories": [
+      "gym"
+    ],
+    "price": 999.0,
+    "mrp": 2299.0,
+    "off": 57,
+    "size": "S-elene available",
+    "why": "Wear under a loose training tee. The cut gives the shoulders room to move.",
+    "detail": "Ribbed cotton-rich fabric with a built-in bra, soft underband and racerback.",
+    "url": "https://blissclub.com/products/blissentials-v-neck-bra-top?variant=48220678521088",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
   },
   {
     "name": "Off-white printed cotton midi",
@@ -1488,12 +2831,12 @@ const products = [
     "seller": "Libas",
     "status": "available",
     "added": "2026-11-29",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
-    "price": 969.0,
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "price": 929.0,
     "mrp": 2899.0,
     "size": "S available",
-    "off": 67
+    "off": 68
   },
   {
     "name": "Gerua blue geometric cotton-blend midi",
@@ -1508,12 +2851,12 @@ const products = [
     "seller": "Libas",
     "status": "available",
     "added": "2026-11-29",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
-    "price": 429.0,
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "price": 399.0,
     "mrp": 1599.0,
     "size": "S available",
-    "off": 73
+    "off": 75
   },
   {
     "name": "Obsidian Hourglass flared leggings",
@@ -1529,12 +2872,54 @@ const products = [
     "seller": "CAVA",
     "status": "available",
     "added": "2026-11-29",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
     "price": 1429.0,
     "mrp": 2199.0,
     "size": "S available",
     "off": 35
+  },
+  {
+    "id": "d7-10132946092348",
+    "brand": "CAVA",
+    "seller": "CAVA",
+    "name": "Ice Blue Sculpt Booty Shorts",
+    "categories": [
+      "gym"
+    ],
+    "price": 999.0,
+    "mrp": 1299.0,
+    "off": 23,
+    "size": "S available",
+    "why": "Pair with a crew-neck tee and low-profile trainers for a relaxed weekend outfit.",
+    "detail": "Short, close-fitting cut in stretchy, sweat-wicking fabric.",
+    "url": "https://cavaathleisure.com/products/ice-blue-sculpt-booty-shorts?variant=52042275094844",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
+  },
+  {
+    "id": "d7-9398401925376",
+    "brand": "Blissclub",
+    "seller": "Blissclub",
+    "name": "Blissentials Square Neck Built-in Bra Top · Wahida White Cloud",
+    "categories": [
+      "gym"
+    ],
+    "price": 1499.0,
+    "mrp": 2299.0,
+    "off": 35,
+    "size": "S-elene available",
+    "why": "Wear under a loose training tee. The cut gives the shoulders room to move.",
+    "detail": "Square neckline with a built-in bra. Compare bust as well as waist.",
+    "url": "https://blissclub.com/products/blissentials-square-neck-bra-top?variant=48224183681280",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
   },
   {
     "name": "Steel-blue Swirl tennis skort",
@@ -1550,8 +2935,8 @@ const products = [
     "seller": "CAVA",
     "status": "available",
     "added": "2026-11-29",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
     "price": 1399.0,
     "mrp": 1999.0,
     "size": "S available",
@@ -1571,8 +2956,8 @@ const products = [
     "seller": "CAVA",
     "status": "available",
     "added": "2026-11-29",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
     "price": 1499.0,
     "mrp": 2099.0,
     "size": "S available",
@@ -1589,14 +2974,58 @@ const products = [
     "url": "https://www2.hm.com/en_in/productpage.1356059001.html",
     "id": "hm-1356059001",
     "seller": "H&M",
-    "status": "available",
+    "status": "ended",
     "added": "2026-11-29",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
-    "price": 999,
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "price": 1999,
     "mrp": 1999,
-    "size": "S and M available",
-    "off": 50
+    "size": "Discount ended",
+    "off": 0
+  },
+  {
+    "id": "d7-9898599350588",
+    "brand": "CAVA",
+    "seller": "CAVA",
+    "name": "Steel Blue Sculptor Jacket",
+    "categories": [
+      "gym"
+    ],
+    "price": 1799.0,
+    "mrp": 2299.0,
+    "off": 22,
+    "size": "S available",
+    "why": "Wear with navy leggings or a black skort. The simple top works with both.",
+    "detail": "A fitted layer in stretchy, sweat-wicking fabric.",
+    "url": "https://cavaathleisure.com/products/steel-blue-sculptor-jacket?variant=50933669069116",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
+  },
+  {
+    "id": "d7-9405254762752",
+    "brand": "Blissclub",
+    "seller": "Blissclub",
+    "name": "Ultimate Kick Flare - Lite · Bliss Black",
+    "categories": [
+      "gym",
+      "outings",
+      "office"
+    ],
+    "price": 999.0,
+    "mrp": 1399.0,
+    "off": 29,
+    "size": "S-elene · regular length available",
+    "why": "Wear with straight-leg denim on Friday or tuck into dark trousers for a more polished outfit.",
+    "detail": "Kick-flare hem with a hidden pocket and smooth waistband.",
+    "url": "https://blissclub.com/products/ultimate-kick-flare-lite?variant=48570094944512",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
   },
   {
     "name": "Roll-neck midi dress",
@@ -1610,14 +3039,14 @@ const products = [
     "url": "https://www2.hm.com/en_in/productpage.1353083001.html",
     "id": "hm-1353083001",
     "seller": "H&M",
-    "status": "available",
+    "status": "ended",
     "added": "2026-11-29",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
-    "price": 1099,
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "price": 1999,
     "mrp": 1999,
-    "size": "S and M available",
-    "off": 45
+    "size": "Discount ended",
+    "off": 0
   },
   {
     "name": "Cotton poplin shirt dress",
@@ -1631,14 +3060,14 @@ const products = [
     "url": "https://www2.hm.com/en_in/productpage.1325697002.html",
     "id": "hm-1325697002",
     "seller": "H&M",
-    "status": "available",
+    "status": "out",
     "added": "2026-11-29",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
-    "price": 1499,
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "price": 2999,
     "mrp": 2999,
-    "size": "S and M available",
-    "off": 50
+    "size": "No stock in the selected size",
+    "off": 0
   },
   {
     "name": "Denim handkerchief dress",
@@ -1651,14 +3080,58 @@ const products = [
     "url": "https://www2.hm.com/en_in/productpage.1348452001.html",
     "id": "hm-1348452001",
     "seller": "H&M",
-    "status": "available",
+    "status": "ended",
     "added": "2026-11-29",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
-    "price": 1499,
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "price": 2999,
     "mrp": 2999,
-    "size": "S and M available",
-    "off": 50
+    "size": "Discount ended",
+    "off": 0
+  },
+  {
+    "id": "d7-10069346517308",
+    "brand": "CAVA",
+    "seller": "CAVA",
+    "name": "Wine Swirl Tennis Skorts",
+    "categories": [
+      "court",
+      "gym"
+    ],
+    "price": 1399.0,
+    "mrp": 1999.0,
+    "off": 30,
+    "size": "S · regular length available",
+    "why": "The inner shorts give coverage on lunges. Wear with a navy or burgundy training tee for badminton.",
+    "detail": "A tennis skort with inner shorts. The linked size is the regular length.",
+    "url": "https://cavaathleisure.com/products/wine-swirl-tennis-skorts?variant=51812099719484",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
+  },
+  {
+    "id": "d7-9467730788608",
+    "brand": "Blissclub",
+    "seller": "Blissclub",
+    "name": "Cloud Baby Tee · Wahida White Cloud",
+    "categories": [
+      "gym",
+      "outings"
+    ],
+    "price": 999.0,
+    "mrp": 1299.0,
+    "off": 23,
+    "size": "S-elene available",
+    "why": "Wear with navy leggings or a black skort. The simple top works with both.",
+    "detail": "Crew neckline, cropped length and CloudSoft Float fabric.",
+    "url": "https://blissclub.com/products/cloud-baby-tee?variant=48784188899584",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
   },
   {
     "name": "Satin midi dress",
@@ -1671,14 +3144,14 @@ const products = [
     "url": "https://www2.hm.com/en_in/productpage.1351651002.html",
     "id": "hm-1351651002",
     "seller": "H&M",
-    "status": "available",
+    "status": "ended",
     "added": "2026-11-29",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
-    "price": 1499,
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "price": 2999,
     "mrp": 2999,
-    "size": "S available",
-    "off": 50
+    "size": "Discount ended",
+    "off": 0
   },
   {
     "name": "Tie-detail midi dress",
@@ -1691,14 +3164,14 @@ const products = [
     "url": "https://www2.hm.com/en_in/productpage.1352592001.html",
     "id": "hm-1352592001",
     "seller": "H&M",
-    "status": "available",
+    "status": "ended",
     "added": "2026-11-29",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
-    "price": 1399,
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "price": 2799,
     "mrp": 2799,
-    "size": "S available",
-    "off": 50
+    "size": "Discount ended",
+    "off": 0
   },
   {
     "name": "Tie-belt shirt dress",
@@ -1712,14 +3185,58 @@ const products = [
     "url": "https://www2.hm.com/en_in/productpage.1355267005.html",
     "id": "hm-1355267005",
     "seller": "H&M",
-    "status": "available",
+    "status": "ended",
     "added": "2026-11-29",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
-    "price": 999,
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "price": 1999,
     "mrp": 1999,
-    "size": "S and M available",
-    "off": 50
+    "size": "Discount ended",
+    "off": 0
+  },
+  {
+    "id": "d7-10169745244476",
+    "brand": "CAVA",
+    "seller": "CAVA",
+    "name": "Mint Cava Essential Sweatshirt",
+    "categories": [
+      "gym",
+      "outings"
+    ],
+    "price": 1199.0,
+    "mrp": 1799.0,
+    "off": 33,
+    "size": "S available",
+    "why": "An extra layer for the trip to the gym that also works with straight-leg jeans.",
+    "detail": "A cotton sweatshirt for travel or after a workout.",
+    "url": "https://cavaathleisure.com/products/mint-cava-essential-sweatshirt?variant=52219837219132",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
+  },
+  {
+    "id": "d7-10178883715328",
+    "brand": "Blissclub",
+    "seller": "Blissclub",
+    "name": "BlissTerry Half Zip Jacket · Prachi Purple Mulberry",
+    "categories": [
+      "gym",
+      "outings"
+    ],
+    "price": 1999.0,
+    "mrp": 2999.0,
+    "off": 33,
+    "size": "S-elene available",
+    "why": "An extra layer for the trip to the gym that also works with straight-leg jeans.",
+    "detail": "Cotton-rich French terry with a half zip.",
+    "url": "https://blissclub.com/products/blissterry-half-zip-jacket?variant=50443766595840",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
   },
   {
     "name": "Toast Cloud box-pleat trousers",
@@ -1735,11 +3252,11 @@ const products = [
     "seller": "Blissclub",
     "status": "available",
     "added": "2026-11-29",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
     "price": 1999.0,
     "mrp": 2499.0,
-    "size": "S-elene available",
+    "size": "S-elene · regular length available",
     "off": 20
   },
   {
@@ -1756,12 +3273,12 @@ const products = [
     "seller": "Blissclub",
     "status": "available",
     "added": "2026-11-29",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
-    "price": 1199.0,
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "price": 1299.0,
     "mrp": 1399.0,
     "size": "S-elene available",
-    "off": 14
+    "off": 7
   },
   {
     "name": "Navy Ultimate Lite slit flares",
@@ -1777,12 +3294,55 @@ const products = [
     "seller": "Blissclub",
     "status": "available",
     "added": "2026-11-29",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
     "price": 999.0,
     "mrp": 2199.0,
-    "size": "S-elene available",
+    "size": "S-elene · regular length available",
     "off": 55
+  },
+  {
+    "id": "d7-10302007476540",
+    "brand": "CAVA",
+    "seller": "CAVA",
+    "name": "Teal Fluid Racerback Tank",
+    "categories": [
+      "gym",
+      "court"
+    ],
+    "price": 1599.0,
+    "mrp": 1999.0,
+    "off": 20,
+    "size": "S available",
+    "why": "Wear with navy leggings or a black skort. The simple top works with both.",
+    "detail": "Racerback construction and stretchy, sweat-wicking fabric.",
+    "url": "https://cavaathleisure.com/products/teal-fluid-racerback-tank?variant=53070643167548",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
+  },
+  {
+    "id": "d7-10325564129536",
+    "brand": "Blissclub",
+    "seller": "Blissclub",
+    "name": "The Groove-In Cotton Leggings · Bliss Black",
+    "categories": [
+      "gym"
+    ],
+    "price": 1299.0,
+    "mrp": 1899.0,
+    "off": 32,
+    "size": "S-elene available",
+    "why": "Pair with a crew-neck tee and low-profile trainers for a relaxed weekend outfit.",
+    "detail": "Blissclub charts S-elene at a 26½–29″ waist and 37–39½″ hips for this style.",
+    "url": "https://blissclub.com/products/the-groove-in-cotton-leggings?variant=51052074238208",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
   },
   {
     "name": "Black Ultimate Straight Pants Lite",
@@ -1798,8 +3358,8 @@ const products = [
     "seller": "Blissclub",
     "status": "available",
     "added": "2026-11-29",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
     "price": 999.0,
     "mrp": 1999.0,
     "size": "S-elene available",
@@ -1822,8 +3382,8 @@ const products = [
     "detail": "Wool blend with a collar, button front, cuffed sleeves, two pockets and a curved hem. Unlined.",
     "url": "https://www.truebrowns.com/products/truebrowns-purple-black-check-woollen-long-shirt-dress?variant=47513381961984",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "sport-9658557792572",
@@ -1842,8 +3402,52 @@ const products = [
     "detail": "Sand-coloured wrap front with long sleeves. Use the product size chart for the bust and length.",
     "url": "https://cavaathleisure.com/products/taupe-ease-wrap-top?variant=49969279238460",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
+  },
+  {
+    "id": "d7-10299859304764",
+    "brand": "CAVA",
+    "seller": "CAVA",
+    "name": "Steel Blue Hourglass Snug Leggings",
+    "categories": [
+      "gym"
+    ],
+    "price": 1299.0,
+    "mrp": 1699.0,
+    "off": 24,
+    "size": "S available",
+    "why": "Wear with an ivory or black tee for training. The close cut keeps the hem clear during footwork.",
+    "detail": "Close-fitting leggings in stretch, sweat-wicking fabric.",
+    "url": "https://cavaathleisure.com/products/steel-blue-hourglass-snug-leggings?variant=52741384896828",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
+  },
+  {
+    "id": "d7-9420901220608",
+    "brand": "Blissclub",
+    "seller": "Blissclub",
+    "name": "AirMelt Wide Leg Pants · Arya Airmelt Grey",
+    "categories": [
+      "gym",
+      "outings",
+      "office"
+    ],
+    "price": 1499.0,
+    "mrp": 2799.0,
+    "off": 46,
+    "size": "S-elene · regular length available",
+    "why": "The roomier leg works with a tucked polo or her pale button-down for a casual Friday.",
+    "detail": "Wide-leg shape. The link selects the regular length for heights up to 5′4″.",
+    "url": "https://blissclub.com/products/airmelt-wide-leg-pants?variant=48624117022976",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
   },
   {
     "id": "sport-7877205098755",
@@ -1862,17 +3466,17 @@ const products = [
     "detail": "Quick-drying construction, 3.5″ inseam and an inner drawcord.",
     "url": "https://kicaactive.com/products/stride-high-waisted-running-shorts-with-inner-shorts?variant=46384461250819",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "sport-4824162631774",
     "brand": "Silvertraq",
     "seller": "Silvertraq",
     "name": "Black Evolve pocket leggings",
-    "price": 1799.0,
+    "price": 1299.0,
     "mrp": 2999.0,
-    "off": 40,
+    "off": 57,
     "size": "S available",
     "categories": [
       "gym"
@@ -1881,17 +3485,17 @@ const products = [
     "detail": "88% polyester and 12% spandex with a high rise. The title says full length and the fit text says 7/8, so check the inseam.",
     "url": "https://www.silvertraq.com/products/evolve-leggings-black?variant=32377904234590",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "work-10106576470306",
     "brand": "Levi’s",
     "seller": "Levi’s",
     "name": "Off-white striped polo tank",
-    "price": 849.0,
+    "price": 798.0,
     "mrp": 1699.0,
-    "off": 50,
+    "off": 53,
     "size": "S available",
     "categories": [
       "office"
@@ -1900,17 +3504,61 @@ const products = [
     "detail": "Cotton, regular fit and a polo collar. The fine horizontal stripes and open armholes give it a lighter feel.",
     "url": "https://levi.in/products/womens-striped-off-white-polo-collar-top-005xy0000?variant=51603005145378",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
+  },
+  {
+    "id": "d7-8264343191808",
+    "brand": "Blissclub",
+    "seller": "Blissclub",
+    "name": "Ultimate Sculpt Jacket · Naina Navy",
+    "categories": [
+      "gym",
+      "outings"
+    ],
+    "price": 2299.0,
+    "mrp": 3299.0,
+    "off": 30,
+    "size": "S-elene available",
+    "why": "An extra layer for the trip to the gym that also works with straight-leg jeans.",
+    "detail": "Full sleeves, a high neckline and pockets.",
+    "url": "https://blissclub.com/products/full-sleeves-polyester-jacket-with-high-neckline-and-pockets?variant=47269860409600",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
+  },
+  {
+    "id": "d7-8770710274304",
+    "brand": "Blissclub",
+    "seller": "Blissclub",
+    "name": "Groove-in Cotton Joggers · Prachi Purple Wine",
+    "categories": [
+      "gym",
+      "outings"
+    ],
+    "price": 1299.0,
+    "mrp": 1999.0,
+    "off": 35,
+    "size": "S-elene available",
+    "why": "Pair with a crew-neck tee and low-profile trainers for a relaxed weekend outfit.",
+    "detail": "92% cotton with a drawstring waist and side pockets.",
+    "url": "https://blissclub.com/products/groove-in-cotton-joggers?variant=46639290384640",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
   },
   {
     "id": "work-6807224418456",
     "brand": "FableStreet",
     "seller": "FableStreet",
     "name": "Black knitted cotton shirt",
-    "price": 897.0,
+    "price": 1271.0,
     "mrp": 1495.0,
-    "off": 40,
+    "off": 15,
     "size": "S available",
     "categories": [
       "office"
@@ -1919,36 +3567,36 @@ const products = [
     "detail": "Cotton knit with stretch, a shirt collar and a full button front. Choose by bust for a comfortable placket.",
     "url": "https://www.fablestreet.com/products/cotton-knitted-shirt-black?variant=40180447707288",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "work-7148870565959",
     "brand": "Rareism",
     "seller": "The House of Rare",
     "name": "Janber abstract-print cotton shirt",
-    "price": 839.0,
+    "price": 1679.0,
     "mrp": 2799.0,
-    "off": 70,
+    "off": 40,
     "size": "S available",
     "categories": [
       "office"
     ],
-    "why": "The compact printed shirt makes a feature of a plain dark skirt or high-waisted trousers. A strong find under ₹850.",
+    "why": "The compact print works with a plain dark skirt or high-waisted trousers.",
     "detail": "100% cotton with a button front and spread collar. The cropped length sits higher than a conventional office shirt.",
     "url": "https://thehouseofrare.com/products/janber-womens-shirt-dark-multi?variant=41253611438151",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "work-10380262474028",
     "brand": "GANT",
     "seller": "GANT",
     "name": "Black pure-cotton V-neck tee",
-    "price": 1399.0,
+    "price": 1959.0,
     "mrp": 2799.0,
-    "off": 50,
+    "off": 30,
     "size": "S available",
     "categories": [
       "office"
@@ -1957,8 +3605,30 @@ const products = [
     "detail": "Pure cotton, regular fit and short sleeves. A small chest logo leaves the rest of the shirt plain.",
     "url": "https://gant.in/products/gant-women-gww26-000042007505-black-tshirt?variant=53373816013100",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
+  },
+  {
+    "id": "d7-8308619084032",
+    "brand": "Blissclub",
+    "seller": "Blissclub",
+    "name": "Ultimate All Day Joggers · Naina Navy",
+    "categories": [
+      "gym",
+      "outings"
+    ],
+    "price": 1399.0,
+    "mrp": 1999.0,
+    "off": 30,
+    "size": "S-elene available",
+    "why": "Pair with a crew-neck tee and low-profile trainers for a relaxed weekend outfit.",
+    "detail": "Tapered leg with side pockets and an adjustable drawstring.",
+    "url": "https://blissclub.com/products/mid-waist-tapered-pants-with-adjustable-drawstring-and-2-side-pockets?variant=44042234462464",
+    "status": "available",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07",
+    "added": "2026-12-07",
+    "batch": "dec-07-2026"
   },
   {
     "id": "work-9433440813285",
@@ -1976,8 +3646,8 @@ const products = [
     "detail": "Pure cotton, puffed half sleeves and vertical waist pleats. The fitted waist gives a more tailored silhouette.",
     "url": "https://uptownie.com/products/puff-sleeve-pure-cotton-pleated-shirt-3?variant=48311660282085",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "court-neoflex-shorts",
@@ -1987,7 +3657,7 @@ const products = [
     "price": 789.0,
     "mrp": 999.0,
     "off": 21,
-    "size": "S available",
+    "size": "No stock in the selected size",
     "categories": [
       "court",
       "gym"
@@ -1995,8 +3665,8 @@ const products = [
     "why": "A zip pocket keeps a key in place on court, and the 17 cm inseam gives some inner-thigh coverage.",
     "detail": "Unisex, moisture-wicking polyester with three pockets. The S chart lists waist 34 cm and hip 51 cm. Compare against a comfortable pair laid flat.",
     "url": "https://in.hndrd.co/products/neoflex-shorts?variant=50448869556517",
-    "status": "available",
-    "checked": "2026-11-29",
+    "status": "out",
+    "checked": "2026-12-07",
     "priceChecked": "2026-11-29"
   },
   {
@@ -2016,17 +3686,17 @@ const products = [
     "detail": "100% polyester micro-mesh. Size S measures 48.5 cm across the chest and 65 cm long.",
     "url": "https://in.lining.studio/products/contour-t-shirt?variant=67698854002788",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "vero-green",
     "brand": "VERO MODA",
     "seller": "VERO MODA",
     "name": "Green floral belted dress",
-    "price": 1599.0,
+    "price": 1999.0,
     "mrp": 3999.0,
-    "off": 60,
+    "off": 50,
     "size": "S available",
     "categories": [
       "outings",
@@ -2036,8 +3706,8 @@ const products = [
     "detail": "The fabric specification is 100% cotton. The fit-and-flare skirt has room below the waist, and the belt lets you choose the definition. The title says midi and the specification says maxi, so expect a longer hem. Size S was selectable.",
     "url": "https://www.veromoda.in/products/901358704?variant=49982609457430",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "hm-lilac",
@@ -2047,7 +3717,7 @@ const products = [
     "price": 1199,
     "mrp": 2299,
     "off": 48,
-    "size": "S and M available",
+    "size": "S available",
     "categories": [
       "outings"
     ],
@@ -2055,17 +3725,17 @@ const products = [
     "detail": "Woven viscose blend with a stretchy smocked bodice and an unlined skirt. H&M showed 4/5 based on four reviews, a small sample. The fabric and cut make it a light day dress.",
     "url": "https://www2.hm.com/en_in/productpage.1327147005.html",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "work-8442824523946",
     "brand": "U.S. Polo Assn.",
     "seller": "U.S. Polo Assn.",
     "name": "Green striped-collar piqué polo",
-    "price": 1105.0,
+    "price": 1055.0,
     "mrp": 1649.0,
-    "off": 33,
+    "off": 36,
     "size": "S available",
     "categories": [
       "office"
@@ -2074,8 +3744,8 @@ const products = [
     "detail": "Regular piqué knit with a short button placket, ribbed cuffs and a vented hem.",
     "url": "https://uspoloassn.in/products/womenswear-striped-collar-regular-fit-polo-shirt-2hzsyxym4gs?variant=48337134551210",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "bliss-top",
@@ -2094,8 +3764,8 @@ const products = [
     "detail": "Blissclub’s CoolTouch training fabric is designed to release heat. The blue-lilac S and black leggings S were both available. Together they cost ₹2,298 before any bundle offer.",
     "url": "https://blissclub.com/products/aerocool-training-v-neck?variant=50547172573440",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "only-9200790765782",
@@ -2105,7 +3775,7 @@ const products = [
     "price": 2000.0,
     "mrp": 4999.0,
     "off": 60,
-    "size": "S and M available",
+    "size": "S available",
     "categories": [
       "outings"
     ],
@@ -2113,8 +3783,8 @@ const products = [
     "detail": "Woven bouclé, straight neckline, slim straps, low scoop back and concealed side zip.",
     "url": "https://www.only.in/products/902302601-strappy-boucle-dress?variant=47635492831446",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "zara-02157231",
@@ -2124,7 +3794,7 @@ const products = [
     "price": 4350,
     "mrp": 4350,
     "off": 0,
-    "size": "Size stock varies",
+    "size": "Discount ended",
     "categories": [
       "outings",
       "office"
@@ -2133,16 +3803,16 @@ const products = [
     "detail": "Sleeveless wrap-style V-neck, matching belt and front slit. Listed with EU S selected on Zara’s India sale page.",
     "url": "https://www.zara.com/in/en/pinstripe-belted-midi-dress-p02157231.html",
     "status": "ended",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "dec-shorts",
     "brand": "Kuikma",
     "seller": "Decathlon",
     "name": "560 black badminton shorts",
-    "price": 599.0,
-    "mrp": 949.0,
+    "price": 599,
+    "mrp": 949,
     "off": 37,
     "size": "S available",
     "categories": [
@@ -2153,8 +3823,8 @@ const products = [
     "detail": "Lightweight, breathable shorts designed for badminton. S was selectable with Add to cart enabled. For more inner-thigh coverage, CAVA’s skort adds an undershort.",
     "url": "https://www.decathlon.in/p/8891440/women-badminton-short-560-black",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "chem-15887385886880",
@@ -2164,7 +3834,7 @@ const products = [
     "price": 1999.0,
     "mrp": 1999.0,
     "off": 0,
-    "size": "S available",
+    "size": "Discount ended",
     "categories": [
       "outings"
     ],
@@ -2172,8 +3842,8 @@ const products = [
     "detail": "The short, V-neck popover falls away from the waist. Check the shoulder and bust measurements for fit.",
     "url": "https://chemistryindia.com/products/v-neck-pop-over-denim-swing-dress?variant=58960414474400",
     "status": "ended",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "forever-8002555412563",
@@ -2191,15 +3861,15 @@ const products = [
     "detail": "Lined, with a tie at the elasticated waist, flutter sleeves and a button front. Forever New charts S/8 for a 27″ waist and 37″ hips, and M/10 for 29″ and 39″.",
     "url": "https://www.forevernew.co.in/products/maxwell-flutter-sleeve-midi-dress-blue-beckett-floral?variant=45724500164691",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "kazo-8071053017331",
     "brand": "KAZO",
     "seller": "KAZO",
     "name": "Blue smocked wrap-effect mini",
-    "price": 897.0,
+    "price": 896.0,
     "mrp": 2990.0,
     "off": 70,
     "size": "S available",
@@ -2210,8 +3880,8 @@ const products = [
     "detail": "Polyester with long sleeves, a wrap-effect front and smocking at the waist.",
     "url": "https://kazo.com/products/125335?variant=43872098287859",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "ind-bunaai-49577838",
@@ -2229,8 +3899,8 @@ const products = [
     "detail": "Soft mul cotton with a strapless neckline, pleating and ruffles. Check her bust against the chart for this bodice.",
     "url": "https://www.bunaai.com/products/peach-ruffles-cotton-dress?variant=51815755415918",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "ind-chikan-35567595",
@@ -2240,15 +3910,15 @@ const products = [
     "price": 2420.0,
     "mrp": 3450.0,
     "off": 30,
-    "size": "S available",
+    "size": "No stock in the selected size",
     "categories": [
       "outings"
     ],
     "why": "The embroidered white fabric echoes her sundress, with a higher mandarin collar.",
     "detail": "Sleeveless cotton cambric, listed length 53 inches. The label specifies dry cleaning.",
     "url": "https://www.houseofchikankari.in/products/hoc-women-white-cotton-cambric-chikankari-dress-hcwdr15361?variant=48058253738219",
-    "status": "available",
-    "checked": "2026-11-29",
+    "status": "out",
+    "checked": "2026-12-07",
     "priceChecked": "2026-11-29"
   },
   {
@@ -2256,9 +3926,9 @@ const products = [
     "brand": "The Label Life",
     "seller": "The Label Life",
     "name": "Monochrome printed wrap dress",
-    "price": 1499.0,
+    "price": 2456.5,
     "mrp": 2890.0,
-    "off": 48,
+    "off": 15,
     "size": "S available",
     "categories": [
       "outings"
@@ -2267,17 +3937,17 @@ const products = [
     "detail": "Black and white print, side waist tie and a listed length of 48 inches. Machine-washable polyester.",
     "url": "https://thelabellife.com/products/monochrome-printed-wrap-dress?variant=44258797322375",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "ind-libas-64238486",
     "brand": "Gerua",
     "seller": "Libas",
     "name": "Off-white belted printed shirt dress",
-    "price": 799.0,
+    "price": 849.0,
     "mrp": 2999.0,
-    "off": 73,
+    "off": 72,
     "size": "S available",
     "categories": [
       "outings",
@@ -2287,17 +3957,17 @@ const products = [
     "detail": "Printed cotton blend with a straight skirt, fabric belt and three-quarter roll-tab sleeves.",
     "url": "https://www.libas.in/products/off-white-printed-cotton-blend-shirt-dress-37182?variant=43570766839958",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "ind-libas-96662934",
     "brand": "Libas",
     "seller": "Libas",
     "name": "Lime tiered cotton midi",
-    "price": 1099.0,
+    "price": 1049.0,
     "mrp": 3199.0,
-    "off": 66,
+    "off": 67,
     "size": "S available",
     "categories": [
       "outings"
@@ -2306,8 +3976,8 @@ const products = [
     "detail": "Sleeveless cotton midi with a round neck and a flared tiered skirt.",
     "url": "https://www.libas.in/products/green-solid-cotton-fit-and-flare-one-piece-dress-29610h?variant=44982374006934",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "ind-summer-32081842",
@@ -2317,15 +3987,15 @@ const products = [
     "price": 2625.0,
     "mrp": 5250.0,
     "off": 50,
-    "size": "S available",
+    "size": "No stock in the selected size",
     "categories": [
       "outings"
     ],
     "why": "The dark burgundy florals offer a dinner look that works with her small tan bag.",
     "detail": "Viscose, midi length and a slim fit. Check hip and bust measurements before ordering.",
     "url": "https://summeraway.in/products/matera-dress-moonlit-bloom?variant=45691484373170",
-    "status": "available",
-    "checked": "2026-11-29",
+    "status": "out",
+    "checked": "2026-12-07",
     "priceChecked": "2026-11-29"
   },
   {
@@ -2336,7 +4006,7 @@ const products = [
     "price": 3799.0,
     "mrp": 3799.0,
     "off": 0,
-    "size": "S available",
+    "size": "Discount ended",
     "categories": [
       "outings",
       "office"
@@ -2345,8 +4015,8 @@ const products = [
     "detail": "Sleeveless wool dress with a pullover A-line cut and side pockets. Unlined.",
     "url": "https://www.truebrowns.com/products/truebrowns-red-blue-check-sleeveless-a-line-woollen-dress?variant=47474288296192",
     "status": "ended",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "sport-9853692215612",
@@ -2365,8 +4035,8 @@ const products = [
     "detail": "92% nylon and 8% spandex. Compare the full hip measurement for a comfortable fit.",
     "url": "https://cavaathleisure.com/products/pink-pulse-biker-shorts?variant=50643005079868",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "sport-8899410657539",
@@ -2385,17 +4055,17 @@ const products = [
     "detail": "Moisture-wicking mesh, short sleeves and a curved hem. Suitable for strength sessions or court practice.",
     "url": "https://kicaactive.com/products/training-active-tunic-tshirt-ombreblue?variant=46384255795459",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "sport-6991171616862",
     "brand": "Silvertraq",
     "seller": "Silvertraq",
     "name": "Plum Aura cycling shorts",
-    "price": 1599.0,
+    "price": 999.0,
     "mrp": 2399.0,
-    "off": 33,
+    "off": 58,
     "size": "S available",
     "categories": [
       "gym"
@@ -2404,8 +4074,8 @@ const products = [
     "detail": "88% polyester and 12% spandex, a high waist and two side pockets.",
     "url": "https://www.silvertraq.com/products/aura-cycling-shorts-plum?variant=40633676857438",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "work-9806720827682",
@@ -2423,17 +4093,17 @@ const products = [
     "detail": "Cotton, regular fit, crew neck and half sleeves. The hem is easy to tuck into trousers.",
     "url": "https://levi.in/products/womens-textured-black-crew-neck-top-000c20010?variant=50187712332066",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "work-6209102151832",
     "brand": "FableStreet",
     "seller": "FableStreet",
     "name": "Red pleated wrap-neck top",
-    "price": 1137.0,
+    "price": 1290.0,
     "mrp": 1895.0,
-    "off": 40,
+    "off": 32,
     "size": "S available",
     "categories": [
       "office"
@@ -2442,8 +4112,8 @@ const products = [
     "detail": "Pleated front, long sleeves and a comfort fit. FableStreet describes the fabric as opaque with light stretch.",
     "url": "https://www.fablestreet.com/products/surplice-neck-pleated-top-red?variant=37898173317272",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "work-7483359887431",
@@ -2453,15 +4123,15 @@ const products = [
     "price": 2399.0,
     "mrp": 5999.0,
     "off": 60,
-    "size": "S available",
+    "size": "No stock in the selected size",
     "categories": [
       "office"
     ],
     "why": "A dressier linen shirt with fine embroidery down the sleeves. Light trousers and flat sandals keep the focus there.",
     "detail": "100% linen, regular fit and a spread collar. Natural creasing is part of this fabric’s appearance.",
     "url": "https://thehouseofrare.com/products/taish-t-womens-shirt-light-offwhite?variant=42615851778119",
-    "status": "available",
-    "checked": "2026-11-29",
+    "status": "out",
+    "checked": "2026-12-07",
     "priceChecked": "2026-11-29"
   },
   {
@@ -2469,9 +4139,9 @@ const products = [
     "brand": "GANT",
     "seller": "GANT",
     "name": "Powder blue stretch-cotton polo",
-    "price": 3149.0,
+    "price": 3779.0,
     "mrp": 6299.0,
-    "off": 50,
+    "off": 40,
     "size": "S available",
     "categories": [
       "office"
@@ -2480,8 +4150,8 @@ const products = [
     "detail": "Cotton-elastane knit with short sleeves and a button placket. GANT describes this one as slim-fitting.",
     "url": "https://gant.in/products/gant-gws24-004200871474-blue-tshirt?variant=49507994894636",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "work-9433242140901",
@@ -2495,12 +4165,12 @@ const products = [
     "categories": [
       "office"
     ],
-    "why": "A sub-₹1,000 pure-linen find. The fine green stripes and straight hem wear well with tan trousers.",
+    "why": "The fine green stripes and straight hem work well with tan trousers.",
     "detail": "Pure linen, a boxy fit and half sleeves. The button front also lets it work as a light overshirt.",
     "url": "https://uptownie.com/products/pure-linen-half-sleeve-shirt-1?variant=48311079862501",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "court-everyday-polo-t-shirt",
@@ -2520,8 +4190,8 @@ const products = [
     "detail": "Lightweight unisex polo with a button placket. S is 49 cm across the chest and 65 cm long, so check a polo she likes laid flat.",
     "url": "https://in.hndrd.co/products/everyday-polo-t-shirt?variant=50448854712613",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "court-court-pro-shorts",
@@ -2540,18 +4210,18 @@ const products = [
     "detail": "Soft stretch court shorts. S is listed with a 17 cm inseam and a 27 cm leg opening. Compare with a pair that feels comfortable through the thighs.",
     "url": "https://in.lining.studio/products/court-pro-shorts?variant=68999794655332",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "vero-10593683931414",
     "brand": "VERO MODA",
     "seller": "VERO MODA",
     "name": "Brown floral scarf maxi",
-    "price": 2999.0,
+    "price": 4199.0,
     "mrp": 5999.0,
-    "off": 50,
-    "size": "S and M available",
+    "off": 30,
+    "size": "S available",
     "categories": [
       "outings"
     ],
@@ -2559,36 +4229,36 @@ const products = [
     "detail": "Lightweight mesh, asymmetric neckline and a long column skirt.",
     "url": "https://www.veromoda.in/products/902565401?variant=51482997227798",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "hm-1341046001",
     "brand": "H&M",
     "seller": "H&M",
     "name": "Cream crinkled boat-neck dress",
-    "price": 669,
+    "price": 1499,
     "mrp": 1499,
-    "off": 55,
-    "size": "S and M available",
+    "off": 0,
+    "size": "Discount ended",
     "categories": [
       "outings"
     ],
     "why": "A light neutral for brunch with her tan bag. The crinkled surface gives even a simple outfit texture.",
     "detail": "Boat neckline and a textured finish. Compare the hip measurement for the amount of drape she likes.",
     "url": "https://www2.hm.com/en_in/productpage.1341046001.html",
-    "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "status": "ended",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "work-8442824491178",
     "brand": "U.S. Polo Assn.",
     "seller": "U.S. Polo Assn.",
     "name": "Rust red scallop-detail polo",
-    "price": 1206.0,
+    "price": 1151.0,
     "mrp": 1799.0,
-    "off": 33,
+    "off": 36,
     "size": "S available",
     "categories": [
       "office"
@@ -2597,17 +4267,17 @@ const products = [
     "detail": "Piqué knit, regular fit and a short button front. Side vents add room when wearing the hem out.",
     "url": "https://uspoloassn.in/products/womenswear-solid-scallop-detail-polo-shirt-wkzmn100l7e?variant=48337134157994",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "sport-8750231421184",
     "brand": "Blissclub",
     "seller": "Blissclub",
     "name": "Seaweed-green AM:PM Air flare trousers",
-    "price": 599.0,
+    "price": 1299.0,
     "mrp": 1999.0,
-    "off": 70,
+    "off": 35,
     "size": "S-elene available",
     "categories": [
       "office"
@@ -2616,8 +4286,8 @@ const products = [
     "detail": "92% cotton and 8% spandex with a flared hem, belt loops and two back pockets. Regular length is listed for up to 5′4″.",
     "url": "https://blissclub.com/products/am-pm-cotton-flare-pants-lite?variant=46066912166144",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "only-9233090183382",
@@ -2627,7 +4297,7 @@ const products = [
     "price": 1600.0,
     "mrp": 3999.0,
     "off": 60,
-    "size": "S and M available",
+    "size": "S available",
     "categories": [
       "outings"
     ],
@@ -2635,8 +4305,8 @@ const products = [
     "detail": "Soft dark denim with short sleeves, a V-notch collar and a skirt that flares below a fitted bodice.",
     "url": "https://www.only.in/products/902417701-flared-cotton-denim-dress?variant=47750800048342",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "zara-07866888",
@@ -2646,7 +4316,7 @@ const products = [
     "price": 2950,
     "mrp": 2950,
     "off": 0,
-    "size": "Size stock varies",
+    "size": "Discount ended",
     "categories": [
       "outings"
     ],
@@ -2654,8 +4324,8 @@ const products = [
     "detail": "High neckline and long sleeves with flap pockets. Check the short hem for the office. Listed with EU S selected on Zara’s India sale page.",
     "url": "https://www.zara.com/in/en/striped-high-neck-dress-with-pockets-p07866888.html",
     "status": "ended",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "chem-15860043776160",
@@ -2665,7 +4335,7 @@ const products = [
     "price": 1619.0,
     "mrp": 2699.0,
     "off": 40,
-    "size": "S and M available",
+    "size": "S available",
     "categories": [
       "outings"
     ],
@@ -2673,8 +4343,8 @@ const products = [
     "detail": "A short sleeveless dress in a viscose blend, with a tiered swing skirt.",
     "url": "https://chemistryindia.com/products/embroidered-viscose-blend-tired-swing-dress?variant=58817468104864",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "forever-8002555183187",
@@ -2684,7 +4354,7 @@ const products = [
     "price": 2995.0,
     "mrp": 7200.0,
     "off": 58,
-    "size": "S/8 and M/10 available",
+    "size": "S/8 available",
     "categories": [
       "outings"
     ],
@@ -2692,8 +4362,8 @@ const products = [
     "detail": "Stretch fabric, cap sleeves and a gathered boat neck. The waist gathers into hardware at one side. Forever New charts S/8 for a 27″ waist and 37″ hips, and M/10 for 29″ and 39″.",
     "url": "https://www.forevernew.co.in/products/alaia-gathered-hardware-midi-dress-baltic-sea?variant=45724498559059",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "kazo-8071052263667",
@@ -2711,8 +4381,8 @@ const products = [
     "detail": "Long sleeves and a tiered polyester skirt. The waist has a contrasting lace insert.",
     "url": "https://kazo.com/products/125313?variant=43872094617843",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "ind-bunaai-85907054",
@@ -2730,8 +4400,8 @@ const products = [
     "detail": "Modal satin with shoulder straps, two bows at the bust and pockets.",
     "url": "https://www.bunaai.com/products/elegant-maroon-evening-dress?variant=51789162152302",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "ind-chikan-22539755",
@@ -2749,17 +4419,17 @@ const products = [
     "detail": "Sleeveless cotton cambric with a round neck. Listed length is 30 inches, worth measuring against a mini she owns. Gentle hand wash.",
     "url": "https://www.houseofchikankari.in/products/women-beige-cotton-cambric-chikankari-short-dress-hcwdrsr15271?variant=48019330269419",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "ind-label-38689159",
     "brand": "The Label Life",
     "seller": "The Label Life",
     "name": "Watercolour floral cowl halter dress",
-    "price": 2274.0,
+    "price": 3032.0,
     "mrp": 3790.0,
-    "off": 40,
+    "off": 20,
     "size": "S available",
     "categories": [
       "outings"
@@ -2768,17 +4438,17 @@ const products = [
     "detail": "Polyester halter dress with a back cutout. Listed length 52½ inches.",
     "url": "https://thelabellife.com/products/watercolour-floral-cowl-neck-dress?variant=44249031311495",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "ind-libas-02331798",
     "brand": "Libas",
     "seller": "Libas",
     "name": "Blue floral puff-sleeve dress",
-    "price": 659.0,
+    "price": 509.0,
     "mrp": 2699.0,
-    "off": 76,
+    "off": 81,
     "size": "S available",
     "categories": [
       "outings"
@@ -2787,27 +4457,27 @@ const products = [
     "detail": "Cotton with a fit-and-flare shape and dori tie detail.",
     "url": "https://www.libas.in/products/blue-printed-cotton-fit-and-flare-dress-29118or?variant=44982408249494",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "ind-summer-12745138",
     "brand": "Summer Away",
     "seller": "Summer Away",
     "name": "Palma cherry-check cotton mini",
-    "price": 3045.0,
+    "price": 6090.0,
     "mrp": 6090.0,
-    "off": 50,
-    "size": "S available",
+    "off": 0,
+    "size": "Discount ended",
     "categories": [
       "outings"
     ],
     "why": "Cherry checks and a lace-trimmed sweetheart neckline offer a playful change from her longer dresses.",
     "detail": "100% cotton, unlined, with puff cap sleeves and a slim cut.",
     "url": "https://summeraway.in/products/palma-dress-cherry-check?variant=45508112220338",
-    "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "status": "ended",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "ind-trueb-65462784",
@@ -2817,7 +4487,7 @@ const products = [
     "price": 3039.0,
     "mrp": 3799.0,
     "off": 20,
-    "size": "S available",
+    "size": "No stock in the selected size",
     "categories": [
       "outings",
       "office"
@@ -2825,8 +4495,8 @@ const products = [
     "why": "The lapels bring the tailored feel of her office outfits into a sleeveless dress.",
     "detail": "Wool blend, straight cut, side slits and two pockets. Unlined.",
     "url": "https://www.truebrowns.com/products/truebrowns-black-grey-check-winter-blazer-dress?variant=47262321803520",
-    "status": "available",
-    "checked": "2026-11-29",
+    "status": "out",
+    "checked": "2026-12-07",
     "priceChecked": "2026-11-29"
   },
   {
@@ -2846,8 +4516,8 @@ const products = [
     "detail": "88% nylon and 12% spandex. The back opens over a sports bra.",
     "url": "https://cavaathleisure.com/products/cobalt-overlap-tee?variant=51762145591612",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "sport-8662758326531",
@@ -2866,28 +4536,28 @@ const products = [
     "detail": "Full coverage with mesh detailing. Kica lists this style as high impact.",
     "url": "https://kicaactive.com/products/high-impact-full-coverage-mesh-sports-bra?variant=46384312877315",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "sport-7116901154910",
     "brand": "Silvertraq",
     "seller": "Silvertraq",
     "name": "Indigo Shibori Action sports bra",
-    "price": 1499.0,
+    "price": 1399.0,
     "mrp": 2799.0,
-    "off": 46,
+    "off": 50,
     "size": "S available",
     "categories": [
       "gym",
       "court"
     ],
-    "why": "A coordinated option with the ₹999 Indigo Shibori leggings. The set comes to ₹2,498.",
+    "why": "The indigo print pairs with the matching Shibori leggings or plain navy shorts.",
     "detail": "88% polyester and 12% spandex. Full coverage, adjustable rear clasp and inserted padding. Use the bra size chart.",
     "url": "https://www.silvertraq.com/products/high-impact-action-bra-with-clasp-indigo-shibori?variant=40910074576990",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "work-9857875116322",
@@ -2905,17 +4575,17 @@ const products = [
     "detail": "Cotton-polyester blend, short sleeves and a regular fit. The V-neck leaves space for a small pendant.",
     "url": "https://levi.in/products/womens-embroidered-white-v-neck-top-0044s0000?variant=50350501265698",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "work-6569927409816",
     "brand": "FableStreet",
     "seller": "FableStreet",
     "name": "Dusty pink mandarin-collar cotton top",
-    "price": 1137.0,
+    "price": 1420.0,
     "mrp": 1895.0,
-    "off": 40,
+    "off": 25,
     "size": "S available",
     "categories": [
       "office"
@@ -2924,17 +4594,17 @@ const products = [
     "detail": "Yarn-dyed cotton with three-quarter sleeves, a mandarin collar and side slits for ease around the hem.",
     "url": "https://www.fablestreet.com/products/khadi-mandarin-collar-button-detail-top-dusty-pink?variant=39373834223768",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "work-7085967474759",
     "brand": "Rareism",
     "seller": "The House of Rare",
     "name": "Radar striped cowl-neck top",
-    "price": 1034.0,
+    "price": 1494.0,
     "mrp": 2299.0,
-    "off": 55,
+    "off": 35,
     "size": "S available",
     "categories": [
       "office"
@@ -2943,8 +4613,8 @@ const products = [
     "detail": "Cotton, regular fit and sleeveless. The retailer calls the colour light blue and its product photo shows prominent pink stripes.",
     "url": "https://thehouseofrare.com/products/radar-womens-top-light-blue?variant=41024646676551",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "work-9433342705893",
@@ -2962,8 +4632,8 @@ const products = [
     "detail": "Pure linen with a regular-to-boxy cut, a collar and full sleeves. The brand lists a 26-inch shirt length in S.",
     "url": "https://uptownie.com/products/pure-linen-striped-shirt-1?variant=48311388274917",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "court-rally-point-t-shirt",
@@ -2982,8 +4652,8 @@ const products = [
     "detail": "A unisex, quick-drying polyester badminton tee. The S chart gives a 49 cm flat chest width and 65 cm length.",
     "url": "https://in.hndrd.co/products/rally-point-t-shirt?variant=51293428875557",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "court-flick-shorts",
@@ -2993,7 +4663,7 @@ const products = [
     "price": 799.0,
     "mrp": 999.0,
     "off": 20,
-    "size": "S available",
+    "size": "No stock in the selected size",
     "categories": [
       "court",
       "gym"
@@ -3001,8 +4671,8 @@ const products = [
     "why": "An understated above-the-knee pair that goes with either the pink or the turquoise court tee.",
     "detail": "100% polyester. The S chart lists a 17 cm inseam and a 27 cm leg opening. Compare these with a pair she likes for court play.",
     "url": "https://in.lining.studio/products/flick-shorts?variant=69043572899940",
-    "status": "available",
-    "checked": "2026-11-29",
+    "status": "out",
+    "checked": "2026-12-07",
     "priceChecked": "2026-11-29"
   },
   {
@@ -3010,10 +4680,10 @@ const products = [
     "brand": "VERO MODA",
     "seller": "VERO MODA",
     "name": "Ecru square-neck floral midaxi",
-    "price": 2749.0,
+    "price": 3299.0,
     "mrp": 5499.0,
-    "off": 50,
-    "size": "S and M available",
+    "off": 40,
+    "size": "S available",
     "categories": [
       "outings"
     ],
@@ -3021,36 +4691,36 @@ const products = [
     "detail": "Fitted waist, square neckline and elbow-length puff sleeves.",
     "url": "https://www.veromoda.in/products/902653101?variant=51655572095254",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "hm-1354451003",
     "brand": "H&M",
     "seller": "H&M",
     "name": "Pink cotton T-shirt dress",
-    "price": 699,
+    "price": 999,
     "mrp": 999,
-    "off": 30,
-    "size": "S available",
+    "off": 0,
+    "size": "Discount ended",
     "categories": [
       "outings"
     ],
-    "why": "The easiest ₹699 weekend dress here. Pair it with white trainers in the same way as a relaxed tee.",
+    "why": "Pair this T-shirt dress with white trainers for a weekend outing.",
     "detail": "A cotton T-shirt silhouette with short sleeves. H&M’s listing showed S in pink.",
     "url": "https://www2.hm.com/en_in/productpage.1354451003.html",
-    "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "status": "ended",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "work-8378665730218",
     "brand": "U.S. Polo Assn.",
     "seller": "U.S. Polo Assn.",
     "name": "Olive floral-embroidered blouson polo",
-    "price": 1407.0,
+    "price": 1343.0,
     "mrp": 2099.0,
-    "off": 33,
+    "off": 36,
     "size": "S available",
     "categories": [
       "office"
@@ -3059,17 +4729,17 @@ const products = [
     "detail": "A boxy knitted polo with ribbed cuffs, a short placket and a vented hem. The cut gives more ease through the middle.",
     "url": "https://uspoloassn.in/products/womenswear-floral-embroidery-blouson-polo-shirt-812ycispinv?variant=48031253168298",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "sport-8748829901056",
     "brand": "Blissclub",
     "seller": "Blissclub",
     "name": "Seaweed-green AM:PM Air wide trousers",
-    "price": 599.0,
+    "price": 1399.0,
     "mrp": 2199.0,
-    "off": 73,
+    "off": 36,
     "size": "S-elene available",
     "categories": [
       "office"
@@ -3078,8 +4748,8 @@ const products = [
     "detail": "92% cotton, two pockets and ankle slits. Compare the inseam against a pair she wears comfortably.",
     "url": "https://blissclub.com/products/am-pm-cotton-wide-legged-pants-lite?variant=46067232145664",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "only-9389664075990",
@@ -3089,7 +4759,7 @@ const products = [
     "price": 2000.0,
     "mrp": 4999.0,
     "off": 60,
-    "size": "S and M available",
+    "size": "S available",
     "categories": [
       "outings"
     ],
@@ -3097,8 +4767,8 @@ const products = [
     "detail": "Long sleeves and a fitted ribbed bodice over a fuller skirt.",
     "url": "https://www.only.in/products/902556601-black-boat-neck-long-dress?variant=48387461251286",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "zara-01165795",
@@ -3108,7 +4778,7 @@ const products = [
     "price": 2550,
     "mrp": 2550,
     "off": 0,
-    "size": "Size stock varies",
+    "size": "Discount ended",
     "categories": [
       "outings",
       "office"
@@ -3117,8 +4787,8 @@ const products = [
     "detail": "Sleeveless midi with a round neckline. Open the close-ups to see the texture. Listed with EU S selected on Zara’s India sale page.",
     "url": "https://www.zara.com/in/en/textured-sleeveless-dress-p01165795.html",
     "status": "ended",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "chem-15860043514016",
@@ -3128,7 +4798,7 @@ const products = [
     "price": 1750.0,
     "mrp": 2499.0,
     "off": 30,
-    "size": "S and M available",
+    "size": "S available",
     "categories": [
       "outings",
       "office"
@@ -3137,8 +4807,8 @@ const products = [
     "detail": "100% cotton with yarn-dyed stripes. Concealed front buttons, embroidered detailing and a buttoned side panel.",
     "url": "https://chemistryindia.com/products/side-button-detail-cotton-stripe-shirt-dress?variant=58817467187360",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "forever-8002554134611",
@@ -3148,7 +4818,7 @@ const products = [
     "price": 3895.0,
     "mrp": 9800.0,
     "off": 60,
-    "size": "S/8 and M/10 available",
+    "size": "S/8 available",
     "categories": [
       "outings"
     ],
@@ -3156,8 +4826,8 @@ const products = [
     "detail": "Lined linen-blend fabric with a halter neckline, straight skirt and concealed side zip. Forever New charts S/8 for a 27″ waist and 37″ hips, and M/10 for 29″ and 39″.",
     "url": "https://www.forevernew.co.in/products/nova-arrow-neck-maxi-dress-red-dryden?variant=45724492562515",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "kazo-8063566479603",
@@ -3167,7 +4837,7 @@ const products = [
     "price": 1077.0,
     "mrp": 3590.0,
     "off": 70,
-    "size": "S and M available",
+    "size": "S available",
     "categories": [
       "outings"
     ],
@@ -3175,8 +4845,8 @@ const products = [
     "detail": "White polyester shirtdress with lace panels and a frilled hem. Check the lace placement for coverage.",
     "url": "https://kazo.com/products/125302?variant=43857166041331",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "ind-bunaai-56560750",
@@ -3194,8 +4864,8 @@ const products = [
     "detail": "Long cotton dress with a round neck, open back and side pockets.",
     "url": "https://www.bunaai.com/products/snow-white-embroidered-dress?variant=51919913648494",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "ind-chikan-97949163",
@@ -3214,17 +4884,17 @@ const products = [
     "detail": "Chambray with a round neck, long sleeves and a 42-inch listed length. Gentle hand wash.",
     "url": "https://www.houseofchikankari.in/products/hoc-denim-chikankari-solid-a-line-womens-long-dress-dark-blue-hcwdrs0012821?variant=47113268101355",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "ind-label-35943559",
     "brand": "The Label Life",
     "seller": "The Label Life",
     "name": "White pinstripe twist-waist dress",
-    "price": 1499.0,
+    "price": 2872.0,
     "mrp": 3590.0,
-    "off": 58,
+    "off": 20,
     "size": "S available",
     "categories": [
       "outings",
@@ -3234,17 +4904,17 @@ const products = [
     "detail": "80% polyester, 16% viscose and 4% spandex, with pockets. Listed length 45 inches.",
     "url": "https://thelabellife.com/products/white-pinstripe-twist-detail-dress?variant=43063907745927",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "ind-libas-93314710",
     "brand": "Libas",
     "seller": "Libas",
     "name": "Off-white printed cotton midi",
-    "price": 1219.0,
+    "price": 1069.0,
     "mrp": 2899.0,
-    "off": 58,
+    "off": 63,
     "size": "S available",
     "categories": [
       "outings"
@@ -3253,27 +4923,27 @@ const products = [
     "detail": "Printed cotton with three-quarter sleeves and a pleated A-line midi skirt.",
     "url": "https://www.libas.in/products/off-white-printed-cotton-pleated-a-line-one-piece-dress-29908h?variant=46366440161430",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "ind-summer-38397618",
     "brand": "Summer Away",
     "seller": "Summer Away",
     "name": "May midnight floral linen mini",
-    "price": 3795.0,
+    "price": 7590.0,
     "mrp": 7590.0,
-    "off": 50,
-    "size": "S available",
+    "off": 0,
+    "size": "Discount ended",
     "categories": [
       "outings"
     ],
     "why": "The midnight floral and shaped bodice work for daytime celebrations with simple sandals.",
     "detail": "100% linen with a cotton lining, shirred back and adjustable ties.",
     "url": "https://summeraway.in/products/may-dress-midnight?variant=45085432381618",
-    "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "status": "ended",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "sport-8977097359676",
@@ -3291,8 +4961,8 @@ const products = [
     "detail": "Close-fitting seamless leggings with a cinched detail. Use both waist and hip when picking the size.",
     "url": "https://cavaathleisure.com/products/slate-blue-seamless-cinched-leggings?variant=48085002191164",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "sport-9594725204227",
@@ -3311,8 +4981,8 @@ const products = [
     "detail": "Stretch fabric with mesh ventilation panels and a quick-drying finish.",
     "url": "https://kicaactive.com/products/quick-dry-performance-tee-with-breathable-mesh-for-gym-kic028-black?variant=49446926319875",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "sport-6907606663262",
@@ -3330,17 +5000,17 @@ const products = [
     "detail": "Nylon ripstop with a half zip, kangaroo pockets, elasticated cuffs and hem.",
     "url": "https://www.silvertraq.com/products/traqlite-half-zip-performance-jacket-marsala?variant=40360586969182",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "work-9980879733026",
     "brand": "Levi’s",
     "seller": "Levi’s",
     "name": "Cream relaxed poplin shirt",
-    "price": 1127.0,
+    "price": 1055.0,
     "mrp": 2399.0,
-    "off": 53,
+    "off": 56,
     "size": "S available",
     "categories": [
       "office"
@@ -3349,17 +5019,17 @@ const products = [
     "detail": "Cotton poplin with long sleeves and a spread collar. The relaxed body also works untucked.",
     "url": "https://levi.in/products/womens-solid-cream-relaxed-fit-shirt-005x80010?variant=50729312190754",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "work-6924421824664",
     "brand": "FableStreet",
     "seller": "FableStreet",
     "name": "Olive cotton pleat-front top",
-    "price": 1137.0,
+    "price": 1325.0,
     "mrp": 1895.0,
-    "off": 40,
+    "off": 30,
     "size": "S available",
     "categories": [
       "office"
@@ -3368,17 +5038,17 @@ const products = [
     "detail": "Cotton, three-quarter sleeves and a shirt collar. The brand describes the fabric as opaque and the cut as easy through bust and waist.",
     "url": "https://www.fablestreet.com/products/cotton-front-pleat-detail-top-olive?variant=40593479434392",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "work-7172965728327",
     "brand": "Rareism",
     "seller": "The House of Rare",
     "name": "Preyay pale green ruffle-neck shirt",
-    "price": 1259.0,
+    "price": 2099.0,
     "mrp": 2799.0,
-    "off": 55,
+    "off": 25,
     "size": "S available",
     "categories": [
       "office"
@@ -3387,8 +5057,8 @@ const products = [
     "detail": "100% cotton with full bishop sleeves and a regular fit. The high neckline works with simple stud earrings.",
     "url": "https://thehouseofrare.com/products/preyay-womens-shirt-green?variant=41409631027271",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "work-9415728496869",
@@ -3406,18 +5076,18 @@ const products = [
     "detail": "Pure cotton with a button front and half sleeves. The title calls it fitted and the specification calls it boxy, so check the bust measurement.",
     "url": "https://uptownie.com/products/pure-cotton-half-sleeve-fitted-shirt?variant=48233999171813",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "vero-10642755191062",
     "brand": "VERO MODA",
     "seller": "VERO MODA",
     "name": "Burgundy belted shirt midi",
-    "price": 2249.0,
+    "price": 3149.0,
     "mrp": 4499.0,
-    "off": 50,
-    "size": "S and M available",
+    "off": 30,
+    "size": "S available",
     "categories": [
       "outings",
       "office"
@@ -3426,36 +5096,36 @@ const products = [
     "detail": "Collared neck, half placket and rolled short sleeves. A narrow contrasting belt defines the waist.",
     "url": "https://www.veromoda.in/products/902640001?variant=51602733334806",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "hm-1364264001",
     "brand": "H&M",
     "seller": "H&M",
     "name": "Dark-brown metal-detail draped dress",
-    "price": 819,
+    "price": 1499,
     "mrp": 1499,
-    "off": 45,
-    "size": "S sold out",
+    "off": 0,
+    "size": "Discount ended",
     "categories": [
       "outings"
     ],
-    "why": "A particularly strong evening buy at ₹749. A small metal accent draws the folds together at the waist.",
+    "why": "A small metal accent draws the folds together at the waist for an evening look.",
     "detail": "Sleeveless mock neck, gathered side and a slit. Look at the slit height if she’ll be sitting or walking a lot.",
     "url": "https://www2.hm.com/en_in/productpage.1364264001.html",
-    "status": "out",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "status": "ended",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "work-8183799349418",
     "brand": "U.S. Polo Assn.",
     "seller": "U.S. Polo Assn.",
     "name": "Navy contrast-stitched cotton shirt",
-    "price": 1612.0,
+    "price": 1663.0,
     "mrp": 2599.0,
-    "off": 38,
+    "off": 36,
     "size": "S available",
     "categories": [
       "office"
@@ -3464,17 +5134,17 @@ const products = [
     "detail": "Cotton sateen weave, regular fit and a curved hem. Long sleeves finish with buttoned barrel cuffs.",
     "url": "https://uspoloassn.in/products/contrast-saddle-stitch-cotton-shirt-6t2tkanpzf7?variant=47185581277354",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "sport-10325102166272",
     "brand": "Blissclub",
     "seller": "Blissclub",
     "name": "Madder-brown Ultimate flare pants",
-    "price": 599.0,
+    "price": 1499.0,
     "mrp": 2299.0,
-    "off": 74,
+    "off": 35,
     "size": "S-elene available",
     "categories": [
       "gym"
@@ -3483,8 +5153,8 @@ const products = [
     "detail": "Soft flared leg and a foldable waist, so she can adjust the rise.",
     "url": "https://blissclub.com/products/theultimate-flare-pants?variant=51050195878144",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "only-9200790077654",
@@ -3494,7 +5164,7 @@ const products = [
     "price": 1520.0,
     "mrp": 3799.0,
     "off": 60,
-    "size": "S and M available",
+    "size": "S available",
     "categories": [
       "outings"
     ],
@@ -3502,8 +5172,8 @@ const products = [
     "detail": "Unlined satin with double straps, bust darts, a diagonal hip seam and a gentle flare.",
     "url": "https://www.only.in/products/902163901-printed-strappy-satin-dress?variant=47635489685718",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "zara-04764204",
@@ -3513,7 +5183,7 @@ const products = [
     "price": 3950,
     "mrp": 3950,
     "off": 0,
-    "size": "Size stock varies",
+    "size": "Discount ended",
     "categories": [
       "outings"
     ],
@@ -3521,8 +5191,8 @@ const products = [
     "detail": "Short halter-neck silhouette with tiers of ruffles. Listed with EU S selected on Zara’s India sale page.",
     "url": "https://www.zara.com/in/en/ruffled-halter-mini-dress-p04764204.html",
     "status": "ended",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "chem-15810085716128",
@@ -3532,7 +5202,7 @@ const products = [
     "price": 1700.0,
     "mrp": 2499.0,
     "off": 32,
-    "size": "S and M available",
+    "size": "S available",
     "categories": [
       "outings",
       "office"
@@ -3541,8 +5211,8 @@ const products = [
     "detail": "Straight-cut viscose-blend shirt dress with a popover front and visible stitch detailing.",
     "url": "https://chemistryindia.com/products/popover-viscose-blend-chanderi-midi-dress?variant=58566095667360",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "forever-8002553806931",
@@ -3561,8 +5231,8 @@ const products = [
     "detail": "Light woven fabric, blouson sleeves, princess seams and a pleated A-line skirt. Forever New charts S/8 for a 27″ waist and 37″ hips, and M/10 for 29″ and 39″.",
     "url": "https://www.forevernew.co.in/products/freya-printed-shirt-midi-dress-blue-arna-floral?variant=45724490268755",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "kazo-8063565889779",
@@ -3572,16 +5242,16 @@ const products = [
     "price": 987.0,
     "mrp": 3290.0,
     "off": 70,
-    "size": "S and M available",
+    "size": "S available",
     "categories": [
       "outings"
     ],
-    "why": "Deep green and a softly folded front make this a dinner option under ₹1,000.",
+    "why": "Deep green and a softly folded front make this a dinner option.",
     "detail": "Long-sleeved polyester mini with wrap-effect draping through the front.",
     "url": "https://kazo.com/products/125287?variant=44175565422835",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "ind-bunaai-38681454",
@@ -3599,17 +5269,17 @@ const products = [
     "detail": "Calf-length cotton dress with threadwork at the notched neckline, a flared hem and pockets.",
     "url": "https://www.bunaai.com/products/beige-cotton-dress-with-neck-detail?variant=51873312670062",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "ind-label-47597447",
     "brand": "The Label Life",
     "seller": "The Label Life",
     "name": "Black overlap pleated dress",
-    "price": 1499.0,
+    "price": 2167.5,
     "mrp": 2890.0,
-    "off": 48,
+    "off": 25,
     "size": "S available",
     "categories": [
       "outings",
@@ -3619,17 +5289,17 @@ const products = [
     "detail": "Polyester crêpe with an A-line skirt, concealed side zip and pockets. Listed length 40 inches.",
     "url": "https://thelabellife.com/products/black-overlap-pleated-dress?variant=43498531356807",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "ind-libas-26837654",
     "brand": "Libas",
     "seller": "Libas",
     "name": "Mauve cotton shirt midi",
-    "price": 699.0,
+    "price": 549.0,
     "mrp": 1899.0,
-    "off": 63,
+    "off": 71,
     "size": "S available",
     "categories": [
       "outings",
@@ -3639,8 +5309,8 @@ const products = [
     "detail": "Short-sleeved cotton shirt dress with a flared hem.",
     "url": "https://www.libas.in/products/mauve-shirt-style-cotton-a-line-one-piece-dress-98470?variant=46310948241558",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "ind-summer-91647410",
@@ -3658,8 +5328,8 @@ const products = [
     "detail": "100% cotton denim with a slim cut. Measure the bust for the strapless fit. Marked final sale.",
     "url": "https://summeraway.in/products/paros-dress?variant=44760914722994",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "sport-9397700133180",
@@ -3677,8 +5347,8 @@ const products = [
     "detail": "High-rise, close-fitting cut. Check her preferred rise and hip measurement against the size guide.",
     "url": "https://cavaathleisure.com/products/black-sky-rise-leggings?variant=51575276241212",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "sport-9559226745091",
@@ -3697,17 +5367,17 @@ const products = [
     "detail": "100% cotton with contrast stitching, a round neckline and a regular fit.",
     "url": "https://kicaactive.com/products/100-cotton-sporty-t-shirt-with-contrast-detail-kic040-purple?variant=49310738317571",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "sport-7264853885022",
     "brand": "Silvertraq",
     "seller": "Silvertraq",
     "name": "Zen Flora high-waist 7/8 leggings",
-    "price": 1499.0,
+    "price": 1599.0,
     "mrp": 2799.0,
-    "off": 46,
+    "off": 43,
     "size": "S available",
     "categories": [
       "gym"
@@ -3716,17 +5386,17 @@ const products = [
     "detail": "88% polyester and 12% spandex. Cropped 7/8 leg and a zipped back-waist pocket.",
     "url": "https://www.silvertraq.com/products/ath-perform-high-waist-7-8-leggings-zen-flora?variant=41293330972766",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "work-9980880322850",
     "brand": "Levi’s",
     "seller": "Levi’s",
     "name": "Pale pink striped poplin shirt",
-    "price": 1315.0,
+    "price": 1231.0,
     "mrp": 2799.0,
-    "off": 53,
+    "off": 56,
     "size": "S available",
     "categories": [
       "office"
@@ -3735,17 +5405,17 @@ const products = [
     "detail": "Cotton poplin, full-length sleeves and a spread collar. The relaxed cut leaves ease around the waist.",
     "url": "https://levi.in/products/womens-striped-light-pink-relaxed-fit-shirt-006x70002?variant=50729315303714",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "work-7719565525144",
     "brand": "FableStreet",
     "seller": "FableStreet",
     "name": "Navy cowl-neck top",
-    "price": 1137.0,
+    "price": 1420.0,
     "mrp": 1895.0,
-    "off": 40,
+    "off": 25,
     "size": "S available",
     "categories": [
       "office"
@@ -3754,8 +5424,8 @@ const products = [
     "detail": "Relaxed fit with dropped shoulders and short sleeves. The brand describes the fabric as opaque.",
     "url": "https://www.fablestreet.com/products/cowl-neck-drop-shoulder-top-navy-blue-fstp1111navy?variant=42805681979544",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "work-7221833891911",
@@ -3765,15 +5435,15 @@ const products = [
     "price": 1259.0,
     "mrp": 2799.0,
     "off": 55,
-    "size": "S available",
+    "size": "No stock in the selected size",
     "categories": [
       "office"
     ],
     "why": "A pale pink option with more volume through the sleeves. Tuck the front into light jeans for a casual Friday.",
     "detail": "100% cotton, mandarin collar and a boxy shape. The loose cut helps the body of the shirt fall clear of the waistband.",
     "url": "https://thehouseofrare.com/products/buvo-womens-shirt-pastel-pink?variant=41701635194951",
-    "status": "available",
-    "checked": "2026-11-29",
+    "status": "out",
+    "checked": "2026-12-07",
     "priceChecked": "2026-11-29"
   },
   {
@@ -3792,8 +5462,8 @@ const products = [
     "detail": "Cotton, round neck and a regular-to-boxy cut. The side slit opens up the lower hem.",
     "url": "https://uptownie.com/products/cotton-top-with-side-slit?variant=48003685646565",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "vero-10450320949526",
@@ -3803,7 +5473,7 @@ const products = [
     "price": 3499.0,
     "mrp": 6999.0,
     "off": 50,
-    "size": "S and M available",
+    "size": "S available",
     "categories": [
       "outings"
     ],
@@ -3811,36 +5481,36 @@ const products = [
     "detail": "Sleeveless with a ribbed upper section and broderie-style skirt. Check the waist detail in the product photos.",
     "url": "https://www.veromoda.in/products/902416102?variant=51133364306198",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "hm-1317086005",
     "brand": "H&M",
     "seller": "H&M",
     "name": "Pale-yellow floral frill dress",
-    "price": 749,
+    "price": 1499,
     "mrp": 1499,
-    "off": 50,
-    "size": "S and M available",
+    "off": 0,
+    "size": "Discount ended",
     "categories": [
       "outings"
     ],
     "why": "The pale floral and frill trim feel close to her embroidered sundress, with a shorter playful hem.",
     "detail": "Light-yellow floral colourway with frill detailing. The product page gives the garment measurements.",
     "url": "https://www2.hm.com/en_in/productpage.1317086005.html",
-    "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "status": "ended",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "work-8184438587562",
     "brand": "U.S. Polo Assn.",
     "seller": "U.S. Polo Assn.",
     "name": "Blush pink satin shirt",
-    "price": 1240.0,
+    "price": 1279.0,
     "mrp": 1999.0,
-    "off": 38,
+    "off": 36,
     "size": "S available",
     "categories": [
       "office"
@@ -3849,17 +5519,17 @@ const products = [
     "detail": "Satin weave with a concealed button front and curved hem. A regular fit and long cuffed sleeves.",
     "url": "https://uspoloassn.in/products/women-satin-regular-fit-shirt-vmcp3cgztgm?variant=47189567111338",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "sport-10325091746048",
     "brand": "Blissclub",
     "seller": "Blissclub",
     "name": "Black Last Tee in boyfriend fit",
-    "price": 599.0,
+    "price": 999.0,
     "mrp": 1199.0,
-    "off": 50,
+    "off": 17,
     "size": "S-elene available",
     "categories": [
       "gym",
@@ -3869,8 +5539,8 @@ const products = [
     "detail": "95% cotton and 5% spandex in pre-shrunk fabric. The boyfriend cut is intentionally roomy.",
     "url": "https://blissclub.com/products/the-last-tee-boyfriend?variant=51050094559488",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "only-9374928994518",
@@ -3880,7 +5550,7 @@ const products = [
     "price": 1720.0,
     "mrp": 4299.0,
     "off": 60,
-    "size": "S and M available",
+    "size": "S available",
     "categories": [
       "outings"
     ],
@@ -3888,8 +5558,8 @@ const products = [
     "detail": "Textured fabric and a figure-skimming midi cut. Check the bust and hip chart for this closer style.",
     "url": "https://www.only.in/products/902556301-floral-off-shoulder-midi-dress?variant=48332574458070",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "zara-07874444",
@@ -3899,7 +5569,7 @@ const products = [
     "price": 3950,
     "mrp": 3950,
     "off": 0,
-    "size": "Size stock varies",
+    "size": "Discount ended",
     "categories": [
       "outings"
     ],
@@ -3907,8 +5577,8 @@ const products = [
     "detail": "Vertical seams through the front give this mini its shape. Listed with EU S selected on Zara’s India sale page.",
     "url": "https://www.zara.com/in/en/voluminous-seamed-mini-dress-p07874444.html",
     "status": "ended",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "chem-15687186940064",
@@ -3918,7 +5588,7 @@ const products = [
     "price": 1259.0,
     "mrp": 2099.0,
     "off": 40,
-    "size": "S and M available",
+    "size": "S available",
     "categories": [
       "outings"
     ],
@@ -3926,8 +5596,8 @@ const products = [
     "detail": "Softly flared through the hem, cut from bubble-textured polyester.",
     "url": "https://chemistryindia.com/products/bubble-textured-swing-dress?variant=57006444642464",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "forever-8002553217107",
@@ -3945,8 +5615,8 @@ const products = [
     "detail": "Lined fabric with a wrap-effect front, gathered waist and high front slit. It fastens with a side zip. Forever New charts S/8 for a 27″ waist and 37″ hips, and M/10 for 29″ and 39″.",
     "url": "https://www.forevernew.co.in/products/cartia-wrap-maxi-dress-airlie-tile?variant=45724486139987",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "kazo-8051507724531",
@@ -3965,8 +5635,8 @@ const products = [
     "detail": "Printed poly satin with a collar and separate waist belt.",
     "url": "https://kazo.com/products/125246?variant=43832448975091",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "ind-bunaai-17146222",
@@ -3985,17 +5655,17 @@ const products = [
     "detail": "Cotton with a button front, cuffed sleeves, belt loops and pockets.",
     "url": "https://www.bunaai.com/products/black-cotton-shirt-dress?variant=51831218405742",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "ind-label-93547143",
     "brand": "The Label Life",
     "seller": "The Label Life",
     "name": "Navy twill belted shirt dress",
-    "price": 1499.0,
+    "price": 1878.5,
     "mrp": 2890.0,
-    "off": 48,
+    "off": 35,
     "size": "S available",
     "categories": [
       "outings",
@@ -4005,15 +5675,15 @@ const products = [
     "detail": "Shirt collar, D-ring waist belt and side pockets. Listed length 45 inches.",
     "url": "https://thelabellife.com/products/navy-twill-self-tie-shirt-dress?variant=43559441301639",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "ind-libas-98295446",
     "brand": "Libas",
     "seller": "Libas",
     "name": "Green square-neck cotton midi",
-    "price": 909.0,
+    "price": 889.0,
     "mrp": 3349.0,
     "off": 73,
     "size": "S available",
@@ -4024,8 +5694,8 @@ const products = [
     "detail": "Solid green cotton with a sleeveless bodice and a flared hem.",
     "url": "https://www.libas.in/products/green-solid-cotton-fit-and-flare-one-piece-dress-29580h?variant=46366471389334",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "ind-summer-40289970",
@@ -4043,8 +5713,8 @@ const products = [
     "detail": "100% organic cotton, unlined, with a strapless neckline and a high slit. Marked final sale.",
     "url": "https://summeraway.in/products/tianna-dress?variant=44666358792370",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "sport-9905007853884",
@@ -4063,8 +5733,8 @@ const products = [
     "detail": "Outer skirt is 89% polyester and 11% spandex. The denser inner shorts are 85% nylon and 15% spandex.",
     "url": "https://cavaathleisure.com/products/navy-pliee-pleated-skort?variant=50972795142460",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "sport-9594756956419",
@@ -4083,17 +5753,17 @@ const products = [
     "detail": "Regular-fit performance fabric with tape detailing. The cut leaves space for arm movement.",
     "url": "https://kicaactive.com/products/lightweight-breathable-performance-runlite-tee-kic058-blue?variant=49447296368899",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "sport-6799341748318",
     "brand": "Silvertraq",
     "seller": "Silvertraq",
     "name": "Black TraqDry boyfriend tee",
-    "price": 1399.0,
+    "price": 999.0,
     "mrp": 1999.0,
-    "off": 30,
+    "off": 50,
     "size": "S available",
     "categories": [
       "gym",
@@ -4103,17 +5773,17 @@ const products = [
     "detail": "Quick-dry 100% polyester with reflective details. Silvertraq advises sizing down for a closer fit.",
     "url": "https://www.silvertraq.com/products/boyfriend-traqdry-tee-black?variant=40015073247326",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "work-10122158670114",
     "brand": "Levi’s",
     "seller": "Levi’s",
     "name": "Washed denim shirt",
-    "price": 1315.0,
+    "price": 1231.0,
     "mrp": 2799.0,
-    "off": 53,
+    "off": 56,
     "size": "S available",
     "categories": [
       "office"
@@ -4122,17 +5792,17 @@ const products = [
     "detail": "Cotton denim, spread collar, full-length sleeves and a relaxed fit. The selected colour is labelled grey.",
     "url": "https://levi.in/products/womens-solid-relaxed-fit-denim-shirt-006x70000?variant=51656942846242",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "work-6628412326040",
     "brand": "FableStreet",
     "seller": "FableStreet",
     "name": "Lavender V-neck button-detail top",
-    "price": 1137.0,
+    "price": 1420.0,
     "mrp": 1895.0,
-    "off": 40,
+    "off": 25,
     "size": "S available",
     "categories": [
       "office"
@@ -4141,8 +5811,8 @@ const products = [
     "detail": "A polyester stretch fabric with short sleeves and a decorative button placket. The V-neck and rounded hem keep the shape simple.",
     "url": "https://www.fablestreet.com/products/v-neck-button-detail-top-lavender?variant=39585940766872",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "work-9433307709669",
@@ -4160,8 +5830,8 @@ const products = [
     "detail": "100% cotton, long sleeves and a regular-to-boxy fit. The published length in S is 26 inches.",
     "url": "https://uptownie.com/products/pure-cotton-striped-shirt-1?variant=48311306158309",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "vero-10449669914902",
@@ -4171,7 +5841,7 @@ const products = [
     "price": 2999.0,
     "mrp": 5999.0,
     "off": 50,
-    "size": "S and M available",
+    "size": "S available",
     "categories": [
       "outings"
     ],
@@ -4179,36 +5849,36 @@ const products = [
     "detail": "V-neck, softly puffed sleeves and a fluid midi skirt.",
     "url": "https://www.veromoda.in/products/902453402?variant=51129607848214",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "hm-1365480002",
     "brand": "H&M",
     "seller": "H&M",
     "name": "Black crinkled cowl-neck dress",
-    "price": 749,
+    "price": 1499,
     "mrp": 1499,
-    "off": 50,
-    "size": "S sold out",
+    "off": 0,
+    "size": "Discount ended",
     "categories": [
       "outings"
     ],
-    "why": "A ₹749 answer to the dark draped dress in the reference photos. Black sandals and a small bag are enough.",
+    "why": "A dark draped dress to wear with black sandals and a small bag.",
     "detail": "A cowl neck and textured surface let the fabric drape at the front.",
     "url": "https://www2.hm.com/en_in/productpage.1365480002.html",
-    "status": "out",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "status": "ended",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "work-8402399756458",
     "brand": "U.S. Polo Assn.",
     "seller": "U.S. Polo Assn.",
     "name": "Black relaxed open-collar polo",
-    "price": 1273.0,
+    "price": 1215.0,
     "mrp": 1899.0,
-    "off": 33,
+    "off": 36,
     "size": "S available",
     "categories": [
       "office"
@@ -4217,17 +5887,17 @@ const products = [
     "detail": "Relaxed piqué knit with a V opening, ribbed collar and straight hem. The open neckline has no button placket.",
     "url": "https://uspoloassn.in/products/womenswear-relaxed-fit-solid-polo-shirt-695h9nn6w0y?variant=48118137684138",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "sport-10325052195072",
     "brand": "Blissclub",
     "seller": "Blissclub",
     "name": "Black Power Up sports bra",
-    "price": 599.0,
+    "price": 2299.0,
     "mrp": 2999.0,
-    "off": 80,
+    "off": 23,
     "size": "S-elene available",
     "categories": [
       "gym",
@@ -4237,8 +5907,8 @@ const products = [
     "detail": "The main outer is 79% nylon and 21% spandex. Quick-dry stretch fabric. Use underbust and bust measurements for support.",
     "url": "https://blissclub.com/products/the-power-up-sports-bra?variant=51049852338432",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "only-9218675704022",
@@ -4256,8 +5926,8 @@ const products = [
     "detail": "Fully lined, with an elasticated ruched strapless bodice.",
     "url": "https://www.only.in/products/902302801-polka-dot-off-shoulder-dress?variant=47710661804246",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "zara-08741275",
@@ -4267,7 +5937,7 @@ const products = [
     "price": 4950,
     "mrp": 4950,
     "off": 0,
-    "size": "Size stock varies",
+    "size": "Discount ended",
     "categories": [
       "outings"
     ],
@@ -4275,8 +5945,8 @@ const products = [
     "detail": "Long sleeveless style with a round neck and frayed details at the waist and hem. Listed with EU S selected on Zara’s India sale page.",
     "url": "https://www.zara.com/in/en/textured-long-dress-p08741275.html",
     "status": "ended",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "chem-15317744320672",
@@ -4286,7 +5956,7 @@ const products = [
     "price": 1924.0,
     "mrp": 3499.0,
     "off": 45,
-    "size": "S and M available",
+    "size": "S available",
     "categories": [
       "outings",
       "office"
@@ -4295,8 +5965,8 @@ const products = [
     "detail": "Cotton-rich corduroy. The fitted upper body opens out below the waist.",
     "url": "https://chemistryindia.com/products/cordroy-a-line-dress-in-navy?variant=53264896229536",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "forever-8002551808083",
@@ -4315,15 +5985,15 @@ const products = [
     "detail": "A-line skirt with flutter sleeves and a concealed front placket. Forever New charts S/8 for a 27″ waist and 37″ hips, and M/10 for 29″ and 39″.",
     "url": "https://www.forevernew.co.in/products/dahlia-button-tie-midi-dress-arbella-floral?variant=45724477784147",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "kazo-8901207687411",
     "brand": "KAZO",
     "seller": "KAZO",
     "name": "Marlowe black knotted midi",
-    "price": 1347.0,
+    "price": 1346.0,
     "mrp": 4490.0,
     "off": 70,
     "size": "S available",
@@ -4334,8 +6004,8 @@ const products = [
     "detail": "Textured knit with a front knot, cutout and bodycon silhouette.",
     "url": "https://kazo.com/products/kz00769?variant=46167619436787",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "ind-bunaai-17310062",
@@ -4353,17 +6023,17 @@ const products = [
     "detail": "Cotton dobby, fitted waist and side pockets. Check the waist measurement for this cut.",
     "url": "https://www.bunaai.com/products/brown-one-shoulder-cotton-dress?variant=51831218962798",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "ind-label-36205703",
     "brand": "The Label Life",
     "seller": "The Label Life",
     "name": "Blush drawstring tiered maxi",
-    "price": 1499.0,
+    "price": 2792.0,
     "mrp": 3490.0,
-    "off": 57,
+    "off": 20,
     "size": "S available",
     "categories": [
       "outings"
@@ -4372,8 +6042,8 @@ const products = [
     "detail": "Polyester dobby chiffon with a round neck, shoulder gathers and a 52-inch listed length.",
     "url": "https://thelabellife.com/products/blush-dobby-tiered-maxi-dress?variant=43063909580935",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "ind-summer-40158898",
@@ -4391,8 +6061,8 @@ const products = [
     "detail": "Bias-cut linen with a full cotton lining and adjustable straps. The bias cut follows the hips. Marked final sale.",
     "url": "https://summeraway.in/products/elva-dress-ivory?variant=44666358137010",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "sport-10041196675388",
@@ -4410,8 +6080,8 @@ const products = [
     "detail": "220 GSM fabric in 75% nylon and 25% spandex. Fitted cut with long sleeves.",
     "url": "https://cavaathleisure.com/products/cobalt-silhouette-zip-top?variant=51733329117500",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "sport-9540202004739",
@@ -4429,8 +6099,8 @@ const products = [
     "detail": "3.5″ inseam and side pockets. The title lists stretch Tencel while the description lists cotton looper fabric. Confirm fibre content if that matters.",
     "url": "https://kicaactive.com/products/kica-cotton-breathable-shorts-with-pockets-adjustable-waist-kic413-mauve?variant=49259270504707",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "work-10010601849122",
@@ -4448,7 +6118,7 @@ const products = [
     "detail": "Linen blend with long sleeves and a relaxed shape. A spread collar gives it enough structure for work.",
     "url": "https://levi.in/products/womens-striped-relaxed-fit-linen-shirt-006tx0000?variant=51165218898210",
     "status": "out",
-    "checked": "2026-11-29",
+    "checked": "2026-12-07",
     "priceChecked": "2026-11-27"
   },
   {
@@ -4459,7 +6129,7 @@ const products = [
     "price": 2249.0,
     "mrp": 4499.0,
     "off": 50,
-    "size": "S and M available",
+    "size": "S available",
     "categories": [
       "outings"
     ],
@@ -4467,36 +6137,36 @@ const products = [
     "detail": "V-neck with a smocked waist that stretches and a flowing skirt below.",
     "url": "https://www.veromoda.in/products/902314101?variant=51024414966038",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "hm-1340170004",
     "brand": "H&M",
     "seller": "H&M",
     "name": "Chocolate twist-halter dress",
-    "price": 749,
+    "price": 1499,
     "mrp": 1499,
-    "off": 50,
-    "size": "S and M available",
+    "off": 0,
+    "size": "Discount ended",
     "categories": [
       "outings"
     ],
     "why": "Deep brown and a twisted halter look dressy with gold earrings, even at this price.",
     "detail": "Halter neckline with a twist detail. Check the neckline against the straps of the bra she plans to wear.",
     "url": "https://www2.hm.com/en_in/productpage.1340170004.html",
-    "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "status": "ended",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "sport-10324949795072",
     "brand": "Blissclub",
     "seller": "Blissclub",
     "name": "Navy AirMelt drawcord shorts",
-    "price": 599.0,
+    "price": 999.0,
     "mrp": 1099.0,
-    "off": 45,
+    "off": 9,
     "size": "S-elene available",
     "categories": [
       "gym",
@@ -4506,8 +6176,8 @@ const products = [
     "detail": "High-rise waist, adjustable drawcord and brushed stretch fabric with 12% spandex.",
     "url": "https://blissclub.com/products/the-airmelt™-shorts?variant=51048293892352",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "only-9374928928982",
@@ -4517,7 +6187,7 @@ const products = [
     "price": 1200.0,
     "mrp": 2999.0,
     "off": 60,
-    "size": "S and M available",
+    "size": "S available",
     "categories": [
       "outings"
     ],
@@ -4525,8 +6195,8 @@ const products = [
     "detail": "Scoop-neck ribbed bodice, statement buttons and a softly gathered tiered skirt.",
     "url": "https://www.only.in/products/902556201-white-cotton-mini-dress?variant=48332574261462",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "zara-04772226",
@@ -4536,7 +6206,7 @@ const products = [
     "price": 4350,
     "mrp": 4350,
     "off": 0,
-    "size": "Size stock varies",
+    "size": "Discount ended",
     "categories": [
       "outings"
     ],
@@ -4544,8 +6214,8 @@ const products = [
     "detail": "Long sleeves, round neckline and buttoned placket. Listed with EU S selected on Zara’s India sale page.",
     "url": "https://www.zara.com/in/en/voluminous-sleeve-mini-dress-p04772226.html",
     "status": "ended",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "chem-15215403761824",
@@ -4555,7 +6225,7 @@ const products = [
     "price": 1484.0,
     "mrp": 2699.0,
     "off": 45,
-    "size": "S and M available",
+    "size": "S available",
     "categories": [
       "outings"
     ],
@@ -4563,8 +6233,8 @@ const products = [
     "detail": "Sleeveless A-line cut in 100% polyester satin jacquard. Machine washable.",
     "url": "https://chemistryindia.com/products/paisley-satin-jacquard-incut-a-line-dress?variant=52987566653600",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "forever-8002549383251",
@@ -4582,8 +6252,8 @@ const products = [
     "detail": "Lined satin with a side slit and thin straps. Size 10 is 152 cm from shoulder to hem, so check length with shoes. Forever New charts S/8 for a 27″ waist and 37″ hips, and M/10 for 29″ and 39″.",
     "url": "https://www.forevernew.co.in/products/tyler-satin-cowl-slip-maxi-dress-riviera-swirl?variant=45724465299539",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "kazo-8508268970227",
@@ -4593,7 +6263,7 @@ const products = [
     "price": 1047.0,
     "mrp": 3490.0,
     "off": 70,
-    "size": "S and M available",
+    "size": "S available",
     "categories": [
       "outings",
       "office"
@@ -4602,8 +6272,8 @@ const products = [
     "detail": "Striped viscose shirt dress with waist ties and a tiered skirt.",
     "url": "https://kazo.com/products/shauna-midi-dress?variant=45224597291251",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "ind-bunaai-15237564",
@@ -4621,17 +6291,17 @@ const products = [
     "detail": "Cotton with adjustable shoulder ties.",
     "url": "https://www.bunaai.com/products/hot-red-tie-up-straps-designer-cotton-dress-for-women-online?variant=42702454882492",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "ind-label-19629447",
     "brand": "The Label Life",
     "seller": "The Label Life",
     "name": "Monochrome scalloped cotton mini",
-    "price": 1499.0,
+    "price": 2632.0,
     "mrp": 3290.0,
-    "off": 54,
+    "off": 20,
     "size": "S available",
     "categories": [
       "outings"
@@ -4640,8 +6310,8 @@ const products = [
     "detail": "Cotton with puff sleeves and a cutout. Listed length 34 inches. Hand wash.",
     "url": "https://thelabellife.com/products/monochrome-scallop-detail-dress?variant=42261620883591",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "ind-summer-41607602",
@@ -4659,8 +6329,8 @@ const products = [
     "detail": "100% organic cotton with cotton lining, elasticated sleeves and a mock-wrap detail. Marked final sale.",
     "url": "https://summeraway.in/products/torres-mini-dress?variant=43384188633266",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "sport-10183958626620",
@@ -4678,8 +6348,8 @@ const products = [
     "detail": "Cotton skort with a flared outer skirt. Compare the waistband and inside-short fit.",
     "url": "https://cavaathleisure.com/products/grey-cotton-twirl-skort?variant=52296107917628",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "sport-8896915276035",
@@ -4698,17 +6368,17 @@ const products = [
     "detail": "3″ inseam and ventilated panels. Kica specifies moisture-wicking Max Dry fabric.",
     "url": "https://kicaactive.com/products/quick-dry-shorts-for-running-black?variant=46384263758083",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "work-10122158375202",
     "brand": "Levi’s",
     "seller": "Levi’s",
     "name": "Blue floral short-sleeve shirt",
-    "price": 1299.0,
+    "price": 1221.0,
     "mrp": 2599.0,
-    "off": 50,
+    "off": 53,
     "size": "S available",
     "categories": [
       "office"
@@ -4717,8 +6387,8 @@ const products = [
     "detail": "Cotton with a regular fit and half sleeves. Wear the button front open over a camisole or closed.",
     "url": "https://levi.in/products/womens-floral-regular-fit-shirt-009ap0000?variant=51656940257570",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "vero-10405292998934",
@@ -4728,7 +6398,7 @@ const products = [
     "price": 2749.0,
     "mrp": 5499.0,
     "off": 50,
-    "size": "S and M available",
+    "size": "S available",
     "categories": [
       "outings"
     ],
@@ -4736,27 +6406,27 @@ const products = [
     "detail": "Viscose, sleeveless A-line cut, V-neck and a tie at the waist.",
     "url": "https://www.veromoda.in/products/902363501?variant=51021775405334",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "hm-1349284001",
     "brand": "H&M",
     "seller": "H&M",
     "name": "Cream draped T-shirt dress",
-    "price": 749,
+    "price": 1499,
     "mrp": 1499,
-    "off": 50,
-    "size": "S and M available",
+    "off": 0,
+    "size": "Discount ended",
     "categories": [
       "outings"
     ],
     "why": "A softer take on a plain tee dress. The cream works with her tan accessories.",
     "detail": "T-shirt upper with draping through the skirt. Pick this for a closer drape through the hip.",
     "url": "https://www2.hm.com/en_in/productpage.1349284001.html",
-    "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "status": "ended",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "sport-10305348796672",
@@ -4770,11 +6440,11 @@ const products = [
     "categories": [
       "gym"
     ],
-    "why": "At ₹599 these are an inexpensive way to try Blissclub’s main leggings line in a warm neutral.",
+    "why": "A warm neutral to pair with an ivory or lilac training top.",
     "detail": "CloudSoft fabric for a close, stretchy fit. The verified sale is for this brown colour in S-elene.",
     "url": "https://blissclub.com/products/the-ultimate-leggings-1?variant=50978970435840",
     "status": "out",
-    "checked": "2026-11-29",
+    "checked": "2026-12-07",
     "priceChecked": "2026-11-27"
   },
   {
@@ -4785,7 +6455,7 @@ const products = [
     "price": 1400.0,
     "mrp": 3499.0,
     "off": 60,
-    "size": "S and M available",
+    "size": "S available",
     "categories": [
       "outings",
       "office"
@@ -4794,8 +6464,8 @@ const products = [
     "detail": "Linen blend with a button front, relaxed silhouette and adjustable belt.",
     "url": "https://www.only.in/products/902296301-linen-blend-midi-shirt-dress?variant=47924776108246",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "zara-07825444",
@@ -4805,7 +6475,7 @@ const products = [
     "price": 3950,
     "mrp": 3950,
     "off": 0,
-    "size": "Size stock varies",
+    "size": "Discount ended",
     "categories": [
       "outings"
     ],
@@ -4813,8 +6483,8 @@ const products = [
     "detail": "Short sleeves, round neckline and visible shaping seams through the front. Listed with EU S selected on Zara’s India sale page.",
     "url": "https://www.zara.com/in/en/mini-dress-with-shoulder-pads-and-seams-p07825444.html",
     "status": "ended",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "chem-15177594798240",
@@ -4824,16 +6494,16 @@ const products = [
     "price": 995.0,
     "mrp": 2499.0,
     "off": 60,
-    "size": "S and M available",
+    "size": "S available",
     "categories": [
       "outings"
     ],
-    "why": "A ₹995 weekend pick with enough flare to walk around comfortably.",
+    "why": "The flared skirt leaves room for walking on a day out.",
     "detail": "100% cotton denim. Sleeveless A-line cut, machine washable.",
     "url": "https://chemistryindia.com/products/chemistry-striped-denim-a-line-dress?variant=52829480878240",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "forever-8002546794579",
@@ -4851,8 +6521,8 @@ const products = [
     "detail": "Light woven fabric with flutter sleeves, a V-front and small frills through the bodice. Forever New charts S/8 for a 27″ waist and 37″ hips, and M/10 for 29″ and 39″.",
     "url": "https://www.forevernew.co.in/products/maren-flutter-sleeve-midi-dress-choc-myra-floral?variant=45724449964115",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "kazo-7911852998899",
@@ -4866,12 +6536,12 @@ const products = [
     "categories": [
       "outings"
     ],
-    "why": "A dressier choice near ₹2,100. The deep blue keeps the sequins easy to style.",
+    "why": "Deep blue keeps the sequins easy to style for an evening out.",
     "detail": "Wrap-style maxi with flared sleeves and an overlapping petal-shaped hem.",
     "url": "https://kazo.com/products/124520?variant=43466430546163",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "ind-label-74949767",
@@ -4881,15 +6551,15 @@ const products = [
     "price": 2274.0,
     "mrp": 3790.0,
     "off": 40,
-    "size": "S available",
+    "size": "No stock in the selected size",
     "categories": [
       "outings"
     ],
     "why": "This deeper brown cowl-neck dress would sit naturally with her gold jewellery.",
     "detail": "Polyester satin with a low open back, waist tie and side slit. Listed length 48 inches.",
     "url": "https://thelabellife.com/products/cocoa-polka-satin-maxi-dress?variant=44549782175879",
-    "status": "available",
-    "checked": "2026-11-29",
+    "status": "out",
+    "checked": "2026-12-07",
     "priceChecked": "2026-11-29"
   },
   {
@@ -4908,8 +6578,8 @@ const products = [
     "detail": "100% viscose, unlined, with a slim cut and adjustable straps that cross at the front. Marked final sale.",
     "url": "https://summeraway.in/products/gia-dress-salsa?variant=43384183947442",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "sport-10296141381948",
@@ -4928,17 +6598,17 @@ const products = [
     "detail": "V-shaped waistband, built-in shorts with side pockets and a longer back hem.",
     "url": "https://cavaathleisure.com/products/cherry-hourglass-swirl-skorts?variant=53070647296316",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "work-10000931782946",
     "brand": "Levi’s",
     "seller": "Levi’s",
     "name": "Olive embroidered cotton shirt",
-    "price": 1599.0,
+    "price": 1503.0,
     "mrp": 3199.0,
-    "off": 50,
+    "off": 53,
     "size": "S available",
     "categories": [
       "office"
@@ -4947,8 +6617,8 @@ const products = [
     "detail": "Cotton, spread collar, half sleeves and a regular fit. The relatively short body suits high-waisted trousers.",
     "url": "https://levi.in/products/womens-embroidered-off-white-spread-collar-shirt-002vl0010?variant=50824094908706",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "vero-10405292966166",
@@ -4958,7 +6628,7 @@ const products = [
     "price": 2249.0,
     "mrp": 4499.0,
     "off": 50,
-    "size": "S and M available",
+    "size": "S available",
     "categories": [
       "outings"
     ],
@@ -4966,8 +6636,8 @@ const products = [
     "detail": "Cotton midi with a smocked bodice, one shoulder and ruffled details.",
     "url": "https://www.veromoda.in/products/10405292966166?variant=51021775208726",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "hm-1321303001",
@@ -4977,7 +6647,7 @@ const products = [
     "price": 749,
     "mrp": 1499,
     "off": 50,
-    "size": "S and M available",
+    "size": "S available",
     "categories": [
       "outings"
     ],
@@ -4985,8 +6655,8 @@ const products = [
     "detail": "One shoulder and gathered fabric across the body. Compare bust and hip in the chart.",
     "url": "https://www2.hm.com/en_in/productpage.1321303001.html",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "sport-9420900204800",
@@ -5005,8 +6675,8 @@ const products = [
     "detail": "Brushed fabric with 12% spandex, high-rise waist and adjustable drawcord.",
     "url": "https://blissclub.com/products/airmelt-skorts?variant=48624108470528",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "only-9071743664342",
@@ -5016,7 +6686,7 @@ const products = [
     "price": 1800.0,
     "mrp": 4499.0,
     "off": 60,
-    "size": "S and M available",
+    "size": "S available",
     "categories": [
       "outings"
     ],
@@ -5024,8 +6694,8 @@ const products = [
     "detail": "Fitted cotton denim, classic collar, short sleeves and button placket.",
     "url": "https://www.only.in/products/902115601-embroidered-denim-shirt-dress?variant=47170611347670",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "zara-08611762",
@@ -5035,7 +6705,7 @@ const products = [
     "price": 4350,
     "mrp": 4350,
     "off": 0,
-    "size": "Size stock varies",
+    "size": "Discount ended",
     "categories": [
       "outings"
     ],
@@ -5043,8 +6713,8 @@ const products = [
     "detail": "Sleeveless bodice with a broad neckline and long vertical front seams. Listed with EU S selected on Zara’s India sale page.",
     "url": "https://www.zara.com/in/en/boat-neck-midi-dress-p08611762.html",
     "status": "ended",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "chem-15177594765472",
@@ -5054,7 +6724,7 @@ const products = [
     "price": 1457.0,
     "mrp": 2699.0,
     "off": 46,
-    "size": "S and M available",
+    "size": "S available",
     "categories": [
       "outings"
     ],
@@ -5062,8 +6732,8 @@ const products = [
     "detail": "86% viscose and 14% polyamide. A bias cut follows the hip, so compare the hip measurement as well as the waist.",
     "url": "https://chemistryindia.com/products/chemistry-crushed-viscose-bias-cut-dress?variant=52829480681632",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "forever-8002546270291",
@@ -5073,7 +6743,7 @@ const products = [
     "price": 3680.0,
     "mrp": 9200.0,
     "off": 60,
-    "size": "S/8 and M/10 available",
+    "size": "S/8 available",
     "categories": [
       "outings"
     ],
@@ -5081,8 +6751,8 @@ const products = [
     "detail": "Elasticated Bardot neckline, long sleeves and draped panels around the bodice and waist. Close column cut. Forever New charts S/8 for a 27″ waist and 37″ hips, and M/10 for 29″ and 39″.",
     "url": "https://www.forevernew.co.in/products/belinda-bardot-draped-maxi-dress-black?variant=45724446326867",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "kazo-8508269494515",
@@ -5092,7 +6762,7 @@ const products = [
     "price": 1347.0,
     "mrp": 4490.0,
     "off": 70,
-    "size": "S and M available",
+    "size": "S available",
     "categories": [
       "outings"
     ],
@@ -5100,18 +6770,18 @@ const products = [
     "detail": "Printed jersey with pleats. The pink floral pattern runs the length of the skirt.",
     "url": "https://kazo.com/products/violet-pleated-maxi-dress?variant=45224600568051",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "vero-10405290475798",
     "brand": "VERO MODA",
     "seller": "VERO MODA",
     "name": "Grey floral button-front midi",
-    "price": 1224.0,
+    "price": 1574.0,
     "mrp": 3499.0,
-    "off": 65,
-    "size": "S and M available",
+    "off": 55,
+    "size": "S available",
     "categories": [
       "outings",
       "office"
@@ -5120,36 +6790,36 @@ const products = [
     "detail": "Button front and waist tie with a V-neck. The tie can be loosened while seated.",
     "url": "https://www.veromoda.in/products/902314601?variant=51021765247254",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "hm-1343313001",
     "brand": "H&M",
     "seller": "H&M",
     "name": "Mustard scarf-collar one-shoulder dress",
-    "price": 949,
+    "price": 1899,
     "mrp": 1899,
-    "off": 50,
-    "size": "S and M available",
+    "off": 0,
+    "size": "Discount ended",
     "categories": [
       "outings"
     ],
-    "why": "One of the more distinctive under-₹800 picks. The scarf collar adds interest without jewellery.",
+    "why": "The scarf collar adds detail without jewellery.",
     "detail": "Asymmetric sleeveless neckline with an attached scarf detail in mustard yellow.",
     "url": "https://www2.hm.com/en_in/productpage.1343313001.html",
-    "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "status": "ended",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "sport-9179624145152",
     "brand": "Blissclub",
     "seller": "Blissclub",
     "name": "Black cotton zip-neck pullover",
-    "price": 999.0,
+    "price": 2299.0,
     "mrp": 2399.0,
-    "off": 58,
+    "off": 4,
     "size": "S-elene available",
     "categories": [
       "gym",
@@ -5159,8 +6829,8 @@ const products = [
     "detail": "BlissTerry fabric, convertible collar and zip with deep pockets.",
     "url": "https://blissclub.com/products/blissterry™-half-zip?variant=47030206431488",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "only-9215680610518",
@@ -5170,7 +6840,7 @@ const products = [
     "price": 1520.0,
     "mrp": 3799.0,
     "off": 60,
-    "size": "S and M available",
+    "size": "S available",
     "categories": [
       "outings"
     ],
@@ -5178,8 +6848,8 @@ const products = [
     "detail": "Wide straps, contrast front buttons and a straight woven silhouette that gently skims the body.",
     "url": "https://www.only.in/products/902163501-square-neck-button-mini-dress?variant=47701664727254",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "chem-15033451282592",
@@ -5189,7 +6859,7 @@ const products = [
     "price": 2099.0,
     "mrp": 3499.0,
     "off": 40,
-    "size": "S and M available",
+    "size": "S available",
     "categories": [
       "outings",
       "office"
@@ -5198,8 +6868,8 @@ const products = [
     "detail": "67% cotton and 33% Tencel. The lightweight denim has a pointed waist seam.",
     "url": "https://chemistryindia.com/products/cotton-tencel-light-weight-denim-basque-dress-cj24-aw097wdbdr?variant=52294713606304",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "forever-8002541781075",
@@ -5218,8 +6888,8 @@ const products = [
     "detail": "Light woven poplin with cap sleeves and a button placket. The brand lists 131.5 cm length for size 10. Forever New charts S/8 for a 27″ waist and 37″ hips, and M/10 for 29″ and 39″.",
     "url": "https://www.forevernew.co.in/products/maria-poplin-shirt-midi-dress-navy?variant=45724419686483",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "kazo-8087178674419",
@@ -5237,8 +6907,8 @@ const products = [
     "detail": "The brand describes both chiffon fabric and tonal jacquard detail. The dress has a tie and flared skirt.",
     "url": "https://kazo.com/products/125449?variant=43898637058291",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "vero-10401753923862",
@@ -5256,8 +6926,8 @@ const products = [
     "detail": "Broderie anglaise detailing, long sleeves, waist belt and a softly flared hem.",
     "url": "https://www.veromoda.in/products/10401753923862?variant=51012574445846",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "hm-1328829002",
@@ -5267,7 +6937,7 @@ const products = [
     "price": 799,
     "mrp": 1399,
     "off": 43,
-    "size": "S and M available",
+    "size": "S available",
     "categories": [
       "outings"
     ],
@@ -5275,8 +6945,8 @@ const products = [
     "detail": "Long sleeves and jersey fabric. Check the short hem against a dress she likes.",
     "url": "https://www2.hm.com/en_in/productpage.1328829002.html",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "sport-8826523353344",
@@ -5294,8 +6964,8 @@ const products = [
     "detail": "CloudSoft stretch fabric with flat seams. Compare the thigh measurement and inseam for coverage.",
     "url": "https://blissclub.com/products/ultimate-cycling-shorts-lite?variant=45806980792576",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "only-9218675998934",
@@ -5305,7 +6975,7 @@ const products = [
     "price": 1400.0,
     "mrp": 3499.0,
     "off": 60,
-    "size": "S and M available",
+    "size": "S available",
     "categories": [
       "outings"
     ],
@@ -5313,8 +6983,8 @@ const products = [
     "detail": "Fully lined with pleats and an A-line skirt. ONLY describes the surface as a Schiffli print.",
     "url": "https://www.only.in/products/902308502-schiffli-embroidered-midi-dress?variant=47710663180502",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "chem-12687865151648",
@@ -5324,7 +6994,7 @@ const products = [
     "price": 1859.0,
     "mrp": 3099.0,
     "off": 40,
-    "size": "S and M available",
+    "size": "S available",
     "categories": [
       "outings",
       "office"
@@ -5333,8 +7003,8 @@ const products = [
     "detail": "100% modal. Collared tiered shirt-dress shape with a full skirt.",
     "url": "https://chemistryindia.com/products/overblown-cactus-printed-modal-tiered-shirt-dress-chm24-w032dsdr?variant=49039097135264",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "forever-8002540994643",
@@ -5344,15 +7014,15 @@ const products = [
     "price": 3640.0,
     "mrp": 9100.0,
     "off": 60,
-    "size": "S/8 available",
+    "size": "Product page unavailable",
     "categories": [
       "outings"
     ],
     "why": "A practical day dress with two pockets and an elastic waist for sitting or walking.",
     "detail": "Relaxed pull-on cut, short sleeves and a back tie. The brand lists a 130 cm front length for size 8. Forever New charts S/8 for a 27″ waist and 37″ hips, and M/10 for 29″ and 39″.",
     "url": "https://www.forevernew.co.in/products/callie-elastic-waist-midi-dress-darby-spot?variant=45724414378067",
-    "status": "available",
-    "checked": "2026-11-29",
+    "status": "removed",
+    "checked": "2026-12-07",
     "priceChecked": "2026-11-29"
   },
   {
@@ -5363,7 +7033,7 @@ const products = [
     "price": 1197.0,
     "mrp": 3990.0,
     "off": 70,
-    "size": "S and M available",
+    "size": "S available",
     "categories": [
       "outings"
     ],
@@ -5371,8 +7041,8 @@ const products = [
     "detail": "Sleeveless georgette midi with a pleated skirt.",
     "url": "https://kazo.com/products/nadia-pleated-midi-dress?variant=45386157850867",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "vero-10378711597334",
@@ -5391,36 +7061,36 @@ const products = [
     "detail": "V-neck and button front in lightweight fabric. The waist tie adjusts the shape.",
     "url": "https://www.veromoda.in/products/10378711597334?variant=50956024643862",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "hm-1310632001",
     "brand": "H&M",
     "seller": "H&M",
     "name": "Black draped jersey midi",
-    "price": 809,
+    "price": 1799,
     "mrp": 1799,
-    "off": 55,
-    "size": "S and M available",
+    "off": 0,
+    "size": "Discount ended",
     "categories": [
       "outings"
     ],
     "why": "A dinner dress with coverage through the arms and a small neckline cutout.",
     "detail": "Long sleeves, twisted V-neck, keyhole and ruching across the front, with a smoother skirt below.",
     "url": "https://www2.hm.com/en_in/productpage.1310632001.html",
-    "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "status": "ended",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "sport-8770636775680",
     "brand": "Blissclub",
     "seller": "Blissclub",
     "name": "Navy Groove-in cotton shorts",
-    "price": 599.0,
+    "price": 899.0,
     "mrp": 1399.0,
-    "off": 57,
+    "off": 36,
     "size": "S-elene available",
     "categories": [
       "gym"
@@ -5429,8 +7099,8 @@ const products = [
     "detail": "92% cotton with a wide waistband, curved hem and side pockets.",
     "url": "https://blissclub.com/products/groove-in-cotton-shorts?variant=48074985636096",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "only-9233088577750",
@@ -5440,7 +7110,7 @@ const products = [
     "price": 1400.0,
     "mrp": 3499.0,
     "off": 60,
-    "size": "S and M available",
+    "size": "S available",
     "categories": [
       "outings"
     ],
@@ -5448,8 +7118,8 @@ const products = [
     "detail": "Fitted bodice, flared skirt and concealed back zip.",
     "url": "https://www.only.in/products/902209901-structured-fit-flare-mini-dress?variant=47750791102678",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "chem-9170580635808",
@@ -5459,7 +7129,7 @@ const products = [
     "price": 1494.0,
     "mrp": 2299.0,
     "off": 35,
-    "size": "S and M available",
+    "size": "S available",
     "categories": [
       "outings"
     ],
@@ -5467,8 +7137,8 @@ const products = [
     "detail": "70% cotton and 30% Tencel. Round neck with cutaway shoulders.",
     "url": "https://chemistryindia.com/products/chemistry-incut-ice-wash-cotton-tencel-denim-a-line-dress-cj23-w014dadr?variant=44766809555104",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "forever-8002533392467",
@@ -5478,15 +7148,15 @@ const products = [
     "price": 3795.0,
     "mrp": 9600.0,
     "off": 60,
-    "size": "S/8 available",
+    "size": "No stock in the selected size",
     "categories": [
       "outings"
     ],
     "why": "The tonal floral lace gives a wine-coloured evening dress depth without sequins.",
     "detail": "Lightweight knit with long fitted sleeves, a gently flared hem and lining through the body. Forever New charts S/8 for a 27″ waist and 37″ hips, and M/10 for 29″ and 39″.",
     "url": "https://www.forevernew.co.in/products/alora-lace-midi-dress-burnt-maroon?variant=45724375547987",
-    "status": "available",
-    "checked": "2026-11-29",
+    "status": "out",
+    "checked": "2026-12-07",
     "priceChecked": "2026-11-29"
   },
   {
@@ -5494,10 +7164,10 @@ const products = [
     "brand": "KAZO",
     "seller": "KAZO",
     "name": "Abbey wine embroidered shirt dress",
-    "price": 1647.0,
+    "price": 1646.0,
     "mrp": 5490.0,
     "off": 70,
-    "size": "S and M available",
+    "size": "S available",
     "categories": [
       "outings",
       "office"
@@ -5506,18 +7176,18 @@ const products = [
     "detail": "85% viscose and 15% polyamide. Button front, collar and a tie belt.",
     "url": "https://kazo.com/products/kz01833?variant=48319602065651",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "vero-10373092278550",
     "brand": "VERO MODA",
     "seller": "VERO MODA",
     "name": "Blue printed cotton midi",
-    "price": 1224.0,
+    "price": 1574.0,
     "mrp": 3499.0,
-    "off": 65,
-    "size": "S and M available",
+    "off": 55,
+    "size": "S available",
     "categories": [
       "outings"
     ],
@@ -5525,27 +7195,27 @@ const products = [
     "detail": "Three-quarter puff sleeves, a V-neck and a tiered hem.",
     "url": "https://www.veromoda.in/products/901358503?variant=50940450013462",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "hm-1319070005",
     "brand": "H&M",
     "seller": "H&M",
     "name": "Black cape-detail mini",
-    "price": 819,
+    "price": 1499,
     "mrp": 1499,
-    "off": 45,
-    "size": "S and M available",
+    "off": 0,
+    "size": "Discount ended",
     "categories": [
       "outings"
     ],
     "why": "The cape detail adds movement to a short black evening dress. Try it with low heels.",
     "detail": "Mini length with a cape detail. Compare the shoulder width and hem measurement.",
     "url": "https://www2.hm.com/en_in/productpage.1319070005.html",
-    "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "status": "ended",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "only-9215683297494",
@@ -5555,7 +7225,7 @@ const products = [
     "price": 1400.0,
     "mrp": 3499.0,
     "off": 60,
-    "size": "S and M available",
+    "size": "S available",
     "categories": [
       "outings",
       "office"
@@ -5564,18 +7234,18 @@ const products = [
     "detail": "Textured woven fabric, short sleeves, detachable buckle belt and a side slit.",
     "url": "https://www.only.in/products/902296401-belted-midi-shirt-dress?variant=47701673115862",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "vero-10363877523734",
     "brand": "VERO MODA",
     "seller": "VERO MODA",
     "name": "Purple embroidered cotton shirt dress",
-    "price": 2799.0,
+    "price": 3499.0,
     "mrp": 6999.0,
-    "off": 60,
-    "size": "S and M available",
+    "off": 50,
+    "size": "S available",
     "categories": [
       "outings",
       "office"
@@ -5584,18 +7254,18 @@ const products = [
     "detail": "Cotton with long sleeves, a detachable tie belt and a gently flared hem.",
     "url": "https://www.veromoda.in/products/902321501?variant=50920425652502",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "hm-1321300001",
     "brand": "H&M",
     "seller": "H&M",
     "name": "Black flared ponte dress",
-    "price": 899,
+    "price": 1499,
     "mrp": 1499,
-    "off": 40,
-    "size": "S available",
+    "off": 0,
+    "size": "Discount ended",
     "categories": [
       "outings",
       "office"
@@ -5603,9 +7273,9 @@ const products = [
     "why": "The best simple black shape among the H&M budget picks for someone who likes a defined bodice and room in the skirt.",
     "detail": "Sleeveless ponte di Roma knit with front seams, a round neck and a flared hem.",
     "url": "https://www2.hm.com/en_in/productpage.1321300001.html",
-    "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "status": "ended",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "only-9215683100886",
@@ -5615,7 +7285,7 @@ const products = [
     "price": 1720.0,
     "mrp": 4299.0,
     "off": 60,
-    "size": "S and M available",
+    "size": "S available",
     "categories": [
       "outings"
     ],
@@ -5623,8 +7293,8 @@ const products = [
     "detail": "Glossy satin-finish fabric, fitted waist and straight skirt. Check waist and hip measurements.",
     "url": "https://www.only.in/products/902295101-one-shoulder-draped-mini-dress?variant=47701672624342",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "vero-10340449583382",
@@ -5634,7 +7304,7 @@ const products = [
     "price": 3999.0,
     "mrp": 7999.0,
     "off": 50,
-    "size": "S and M available",
+    "size": "S available",
     "categories": [
       "outings"
     ],
@@ -5642,37 +7312,37 @@ const products = [
     "detail": "Keyhole tie neckline, ruffled edges and smocking at the cuffs and waist.",
     "url": "https://www.veromoda.in/products/902295901?variant=50858673013014",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "hm-1350766002",
     "brand": "H&M",
     "seller": "H&M",
     "name": "White layered dual-fabric dress",
-    "price": 899,
+    "price": 1499,
     "mrp": 1499,
-    "off": 40,
-    "size": "S and M available",
+    "off": 0,
+    "size": "Discount ended",
     "categories": [
       "outings"
     ],
     "why": "A shorter alternative to the white sundress with a soft layered effect.",
     "detail": "White dual-fabric construction with visible layers. Use the close-up product photos to judge coverage.",
     "url": "https://www2.hm.com/en_in/productpage.1350766002.html",
-    "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "status": "ended",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "vero-10256393666838",
     "brand": "VERO MODA",
     "seller": "VERO MODA",
     "name": "EDIT tie-waist wrap mini",
-    "price": 2099.0,
+    "price": 2699.0,
     "mrp": 5999.0,
-    "off": 65,
-    "size": "S and M available",
+    "off": 55,
+    "size": "S available",
     "categories": [
       "outings"
     ],
@@ -5680,18 +7350,18 @@ const products = [
     "detail": "V-neck mini with an adjustable waist tie.",
     "url": "https://www.veromoda.in/products/902182601?variant=50629998248214",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "hm-1303316002",
     "brand": "H&M",
     "seller": "H&M",
     "name": "Light-blue scallop-trim ribbed dress",
-    "price": 899,
+    "price": 1499,
     "mrp": 1499,
-    "off": 40,
-    "size": "S sold out",
+    "off": 0,
+    "size": "No stock in the selected size",
     "categories": [
       "outings"
     ],
@@ -5699,8 +7369,8 @@ const products = [
     "detail": "Ribbed knit, scoop neck, small bow and keyhole, with white scalloped edging at the hem and cuffs.",
     "url": "https://www2.hm.com/en_in/productpage.1303316002.html",
     "status": "out",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-27"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "vero-10219348394262",
@@ -5710,7 +7380,7 @@ const products = [
     "price": 2499.0,
     "mrp": 4999.0,
     "off": 50,
-    "size": "S and M available",
+    "size": "S available",
     "categories": [
       "outings"
     ],
@@ -5718,37 +7388,37 @@ const products = [
     "detail": "High neckline, long sleeves and a fit-and-flare skirt.",
     "url": "https://www.veromoda.in/products/10219348394262?variant=50538696507670",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "hm-1351976001",
     "brand": "H&M",
     "seller": "H&M",
     "name": "Black ruched cap-sleeve dress",
-    "price": 899,
+    "price": 1499,
     "mrp": 1499,
-    "off": 40,
-    "size": "S and M available",
+    "off": 0,
+    "size": "Discount ended",
     "categories": [
       "outings"
     ],
     "why": "An understated evening choice for someone who likes a longer dark silhouette.",
     "detail": "Ribbing and central ruching form folds across the body, with short cap sleeves.",
     "url": "https://www2.hm.com/en_in/productpage.1351976001.html",
-    "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "status": "ended",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "vero-10135153508630",
     "brand": "VERO MODA",
     "seller": "VERO MODA",
     "name": "Rose pink midi slip dress",
-    "price": 1199.0,
+    "price": 1499.0,
     "mrp": 2999.0,
-    "off": 60,
-    "size": "S and M available",
+    "off": 50,
+    "size": "S available",
     "categories": [
       "outings"
     ],
@@ -5756,37 +7426,37 @@ const products = [
     "detail": "Narrow spaghetti straps and a close-fitting midi silhouette. Compare the hip measurement for ease.",
     "url": "https://www.veromoda.in/products/902190601?variant=50396567601430",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "hm-1349258001",
     "brand": "H&M",
     "seller": "H&M",
     "name": "Chocolate cape-sleeved low-back dress",
-    "price": 899,
+    "price": 1499,
     "mrp": 1499,
-    "off": 40,
-    "size": "S sold out",
+    "off": 0,
+    "size": "Discount ended",
     "categories": [
       "outings"
     ],
     "why": "The draped open back gives a simple dark dress its evening detail.",
     "detail": "Cape-style sleeves and a low back. Check back coverage with the bra she usually wears.",
     "url": "https://www2.hm.com/en_in/productpage.1349258001.html",
-    "status": "out",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-27"
+    "status": "ended",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "vero-10135136796950",
     "brand": "VERO MODA",
     "seller": "VERO MODA",
     "name": "Textured maroon midi",
-    "price": 1599.0,
+    "price": 1999.0,
     "mrp": 3999.0,
-    "off": 60,
-    "size": "S and M available",
+    "off": 50,
+    "size": "S available",
     "categories": [
       "outings"
     ],
@@ -5794,27 +7464,27 @@ const products = [
     "detail": "Textured fabric and three-quarter sleeves. The bodycon cut sits close at the waist and hip.",
     "url": "https://www.veromoda.in/products/901870202?variant=50396535095574",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "hm-1325615002",
     "brand": "H&M",
     "seller": "H&M",
     "name": "Yellow tiered cotton dress",
-    "price": 899,
+    "price": 1499,
     "mrp": 1499,
-    "off": 40,
-    "size": "S and M available",
+    "off": 0,
+    "size": "Discount ended",
     "categories": [
       "outings"
     ],
     "why": "For warm-day outings, this gives her a fuller skirt and a sunny alternative to white.",
     "detail": "Cotton with tiered seams that add volume to the skirt.",
     "url": "https://www2.hm.com/en_in/productpage.1325615002.html",
-    "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "status": "ended",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "vero-10106331857174",
@@ -5824,7 +7494,7 @@ const products = [
     "price": 1749.0,
     "mrp": 3499.0,
     "off": 50,
-    "size": "S and M available",
+    "size": "S available",
     "categories": [
       "outings",
       "office"
@@ -5833,27 +7503,27 @@ const products = [
     "detail": "Long sleeves, a boat neckline and an A-line midi skirt.",
     "url": "https://www.veromoda.in/products/10106331857174?variant=50324502610198",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "hm-1324336001",
     "brand": "H&M",
     "seller": "H&M",
     "name": "Golden-olive cowl-neck jersey dress",
-    "price": 899,
+    "price": 1499,
     "mrp": 1499,
-    "off": 40,
-    "size": "S available",
+    "off": 0,
+    "size": "Discount ended",
     "categories": [
       "outings"
     ],
     "why": "The cowl echoes her checked slip dress, in an olive colour that looks good with gold jewellery.",
     "detail": "Jersey with a draped neckline. This is a closer-skimming choice.",
     "url": "https://www2.hm.com/en_in/productpage.1324336001.html",
-    "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "status": "ended",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "vero-10046348525846",
@@ -5871,7 +7541,7 @@ const products = [
     "detail": "V-neck, A-line skirt and a tie belt. Adjust the belt for a relaxed waist.",
     "url": "https://www.veromoda.in/products/902016601?variant=50173197975830",
     "status": "out",
-    "checked": "2026-11-29",
+    "checked": "2026-12-07",
     "priceChecked": "2026-11-29"
   },
   {
@@ -5890,8 +7560,8 @@ const products = [
     "detail": "Tie detail draws the fabric toward one side. Check the hem and hip measurement on the product page.",
     "url": "https://www2.hm.com/en_in/productpage.1319087006.html",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "hm-1339908002",
@@ -5910,37 +7580,37 @@ const products = [
     "detail": "Short cap sleeves, light beige check and a collared front.",
     "url": "https://www2.hm.com/en_in/productpage.1339908002.html",
     "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "hm-1349075002",
     "brand": "H&M",
     "seller": "H&M",
     "name": "Khaki asymmetric tie-detail dress",
-    "price": 899,
+    "price": 1499,
     "mrp": 1499,
-    "off": 40,
-    "size": "S sold out",
+    "off": 0,
+    "size": "Discount ended",
     "categories": [
       "outings"
     ],
     "why": "A muted green option for evenings, with interest around the waist.",
     "detail": "Asymmetric cut and tie detail. The product images show fine vertical ribbing.",
     "url": "https://www2.hm.com/en_in/productpage.1349075002.html",
-    "status": "out",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-27"
+    "status": "ended",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   },
   {
     "id": "hm-1350769003",
     "brand": "H&M",
     "seller": "H&M",
     "name": "Cream poplin shirt dress",
-    "price": 1139,
+    "price": 1899,
     "mrp": 1899,
-    "off": 40,
-    "size": "S and M available",
+    "off": 0,
+    "size": "Discount ended",
     "categories": [
       "outings",
       "office"
@@ -5948,8 +7618,8 @@ const products = [
     "why": "A crisp Friday alternative to her pale shirt, with the same easy neutral palette.",
     "detail": "Poplin shirt construction and a cream colour. Check the hem for her office dress code.",
     "url": "https://www2.hm.com/en_in/productpage.1350769003.html",
-    "status": "available",
-    "checked": "2026-11-29",
-    "priceChecked": "2026-11-29"
+    "status": "ended",
+    "checked": "2026-12-07",
+    "priceChecked": "2026-12-07"
   }
 ];
